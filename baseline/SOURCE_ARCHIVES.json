@@ -1,0 +1,10 @@
+{
+  "base": {
+    "file": "ship-detail-neural-iga-replication-v1.0.0-rc1.zip",
+    "sha256": "f7f24bf340faa4fc8fb99cbbebdc79a1d53ba4437ee464c0f3f2cffa661a8a76"
+  },
+  "dual_grid": {
+    "file": "paper5-dual-grid-data-supplement-rc4.zip",
+    "sha256": "79dda491ddf43eb2478f6c9ffaf9f1dec10dd2bd7cb6ac584f26e90e08d5badb"
+  }
+}

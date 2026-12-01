@@ -1,0 +1,15 @@
+{
+  "signed_field_arrays_and_geometry_splits_unchanged": true,
+  "coarse_train": 96,
+  "fine_train": 20,
+  "extra_recovery": {
+    "coarse": {
+      "median_envelope_increment_mpa": 0.0,
+      "max_envelope_increment_mpa": 5.110459936476559
+    },
+    "fine": {
+      "median_envelope_increment_mpa": 1.092771822900005,
+      "max_envelope_increment_mpa": 8.365505170400183
+    }
+  }
+}

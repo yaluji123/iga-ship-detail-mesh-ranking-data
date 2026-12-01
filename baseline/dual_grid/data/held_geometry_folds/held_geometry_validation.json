@@ -1,0 +1,519 @@
+{
+  "archive_geometries": 44,
+  "grid_order_mm": [
+    9.0,
+    8.0
+  ],
+  "load_coefficients": [
+    [
+      1.0,
+      0.5
+    ],
+    [
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.25
+    ]
+  ],
+  "pairs_per_load": 946,
+  "archived_orders_reversed_by_mesh": [
+    55,
+    17,
+    16
+  ],
+  "reversals_with_gap_at_least_1MPa_on_both_grids": [
+    1,
+    2,
+    3
+  ],
+  "primary_archive_sha256": "113ae98ac95926aa3915531c75084a2ac449aa9dcbbabe6578d3e5f4624ce104",
+  "secondary_geometry_manifest_sha256": "efb57a46ede10243aee1fbab9feab8d82f00e1cbf16e2e7a572673908e2acde4",
+  "primary_dense_rows_sha256": {
+    "row_00.npz": "c0af273bd6cc22761c9e2b0471a42e01598a34a346bc761f48a701e346ed4c2e",
+    "row_01.npz": "5b0f9e33cc7ea90f6c511ab24b02910d2180fe1906b34be39bc7c501b2ca109d",
+    "row_02.npz": "ea34fcce996a3d57010a37cc2eba9a903f07c05fff5b918d36f8e026c85dab21",
+    "row_03.npz": "1a07feb4cef7777918428bc558712ada84d10a2593c924bcd54d7ba02eb4f7c3",
+    "row_04.npz": "bbf54dba910b9559eb64beb1f69ad918edfbd55c4cdbe28a0d86fb4ed82623c3",
+    "row_05.npz": "8811495ea4d4d6ca2c51be77ed64ae3cec418b8d263fa41707ab3424ae3ad569",
+    "row_06.npz": "0f781eab325506696451e498390ac1379923d4ac5731293876a545839a5cd1ef",
+    "row_07.npz": "f5d8028a3aad887396347431b97f98ff3260411e3a4f3ced01bfed461753dfe2",
+    "row_08.npz": "c343c2cebbf4a558bcb7b30a5d8a7b29c2ef59772f753faff79ca49ecd2b3674",
+    "row_09.npz": "1222d4854483ae658335248cfd5b21f1adec746adfce2ef98608b0be498bf1b9",
+    "row_10.npz": "2e75aaf3ef2023895620b38a28b47acb6bf8e0f37a0ccadb0361c3c7afe15027",
+    "row_11.npz": "a635df80c14956354b90ccde58011c8528f9356567cdf5aa746d23f4a8a04d50",
+    "row_12.npz": "2dfeb9243948a1e7eaa82496456f3e5db810d15b72f548b33f74794bca9c09db",
+    "row_13.npz": "a0e5c715612c52738e8ec6879834b2a5959509523485ba562e406ebd3c365d8a",
+    "row_14.npz": "2b046f0d2590d7206a033030fa0aa10a68870e9dabcf5a01ef1129eecdbad3f3",
+    "row_15.npz": "bf81f1fc61ed78547ae55fd59b7ce206ac8c7d8924a2c6770f34f7879335b9ea",
+    "row_16.npz": "3838dd5af3b5f2ead89ed3c9585ea91cce5927ab3825e2f9a6d58f62c3a85eb6",
+    "row_17.npz": "04cd5abf89a3de2ef1a11aaaa03f9b9b054b8e12449942f0bed0015bd4584883",
+    "row_18.npz": "71c359b2fe3c4a910768d5188a45d7348e347e155866db11b3510af8f8397b46",
+    "row_19.npz": "16313149c13bdf0e09b24ed657ed66be1b54d97b78c540ea8556db765245372c",
+    "row_20.npz": "7d8cf632acc6a862f51ac72bab6c4839f48142f17fa5d5fa87f4ce865c6ad256",
+    "row_21.npz": "4c29ebae00d463c9e52d328ed7209f9a190ce12e464de8c81d007a64f84b1565",
+    "row_22.npz": "46f924399d54e34e0e2a59ac963b29714cfa60e093a586d3f4f877111f5d3667",
+    "row_23.npz": "187acd2ef68e410d8b37b496162528c16c54fea53a787ded409d62dcdf55dea7",
+    "row_24.npz": "f34d1f6f9e8f6665dd7dc29af74f5c468d5371a127fa334059bbbc1d5cebf9d2",
+    "row_25.npz": "a32017e915d4d7cd5df969435f94e5640554b6fc84d50669982667f37df5118e",
+    "row_26.npz": "af7f0557d9bcf9a05f9cad2542a2292c59b5eb5172b270503687ab439c9ef9f1",
+    "row_27.npz": "f967a41d396a9482260d88c979b4cd634ec6877f65ec2f3d1ba1a2d6ee0a5ca2",
+    "row_28.npz": "0f275798281e3c10d92fc85f8ef2a8b9dda182f46f857f6484b9ed78f4692af0",
+    "row_29.npz": "d969eab6f5aaab54deb02fd920d2af6f12084b5259237ba0d40e07a82801a222",
+    "row_30.npz": "9c33f7f504a873ba2fe9455e607e58f8afef1686fe332cd1870c1ccee2adbc17",
+    "row_31.npz": "eaef487dbc3370d6cb1e8aa58c8e5d49840c78a521dbbf945ce952cbe19b9509",
+    "row_32.npz": "65883b940f13b5ce075968cb8f0d10a8bd141ead942f3c4d3785b722651809d6",
+    "row_33.npz": "fe71b5b9adf74351ed2d9ce2cc65c91d535cd70a55af75f5d15cdd7a6af83aa6",
+    "row_34.npz": "f6d345e4204180ced92bf494fb713af11f8ac9c0348517e6ef3e4a3cb6e89aca",
+    "row_35.npz": "b6673d96f438f3b72401c951fe468b1a9944a25458deea0cc7de19be3c8a6bd2",
+    "row_36.npz": "27b6c2e4e5e1d681f0ff83b62116ca23a553afb038008c29c9f7f796570e55a4",
+    "row_37.npz": "dc1eeffcd27728c579f5d07a66e67a49e908731aadae56be9d7dc0dc960cf4ec",
+    "row_38.npz": "27dcd10209fe8bd4bebde4d063f31e730b63ad4a4a933f860562df24ad39c1cd",
+    "row_39.npz": "ab86b786d38d064d80a8dcd6a51490ece104476a04821235d7c257b11652f7ba",
+    "row_40.npz": "3915c984307d5e6732ba67b07decc028d5acbbb681ae1673db0db2841389a8fc",
+    "row_41.npz": "f0b5d72e86e67f78d318c58cbc9bad65a8af0d04d2df1ec50f237ee308a20bdc",
+    "row_42.npz": "d4a6bc790cb9d7a6ae74a18947513c6f2ae9ce2eed5c58db7f16f93506553f10",
+    "row_43.npz": "ba360e7d55aebce64eebe6ec65cc781b56b1683e47514ea2b5da440c67ef26ba"
+  },
+  "validation": "Nested geometric folds with 9 mm near-neighbor exclusion. Dense gap correction is fitted on each outer training subset only.",
+  "folds": [
+    {
+      "training": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        22,
+        23,
+        25,
+        27,
+        28,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        43
+      ],
+      "validation": [
+        0,
+        30,
+        24,
+        21,
+        26,
+        19,
+        2,
+        29,
+        42
+      ]
+    },
+    {
+      "training": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        37,
+        38,
+        40,
+        42,
+        43
+      ],
+      "validation": [
+        36,
+        23,
+        3,
+        1,
+        15,
+        39,
+        34,
+        11,
+        41
+      ]
+    },
+    {
+      "training": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43
+      ],
+      "validation": [
+        25,
+        10,
+        20,
+        4,
+        22,
+        37,
+        33,
+        14,
+        40
+      ]
+    },
+    {
+      "training": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42
+      ],
+      "validation": [
+        17,
+        12,
+        43,
+        16,
+        7,
+        32,
+        38,
+        8,
+        5
+      ]
+    },
+    {
+      "training": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        29,
+        30,
+        32,
+        33,
+        34,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "validation": [
+        27,
+        13,
+        35,
+        31,
+        18,
+        9,
+        28,
+        6
+      ]
+    }
+  ],
+  "nested_predictions": {
+    "neural": {
+      "base": {
+        "signed_RMSE_MPa": [
+          0.6163446440308158,
+          0.5950105165237454
+        ],
+        "native_peak_MAE_MPa": [
+          2.687803851736621,
+          2.8053316939991007
+        ],
+        "native_peak_MAE_by_load_MPa": [
+          [
+            1.4694791248591024,
+            2.935441673186468,
+            3.6584907571642917
+          ],
+          [
+            1.4342639777314659,
+            3.0967248706681474,
+            3.8850062335976863
+          ]
+        ],
+        "pairs_with_gap_at_least_1MPa": [
+          459,
+          466
+        ],
+        "order_errors_at_that_gap": [
+          22,
+          25
+        ]
+      },
+      "unobserved": {
+        "signed_RMSE_MPa": [
+          0.6203072828788041,
+          0.5985692582626461
+        ],
+        "native_peak_MAE_MPa": [
+          2.7395866470096384,
+          2.8489573348786412
+        ],
+        "native_peak_MAE_by_load_MPa": [
+          [
+            1.5071419026848327,
+            2.99249686773947,
+            3.719121170604609
+          ],
+          [
+            1.5013256594993303,
+            3.1275278052328024,
+            3.9180185399037937
+          ]
+        ],
+        "pairs_with_gap_at_least_1MPa": [
+          459,
+          466
+        ],
+        "order_errors_at_that_gap": [
+          25,
+          25
+        ]
+      },
+      "observed": {
+        "signed_RMSE_MPa": [
+          0.5960158355010821,
+          0.5680854628456314
+        ],
+        "native_peak_MAE_MPa": [
+          2.744394612938028,
+          2.731889709797297
+        ],
+        "native_peak_MAE_by_load_MPa": [
+          [
+            1.4175574516653453,
+            3.035550065322554,
+            3.780076321826189
+          ],
+          [
+            1.3518208555127844,
+            3.038256062785521,
+            3.805592211093587
+          ]
+        ],
+        "pairs_with_gap_at_least_1MPa": [
+          459,
+          466
+        ],
+        "order_errors_at_that_gap": [
+          24,
+          23
+        ]
+      }
+    },
+    "kernel": {
+      "base": {
+        "signed_RMSE_MPa": [
+          0.6924818736854904,
+          0.6764264273489717
+        ],
+        "native_peak_MAE_MPa": [
+          3.3334691274654906,
+          3.3626866410297485
+        ],
+        "native_peak_MAE_by_load_MPa": [
+          [
+            1.559916158956907,
+            3.765171877039168,
+            4.675319346400395
+          ],
+          [
+            1.5724696884330769,
+            3.8014898314473125,
+            4.714100403208858
+          ]
+        ],
+        "pairs_with_gap_at_least_1MPa": [
+          459,
+          466
+        ],
+        "order_errors_at_that_gap": [
+          32,
+          26
+        ]
+      },
+      "unobserved": {
+        "signed_RMSE_MPa": [
+          0.6966151368848134,
+          0.6802322255142541
+        ],
+        "native_peak_MAE_MPa": [
+          3.324322213678896,
+          3.4118925775818343
+        ],
+        "native_peak_MAE_by_load_MPa": [
+          [
+            1.5403026148735461,
+            3.761666495400575,
+            4.670997530762568
+          ],
+          [
+            1.5430149215710516,
+            3.878805858240931,
+            4.813856952933518
+          ]
+        ],
+        "pairs_with_gap_at_least_1MPa": [
+          459,
+          466
+        ],
+        "order_errors_at_that_gap": [
+          32,
+          26
+        ]
+      },
+      "observed": {
+        "signed_RMSE_MPa": [
+          0.6213486669983057,
+          0.593990078251306
+        ],
+        "native_peak_MAE_MPa": [
+          3.065316663190925,
+          2.8292034260358676
+        ],
+        "native_peak_MAE_by_load_MPa": [
+          [
+            1.2941419018812963,
+            3.5171964691117736,
+            4.384611618579704
+          ],
+          [
+            1.2904421312838636,
+            3.2148570670528844,
+            3.982311079770855
+          ]
+        ],
+        "pairs_with_gap_at_least_1MPa": [
+          459,
+          466
+        ],
+        "order_errors_at_that_gap": [
+          35,
+          18
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+axis,artist,series,label,coordinates,point,x,y
+0,line,0,IGA profile,data,0,12.0,193.60139725295195
+0,line,0,IGA profile,data,1,15.0,200.1822832473088
+0,line,0,IGA profile,data,2,18.0,205.6344072390369
+0,line,0,IGA profile,data,3,21.0,208.39966768800002
+0,line,0,IGA profile,data,4,24.0,207.8104368539103
+0,line,0,IGA profile,data,5,27.0,204.02197911801585
+0,line,0,IGA profile,data,6,30.0,198.6944162422874
+0,line,0,IGA profile,data,7,33.0,192.26151023446312
+0,line,0,IGA profile,data,8,36.0,184.79585976253924
+0,line,0,IGA profile,data,9,39.0,178.65105263960265
+0,line,0,IGA profile,data,10,42.0,174.55832875700935
+0,line,0,IGA profile,data,11,45.0,172.14021384777334
+0,line,0,IGA profile,data,12,48.0,169.39545632027318
+0,line,0,IGA profile,data,13,51.0,165.65111435969533
+0,line,0,IGA profile,data,14,54.0,161.07814595634733
+0,line,0,IGA profile,data,15,57.0,157.0251515615198
+0,line,0,IGA profile,data,16,60.0,153.95339819480418
+0,line,1,Three spatial modes,data,0,12.0,193.9009983098871
+0,line,1,Three spatial modes,data,1,15.0,200.25869975270052
+0,line,1,Three spatial modes,data,2,18.0,205.56050778079538
+0,line,1,Three spatial modes,data,3,21.0,208.28304669465564
+0,line,1,Three spatial modes,data,4,24.0,207.705279660985
+0,line,1,Three spatial modes,data,5,27.0,204.0054831067355
+0,line,1,Three spatial modes,data,6,30.0,198.79184395500806
+0,line,1,Three spatial modes,data,7,33.0,192.40030309827486
+0,line,1,Three spatial modes,data,8,36.0,184.81410860298337
+0,line,1,Three spatial modes,data,9,39.0,178.5048891827474
+0,line,1,Three spatial modes,data,10,42.0,174.3788212825316
+0,line,1,Three spatial modes,data,11,45.0,172.03880980903747
+0,line,1,Three spatial modes,data,12,48.0,169.4185518177382
+0,line,1,Three spatial modes,data,13,51.0,165.7158197860637
+0,line,1,Three spatial modes,data,14,54.0,161.1195922154882
+0,line,1,Three spatial modes,data,15,57.0,157.01449354956725
+0,line,1,Three spatial modes,data,16,60.0,153.94357067033988
+0,line,2,Native regional peak,x_fraction_y_data,0,0.0,208.56259636083115
+0,line,2,Native regional peak,x_fraction_y_data,1,1.0,208.56259636083115

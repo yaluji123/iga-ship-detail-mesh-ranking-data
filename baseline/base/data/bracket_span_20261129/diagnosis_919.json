@@ -1,0 +1,667 @@
+{
+  "seed": 919,
+  "pairs": [
+    {
+      "task": "nominal_mass_0.95",
+      "methods": {
+        "kriging_gradient": {
+          "geometry": [
+            -1.0,
+            -0.3235777083263034,
+            0.8626158662981354,
+            0.5795195153096225
+          ],
+          "peaks": {
+            "14": {
+              "fixed": {
+                "peak_mpa": 164.89061949486862,
+                "position_mm": [
+                  950.7484607360857,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 3.817476655389561e-07,
+              "span_9": {
+                "peak_mpa": 169.51760393924903,
+                "position_mm": [
+                  945.0,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 169.68006835376534,
+                "position_mm": [
+                  943.6343677458871,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 169.68006835376534,
+                "position_mm": [
+                  943.6343677458871,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "9": {
+              "fixed": {
+                "peak_mpa": 164.37014392749387,
+                "position_mm": [
+                  932.7484607360857,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 6.53790767875892e-08,
+              "span_9": {
+                "peak_mpa": 174.15367086924698,
+                "position_mm": [
+                  940.0295866138903,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 174.15367086924698,
+                "position_mm": [
+                  940.0295866138903,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 174.15997141019267,
+                "position_mm": [
+                  940.4278675488391,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "14_shifted": {
+              "fixed": {
+                "peak_mpa": 169.18183600466602,
+                "position_mm": [
+                  950.7484607360857,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 1.3830095779066856e-07,
+              "span_9": {
+                "peak_mpa": 171.26351732180993,
+                "position_mm": [
+                  947.3981114510495,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 171.41128677382932,
+                "position_mm": [
+                  946.1903736579059,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 171.41128677382932,
+                "position_mm": [
+                  946.1903736579059,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            }
+          }
+        },
+        "neural_peak_fine": {
+          "geometry": [
+            -0.9999999999999993,
+            -0.32044778856898415,
+            0.9999999999999986,
+            0.39475106164805507
+          ],
+          "peaks": {
+            "14": {
+              "fixed": {
+                "peak_mpa": 164.10771281349645,
+                "position_mm": [
+                  951.5309406754155,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 3.652537979507122e-07,
+              "span_9": {
+                "peak_mpa": 168.47605847963874,
+                "position_mm": [
+                  945.0,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 168.47605847963874,
+                "position_mm": [
+                  945.0,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 168.48868164086545,
+                "position_mm": [
+                  944.3138800176931,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "9": {
+              "fixed": {
+                "peak_mpa": 164.11087022582507,
+                "position_mm": [
+                  933.5309406754155,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 9.020032879670662e-08,
+              "span_9": {
+                "peak_mpa": 173.22195242044356,
+                "position_mm": [
+                  941.4860945804578,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 173.27696600550007,
+                "position_mm": [
+                  940.8057668838444,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 173.27696600550007,
+                "position_mm": [
+                  940.8057668838444,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "14_shifted": {
+              "fixed": {
+                "peak_mpa": 168.62177943374112,
+                "position_mm": [
+                  951.5309406754155,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 1.3289647035211325e-07,
+              "span_9": {
+                "peak_mpa": 171.35674102167403,
+                "position_mm": [
+                  947.3981114510495,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 171.43982642714138,
+                "position_mm": [
+                  946.1903736579059,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 171.44346349254445,
+                "position_mm": [
+                  946.7783856527441,
+                  3032.0
+                ],
+                "path": "upper_platform_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "task": "nominal_mass_1.05",
+      "methods": {
+        "kriging_gradient": {
+          "geometry": [
+            -0.9080350713287952,
+            -0.04492773355344018,
+            0.8140496199882814,
+            0.639364918506418
+          ],
+          "peaks": {
+            "14": {
+              "fixed": {
+                "peak_mpa": 160.22646776441763,
+                "position_mm": [
+                  391.8429190850568,
+                  2254.980209271818
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 9.990752020581404e-08,
+              "span_9": {
+                "peak_mpa": 160.64760464205068,
+                "position_mm": [
+                  392.55963888544954,
+                  2251.6891018294245
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 160.64760464205068,
+                "position_mm": [
+                  392.55963888544954,
+                  2251.6891018294245
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 160.64796763584968,
+                "position_mm": [
+                  392.5222305496285,
+                  2251.860816992932
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "9": {
+              "fixed": {
+                "peak_mpa": 159.79056047470198,
+                "position_mm": [
+                  391.8429190850568,
+                  2254.980209271818
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 8.486954677877852e-08,
+              "span_9": {
+                "peak_mpa": 160.3485987667593,
+                "position_mm": [
+                  392.95762826411226,
+                  2249.86262508241
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 160.3485987667593,
+                "position_mm": [
+                  392.95762826411226,
+                  2249.86262508241
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 160.3485987667593,
+                "position_mm": [
+                  392.95762826411226,
+                  2249.86262508241
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "14_shifted": {
+              "fixed": {
+                "peak_mpa": 158.08400019162175,
+                "position_mm": [
+                  398.39579186646165,
+                  2224.980209271818
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 1.7235617725544949e-07,
+              "span_9": {
+                "peak_mpa": 164.2300971603099,
+                "position_mm": [
+                  389.49706630969195,
+                  2265.769228422202
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 164.30647500100042,
+                "position_mm": [
+                  389.3580678086322,
+                  2266.409333164853
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 164.30647500100042,
+                "position_mm": [
+                  389.3580678086322,
+                  2266.409333164853
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            }
+          }
+        },
+        "neural_peak_fine": {
+          "geometry": [
+            -0.9999999999999991,
+            -0.035259541236017655,
+            1.0,
+            0.2584747966914287
+          ],
+          "peaks": {
+            "14": {
+              "fixed": {
+                "peak_mpa": 160.44425950274473,
+                "position_mm": [
+                  398.92850559442604,
+                  2222.550208734624
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 3.8122752886779315e-07,
+              "span_9": {
+                "peak_mpa": 160.79154616103352,
+                "position_mm": [
+                  397.97956871858696,
+                  2226.8797513598106
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 160.80490746996705,
+                "position_mm": [
+                  398.2445394674643,
+                  2225.670395414346
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 160.8079271117363,
+                "position_mm": [
+                  398.1155240535768,
+                  2226.2591952399366
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "9": {
+              "fixed": {
+                "peak_mpa": 159.5360687073609,
+                "position_mm": [
+                  398.92850559442604,
+                  2222.550208734624
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 1.417023237908664e-07,
+              "span_9": {
+                "peak_mpa": 160.20655620751342,
+                "position_mm": [
+                  395.59909512677984,
+                  2237.759205494196
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 160.20778229032084,
+                "position_mm": [
+                  395.6898493633156,
+                  2237.3439457261693
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 160.20778229032084,
+                "position_mm": [
+                  395.6898493633156,
+                  2237.3439457261693
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "14_shifted": {
+              "fixed": {
+                "peak_mpa": 158.28772347731572,
+                "position_mm": [
+                  398.92850559442604,
+                  2222.550208734624
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "relative_reaction_error": 8.290598634019013e-08,
+              "span_9": {
+                "peak_mpa": 165.60455042228824,
+                "position_mm": [
+                  394.9195276630222,
+                  2240.869899143062
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_17": {
+                "peak_mpa": 165.6435832702351,
+                "position_mm": [
+                  395.18366929389276,
+                  2239.660543197597
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "span_33": {
+                "peak_mpa": 165.6728767325132,
+                "position_mm": [
+                  395.05505755316676,
+                  2240.2493430231875
+                ],
+                "path": "upper_side_toe",
+                "load_coefficients": [
+                  1.0,
+                  1.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

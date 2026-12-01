@@ -1,0 +1,11 @@
+Detail and check grid,Contrast,Win,Loss,Tie,R median (MPa),T median (MPa)
+Hatch corner 10 mm,Lookahead vs simultaneous rule,3,15,0,+0.07,+0.07
+Hatch corner 10 mm,Lookahead vs conditioned Kriging,18,0,0,−0.58,−0.58
+Hatch corner 10 mm,Lookahead vs target Kriging,17,1,0,−0.40,−0.40
+Hatch corner 10 mm,Simultaneous rule vs conditioned Kriging,18,0,0,−0.77,−0.77
+Hatch corner 10 mm,Conditioned Kriging vs target Kriging,6,12,0,+0.05,+0.05
+Transition bracket 8 mm,Lookahead vs simultaneous rule,4,14,0,+0.27,+0.11
+Transition bracket 8 mm,Lookahead vs conditioned Kriging,11,7,0,−0.17,−0.55
+Transition bracket 8 mm,Lookahead vs target Kriging,8,10,0,+0.05,+0.15
+Transition bracket 8 mm,Simultaneous rule vs conditioned Kriging,14,4,0,−1.15,−0.68
+Transition bracket 8 mm,Conditioned Kriging vs target Kriging,4,14,0,+0.95,+0.74

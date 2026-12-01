@@ -1,0 +1,1081 @@
+{
+  "campaign": "joint_coarse_pilot_13621",
+  "validation": {
+    "protocol_sha256": "145d5e7cc32f98d495751631300eb85e9246c6f14d2b41a01fe9819b0a172c13",
+    "frozen_manifest_sha256": "fe14d6d3c06a3271f7694f45fe31992e6daabfed3251caa2028acc367cdd191f",
+    "seed_files": {
+      "13621": {
+        "frozen_search_sha256": "a4466fa0ce1a1ef8f82d804c343896240077a78ed277f34aa0020ddb5bfb3964",
+        "independent_csv_sha256": "dc14542de0668eafa5ab8c83b764f0a96a5216c8b74a8a08640649ecd508aa7d"
+      }
+    },
+    "offline_neural_fields_fit_seconds_by_seed": {
+      "13621": 4.022454000019934
+    },
+    "search_arms_verified": 8,
+    "independent_CSV_rows_verified": 16,
+    "max_CAD_mass_error_kg": 3.979039320256561e-12
+  },
+  "selection_objectives": {
+    "neural_dual_joint_proposal": "observed R9 start + max(predicted R9 change from start, predicted R8 change from start)",
+    "neural_dual_signed": "observed R9 start + max(predicted R9 change from start, predicted R8 change from start)",
+    "kernel_dual_joint_proposal_shared_coarse": "observed R9 start + max(predicted R9 change from start, predicted R8 change from start)",
+    "kernel_dual_joint_proposal_full": "observed R9 start + max(predicted R9 change from start, predicted R8 change from start)"
+  },
+  "selection_mean_scope": "Recorded selection means and gains retain the method's objective semantics. F-to-R9 changes refer to the nominated contour. R9-to-independent changes refer to the actual returned contour.",
+  "analysis_scope": "Negative candidate-minus-control favors the candidate. A numerical tie is within 1e-8 MPa. Both fixed tasks within a seed share training and are not independent replicates. Pooled values are descriptive.",
+  "time_scope": "Pre-final R9 elapsed search includes acquisition, C/F solves and possible cache-miss time for the R9 shared start. R9 per-shape solver times are nominal and cacheable. Neural-field fit times are per seed. Independent CSV files do not record solver timing. End-to-end time and external archive generation cost are outside these comparisons.",
+  "target_mass_kg": 25.558340471787346,
+  "engineering_difference_MPa": 1.0,
+  "comparisons": [
+    {
+      "candidate": "neural_dual_joint_proposal",
+      "control": "neural_dual_signed",
+      "by_load": [
+        {
+          "task": "fixed_1_1_mass_0.95",
+          "load": [
+            1.0,
+            1.0
+          ],
+          "pair_count": 1,
+          "9mm_delivery": {
+            "n": 1,
+            "median_MPa": -3.304882382244301,
+            "min_MPa": -3.304882382244301,
+            "max_MPa": -3.304882382244301,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 1,
+            "higher_by_at_least_1MPa": 0
+          },
+          "8mm": {
+            "n": 1,
+            "median_MPa": -5.7677219470374155,
+            "min_MPa": -5.7677219470374155,
+            "max_MPa": -5.7677219470374155,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 1,
+            "higher_by_at_least_1MPa": 0
+          },
+          "7mm": {
+            "n": 1,
+            "median_MPa": -3.6219533925519727,
+            "min_MPa": -3.6219533925519727,
+            "max_MPa": -3.6219533925519727,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 1,
+            "higher_by_at_least_1MPa": 0
+          },
+          "lower_by_at_least_1MPa_on_both": 1,
+          "higher_by_at_least_1MPa_on_both": 0,
+          "strict_9_to_8_order_flip": 0,
+          "strict_9_to_7_order_flip": 0,
+          "strict_8_to_7_order_flip": 0,
+          "engineering_8_to_7_order_flip": 0,
+          "same_delivered_contour": 0,
+          "candidate_reverted_at_9mm": 0,
+          "control_reverted_at_9mm": 0
+        },
+        {
+          "task": "fixed_1_0.5_mass_0.95",
+          "load": [
+            1.0,
+            0.5
+          ],
+          "pair_count": 1,
+          "9mm_delivery": {
+            "n": 1,
+            "median_MPa": -2.12685700311215,
+            "min_MPa": -2.12685700311215,
+            "max_MPa": -2.12685700311215,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 1,
+            "higher_by_at_least_1MPa": 0
+          },
+          "8mm": {
+            "n": 1,
+            "median_MPa": 1.1648988144382173,
+            "min_MPa": 1.1648988144382173,
+            "max_MPa": 1.1648988144382173,
+            "lower": 0,
+            "higher": 1,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 1
+          },
+          "7mm": {
+            "n": 1,
+            "median_MPa": -0.44047776664001503,
+            "min_MPa": -0.44047776664001503,
+            "max_MPa": -0.44047776664001503,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 0
+          },
+          "lower_by_at_least_1MPa_on_both": 0,
+          "higher_by_at_least_1MPa_on_both": 0,
+          "strict_9_to_8_order_flip": 1,
+          "strict_9_to_7_order_flip": 0,
+          "strict_8_to_7_order_flip": 1,
+          "engineering_8_to_7_order_flip": 0,
+          "same_delivered_contour": 0,
+          "candidate_reverted_at_9mm": 0,
+          "control_reverted_at_9mm": 0
+        }
+      ],
+      "descriptive_pooled": {
+        "pair_count": 2,
+        "9mm_delivery": {
+          "n": 2,
+          "median_MPa": -2.7158696926782255,
+          "min_MPa": -3.304882382244301,
+          "max_MPa": -2.12685700311215,
+          "lower": 2,
+          "higher": 0,
+          "ties": 0,
+          "lower_by_at_least_1MPa": 2,
+          "higher_by_at_least_1MPa": 0
+        },
+        "8mm": {
+          "n": 2,
+          "median_MPa": -2.301411566299599,
+          "min_MPa": -5.7677219470374155,
+          "max_MPa": 1.1648988144382173,
+          "lower": 1,
+          "higher": 1,
+          "ties": 0,
+          "lower_by_at_least_1MPa": 1,
+          "higher_by_at_least_1MPa": 1
+        },
+        "7mm": {
+          "n": 2,
+          "median_MPa": -2.031215579595994,
+          "min_MPa": -3.6219533925519727,
+          "max_MPa": -0.44047776664001503,
+          "lower": 2,
+          "higher": 0,
+          "ties": 0,
+          "lower_by_at_least_1MPa": 1,
+          "higher_by_at_least_1MPa": 0
+        },
+        "lower_by_at_least_1MPa_on_both": 1,
+        "higher_by_at_least_1MPa_on_both": 0,
+        "strict_9_to_8_order_flip": 1,
+        "strict_9_to_7_order_flip": 0,
+        "strict_8_to_7_order_flip": 1,
+        "engineering_8_to_7_order_flip": 0,
+        "same_delivered_contour": 0,
+        "candidate_reverted_at_9mm": 0,
+        "control_reverted_at_9mm": 0
+      },
+      "paired_results": [
+        {
+          "seed": 13621,
+          "task": "fixed_1_1_mass_0.95",
+          "load": [
+            1.0,
+            1.0
+          ],
+          "candidate_minus_control_delivery_9mm_MPa": -3.304882382244301,
+          "candidate_minus_control_8mm_MPa": -5.7677219470374155,
+          "candidate_minus_control_7mm_MPa": -3.6219533925519727,
+          "strict_9_to_8_order_flip": false,
+          "strict_9_to_7_order_flip": false,
+          "strict_8_to_7_order_flip": false,
+          "engineering_8_to_7_order_flip": false,
+          "same_delivered_contour": false,
+          "candidate_reverted_at_9mm": false,
+          "control_reverted_at_9mm": false
+        },
+        {
+          "seed": 13621,
+          "task": "fixed_1_0.5_mass_0.95",
+          "load": [
+            1.0,
+            0.5
+          ],
+          "candidate_minus_control_delivery_9mm_MPa": -2.12685700311215,
+          "candidate_minus_control_8mm_MPa": 1.1648988144382173,
+          "candidate_minus_control_7mm_MPa": -0.44047776664001503,
+          "strict_9_to_8_order_flip": true,
+          "strict_9_to_7_order_flip": false,
+          "strict_8_to_7_order_flip": true,
+          "engineering_8_to_7_order_flip": false,
+          "same_delivered_contour": false,
+          "candidate_reverted_at_9mm": false,
+          "control_reverted_at_9mm": false
+        }
+      ]
+    },
+    {
+      "candidate": "neural_dual_joint_proposal",
+      "control": "kernel_dual_joint_proposal_shared_coarse",
+      "by_load": [
+        {
+          "task": "fixed_1_1_mass_0.95",
+          "load": [
+            1.0,
+            1.0
+          ],
+          "pair_count": 1,
+          "9mm_delivery": {
+            "n": 1,
+            "median_MPa": -0.040519849506097216,
+            "min_MPa": -0.040519849506097216,
+            "max_MPa": -0.040519849506097216,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 0
+          },
+          "8mm": {
+            "n": 1,
+            "median_MPa": -0.008394942141137562,
+            "min_MPa": -0.008394942141137562,
+            "max_MPa": -0.008394942141137562,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 0
+          },
+          "7mm": {
+            "n": 1,
+            "median_MPa": 0.13311377416508208,
+            "min_MPa": 0.13311377416508208,
+            "max_MPa": 0.13311377416508208,
+            "lower": 0,
+            "higher": 1,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 0
+          },
+          "lower_by_at_least_1MPa_on_both": 0,
+          "higher_by_at_least_1MPa_on_both": 0,
+          "strict_9_to_8_order_flip": 0,
+          "strict_9_to_7_order_flip": 1,
+          "strict_8_to_7_order_flip": 1,
+          "engineering_8_to_7_order_flip": 0,
+          "same_delivered_contour": 0,
+          "candidate_reverted_at_9mm": 0,
+          "control_reverted_at_9mm": 0
+        },
+        {
+          "task": "fixed_1_0.5_mass_0.95",
+          "load": [
+            1.0,
+            0.5
+          ],
+          "pair_count": 1,
+          "9mm_delivery": {
+            "n": 1,
+            "median_MPa": -2.2355111267040826,
+            "min_MPa": -2.2355111267040826,
+            "max_MPa": -2.2355111267040826,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 1,
+            "higher_by_at_least_1MPa": 0
+          },
+          "8mm": {
+            "n": 1,
+            "median_MPa": 1.715036769055672,
+            "min_MPa": 1.715036769055672,
+            "max_MPa": 1.715036769055672,
+            "lower": 0,
+            "higher": 1,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 1
+          },
+          "7mm": {
+            "n": 1,
+            "median_MPa": -0.7592485899863988,
+            "min_MPa": -0.7592485899863988,
+            "max_MPa": -0.7592485899863988,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 0
+          },
+          "lower_by_at_least_1MPa_on_both": 0,
+          "higher_by_at_least_1MPa_on_both": 0,
+          "strict_9_to_8_order_flip": 1,
+          "strict_9_to_7_order_flip": 0,
+          "strict_8_to_7_order_flip": 1,
+          "engineering_8_to_7_order_flip": 0,
+          "same_delivered_contour": 0,
+          "candidate_reverted_at_9mm": 0,
+          "control_reverted_at_9mm": 0
+        }
+      ],
+      "descriptive_pooled": {
+        "pair_count": 2,
+        "9mm_delivery": {
+          "n": 2,
+          "median_MPa": -1.13801548810509,
+          "min_MPa": -2.2355111267040826,
+          "max_MPa": -0.040519849506097216,
+          "lower": 2,
+          "higher": 0,
+          "ties": 0,
+          "lower_by_at_least_1MPa": 1,
+          "higher_by_at_least_1MPa": 0
+        },
+        "8mm": {
+          "n": 2,
+          "median_MPa": 0.8533209134572672,
+          "min_MPa": -0.008394942141137562,
+          "max_MPa": 1.715036769055672,
+          "lower": 1,
+          "higher": 1,
+          "ties": 0,
+          "lower_by_at_least_1MPa": 0,
+          "higher_by_at_least_1MPa": 1
+        },
+        "7mm": {
+          "n": 2,
+          "median_MPa": -0.31306740791065835,
+          "min_MPa": -0.7592485899863988,
+          "max_MPa": 0.13311377416508208,
+          "lower": 1,
+          "higher": 1,
+          "ties": 0,
+          "lower_by_at_least_1MPa": 0,
+          "higher_by_at_least_1MPa": 0
+        },
+        "lower_by_at_least_1MPa_on_both": 0,
+        "higher_by_at_least_1MPa_on_both": 0,
+        "strict_9_to_8_order_flip": 1,
+        "strict_9_to_7_order_flip": 1,
+        "strict_8_to_7_order_flip": 2,
+        "engineering_8_to_7_order_flip": 0,
+        "same_delivered_contour": 0,
+        "candidate_reverted_at_9mm": 0,
+        "control_reverted_at_9mm": 0
+      },
+      "paired_results": [
+        {
+          "seed": 13621,
+          "task": "fixed_1_1_mass_0.95",
+          "load": [
+            1.0,
+            1.0
+          ],
+          "candidate_minus_control_delivery_9mm_MPa": -0.040519849506097216,
+          "candidate_minus_control_8mm_MPa": -0.008394942141137562,
+          "candidate_minus_control_7mm_MPa": 0.13311377416508208,
+          "strict_9_to_8_order_flip": false,
+          "strict_9_to_7_order_flip": true,
+          "strict_8_to_7_order_flip": true,
+          "engineering_8_to_7_order_flip": false,
+          "same_delivered_contour": false,
+          "candidate_reverted_at_9mm": false,
+          "control_reverted_at_9mm": false
+        },
+        {
+          "seed": 13621,
+          "task": "fixed_1_0.5_mass_0.95",
+          "load": [
+            1.0,
+            0.5
+          ],
+          "candidate_minus_control_delivery_9mm_MPa": -2.2355111267040826,
+          "candidate_minus_control_8mm_MPa": 1.715036769055672,
+          "candidate_minus_control_7mm_MPa": -0.7592485899863988,
+          "strict_9_to_8_order_flip": true,
+          "strict_9_to_7_order_flip": false,
+          "strict_8_to_7_order_flip": true,
+          "engineering_8_to_7_order_flip": false,
+          "same_delivered_contour": false,
+          "candidate_reverted_at_9mm": false,
+          "control_reverted_at_9mm": false
+        }
+      ]
+    },
+    {
+      "candidate": "neural_dual_joint_proposal",
+      "control": "kernel_dual_joint_proposal_full",
+      "by_load": [
+        {
+          "task": "fixed_1_1_mass_0.95",
+          "load": [
+            1.0,
+            1.0
+          ],
+          "pair_count": 1,
+          "9mm_delivery": {
+            "n": 1,
+            "median_MPa": -0.040519849506097216,
+            "min_MPa": -0.040519849506097216,
+            "max_MPa": -0.040519849506097216,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 0
+          },
+          "8mm": {
+            "n": 1,
+            "median_MPa": -0.008394942141137562,
+            "min_MPa": -0.008394942141137562,
+            "max_MPa": -0.008394942141137562,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 0
+          },
+          "7mm": {
+            "n": 1,
+            "median_MPa": 0.13311377416508208,
+            "min_MPa": 0.13311377416508208,
+            "max_MPa": 0.13311377416508208,
+            "lower": 0,
+            "higher": 1,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 0
+          },
+          "lower_by_at_least_1MPa_on_both": 0,
+          "higher_by_at_least_1MPa_on_both": 0,
+          "strict_9_to_8_order_flip": 0,
+          "strict_9_to_7_order_flip": 1,
+          "strict_8_to_7_order_flip": 1,
+          "engineering_8_to_7_order_flip": 0,
+          "same_delivered_contour": 0,
+          "candidate_reverted_at_9mm": 0,
+          "control_reverted_at_9mm": 0
+        },
+        {
+          "task": "fixed_1_0.5_mass_0.95",
+          "load": [
+            1.0,
+            0.5
+          ],
+          "pair_count": 1,
+          "9mm_delivery": {
+            "n": 1,
+            "median_MPa": -0.8308997671378364,
+            "min_MPa": -0.8308997671378364,
+            "max_MPa": -0.8308997671378364,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 0
+          },
+          "8mm": {
+            "n": 1,
+            "median_MPa": -0.27386977442779425,
+            "min_MPa": -0.27386977442779425,
+            "max_MPa": -0.27386977442779425,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 0,
+            "higher_by_at_least_1MPa": 0
+          },
+          "7mm": {
+            "n": 1,
+            "median_MPa": -2.675546832127182,
+            "min_MPa": -2.675546832127182,
+            "max_MPa": -2.675546832127182,
+            "lower": 1,
+            "higher": 0,
+            "ties": 0,
+            "lower_by_at_least_1MPa": 1,
+            "higher_by_at_least_1MPa": 0
+          },
+          "lower_by_at_least_1MPa_on_both": 0,
+          "higher_by_at_least_1MPa_on_both": 0,
+          "strict_9_to_8_order_flip": 0,
+          "strict_9_to_7_order_flip": 0,
+          "strict_8_to_7_order_flip": 0,
+          "engineering_8_to_7_order_flip": 0,
+          "same_delivered_contour": 0,
+          "candidate_reverted_at_9mm": 0,
+          "control_reverted_at_9mm": 0
+        }
+      ],
+      "descriptive_pooled": {
+        "pair_count": 2,
+        "9mm_delivery": {
+          "n": 2,
+          "median_MPa": -0.4357098083219668,
+          "min_MPa": -0.8308997671378364,
+          "max_MPa": -0.040519849506097216,
+          "lower": 2,
+          "higher": 0,
+          "ties": 0,
+          "lower_by_at_least_1MPa": 0,
+          "higher_by_at_least_1MPa": 0
+        },
+        "8mm": {
+          "n": 2,
+          "median_MPa": -0.1411323582844659,
+          "min_MPa": -0.27386977442779425,
+          "max_MPa": -0.008394942141137562,
+          "lower": 2,
+          "higher": 0,
+          "ties": 0,
+          "lower_by_at_least_1MPa": 0,
+          "higher_by_at_least_1MPa": 0
+        },
+        "7mm": {
+          "n": 2,
+          "median_MPa": -1.27121652898105,
+          "min_MPa": -2.675546832127182,
+          "max_MPa": 0.13311377416508208,
+          "lower": 1,
+          "higher": 1,
+          "ties": 0,
+          "lower_by_at_least_1MPa": 1,
+          "higher_by_at_least_1MPa": 0
+        },
+        "lower_by_at_least_1MPa_on_both": 0,
+        "higher_by_at_least_1MPa_on_both": 0,
+        "strict_9_to_8_order_flip": 0,
+        "strict_9_to_7_order_flip": 1,
+        "strict_8_to_7_order_flip": 1,
+        "engineering_8_to_7_order_flip": 0,
+        "same_delivered_contour": 0,
+        "candidate_reverted_at_9mm": 0,
+        "control_reverted_at_9mm": 0
+      },
+      "paired_results": [
+        {
+          "seed": 13621,
+          "task": "fixed_1_1_mass_0.95",
+          "load": [
+            1.0,
+            1.0
+          ],
+          "candidate_minus_control_delivery_9mm_MPa": -0.040519849506097216,
+          "candidate_minus_control_8mm_MPa": -0.008394942141137562,
+          "candidate_minus_control_7mm_MPa": 0.13311377416508208,
+          "strict_9_to_8_order_flip": false,
+          "strict_9_to_7_order_flip": true,
+          "strict_8_to_7_order_flip": true,
+          "engineering_8_to_7_order_flip": false,
+          "same_delivered_contour": false,
+          "candidate_reverted_at_9mm": false,
+          "control_reverted_at_9mm": false
+        },
+        {
+          "seed": 13621,
+          "task": "fixed_1_0.5_mass_0.95",
+          "load": [
+            1.0,
+            0.5
+          ],
+          "candidate_minus_control_delivery_9mm_MPa": -0.8308997671378364,
+          "candidate_minus_control_8mm_MPa": -0.27386977442779425,
+          "candidate_minus_control_7mm_MPa": -2.675546832127182,
+          "strict_9_to_8_order_flip": false,
+          "strict_9_to_7_order_flip": false,
+          "strict_8_to_7_order_flip": false,
+          "engineering_8_to_7_order_flip": false,
+          "same_delivered_contour": false,
+          "candidate_reverted_at_9mm": false,
+          "control_reverted_at_9mm": false
+        }
+      ]
+    }
+  ],
+  "stage_records": [
+    {
+      "start_shape": [
+        -0.4521377203299888,
+        -0.6941246137553949,
+        0.040000000000000036,
+        -0.020000000000000018
+      ],
+      "nominated_shape": [
+        -1.0,
+        -0.26911116768960075,
+        1.0,
+        0.9955316500957125
+      ],
+      "delivered_shape": [
+        -1.0,
+        -0.26911116768960075,
+        1.0,
+        0.9955316500957125
+      ],
+      "start_r9_MPa": 216.34236539878532,
+      "nominated_r9_MPa": 166.80955065777587,
+      "delivered_r9_MPa": 166.80955065777587,
+      "reference_accepted": true,
+      "fine_nominated_MPa": 161.48548839312164,
+      "fine_minimum_MPa": 161.42593409316734,
+      "nominated_reported_selection_mean_MPa": 171.63151842221478,
+      "nominated_reported_selection_gain_MPa": 44.71084697657054,
+      "nominated_fine_minus_best_observed_fine_MPa": 0.05955429995429995,
+      "r9_minus_fine_for_nominated_MPa": 5.324062264654231,
+      "r9_nominated_minus_shared_start_MPa": -49.532814741009446,
+      "delivered_CAD_mass_kg": 25.558340471787346,
+      "maximum_CAD_mass_error_kg": 7.105427357601002e-15,
+      "max_C_F_force_balance_error": 3.575344622970835e-07,
+      "online_seconds_before_final_r9": 35.82853729999624,
+      "coarse_fine_iga_seconds": {
+        "C": 0.4486044999794103,
+        "F": 4.586202700040303
+      },
+      "nominal_r9_shared_start_iga_seconds": 5.16475310001988,
+      "nominal_r9_finalist_iga_seconds": 5.260955500009004,
+      "seed": 13621,
+      "task": "fixed_1_1_mass_0.95",
+      "load": [
+        1.0,
+        1.0
+      ],
+      "method": "neural_dual_joint_proposal",
+      "independent": {
+        "8": {
+          "peak_MPa": 167.2004350264046,
+          "equilibrium_error": 1.0665406052792632e-07,
+          "minus_9mm_for_same_delivered_shape_MPa": 0.39088436862871845
+        },
+        "7": {
+          "peak_MPa": 170.8822814065871,
+          "equilibrium_error": 1.3024005075331026e-07,
+          "minus_9mm_for_same_delivered_shape_MPa": 4.072730748811239
+        }
+      }
+    },
+    {
+      "start_shape": [
+        -0.4521377203299888,
+        -0.6941246137553949,
+        0.040000000000000036,
+        -0.020000000000000018
+      ],
+      "nominated_shape": [
+        -1.0,
+        -0.30894144803288004,
+        0.15977853896184557,
+        0.9999999999995626
+      ],
+      "delivered_shape": [
+        -1.0,
+        -0.30894144803288004,
+        0.15977853896184557,
+        0.9999999999995626
+      ],
+      "start_r9_MPa": 216.34236539878532,
+      "nominated_r9_MPa": 170.11443304002017,
+      "delivered_r9_MPa": 170.11443304002017,
+      "reference_accepted": true,
+      "fine_nominated_MPa": 164.04761158618155,
+      "fine_minimum_MPa": 164.04761158618155,
+      "nominated_reported_selection_mean_MPa": 178.24162487157207,
+      "nominated_reported_selection_gain_MPa": 38.100740527213276,
+      "nominated_fine_minus_best_observed_fine_MPa": 0.0,
+      "r9_minus_fine_for_nominated_MPa": 6.066821453838628,
+      "r9_nominated_minus_shared_start_MPa": -46.227932358765145,
+      "delivered_CAD_mass_kg": 25.558340471787346,
+      "maximum_CAD_mass_error_kg": 3.083755473198835e-12,
+      "max_C_F_force_balance_error": 3.8786191178702244e-07,
+      "online_seconds_before_final_r9": 7.5783304999931715,
+      "coarse_fine_iga_seconds": {
+        "C": 0.4427939999150112,
+        "F": 4.604702599928714
+      },
+      "nominal_r9_shared_start_iga_seconds": 5.16475310001988,
+      "nominal_r9_finalist_iga_seconds": 5.302350400015712,
+      "seed": 13621,
+      "task": "fixed_1_1_mass_0.95",
+      "load": [
+        1.0,
+        1.0
+      ],
+      "method": "neural_dual_signed",
+      "independent": {
+        "8": {
+          "peak_MPa": 172.968156973442,
+          "equilibrium_error": 1.451212961493945e-07,
+          "minus_9mm_for_same_delivered_shape_MPa": 2.8537239334218327
+        },
+        "7": {
+          "peak_MPa": 174.50423479913908,
+          "equilibrium_error": 7.618228171513389e-08,
+          "minus_9mm_for_same_delivered_shape_MPa": 4.38980175911891
+        }
+      }
+    },
+    {
+      "start_shape": [
+        -0.4521377203299888,
+        -0.6941246137553949,
+        0.040000000000000036,
+        -0.020000000000000018
+      ],
+      "nominated_shape": [
+        -1.0,
+        -0.26873928159609617,
+        1.0,
+        1.0
+      ],
+      "delivered_shape": [
+        -1.0,
+        -0.26873928159609617,
+        1.0,
+        1.0
+      ],
+      "start_r9_MPa": 216.34236539878532,
+      "nominated_r9_MPa": 166.85007050728197,
+      "delivered_r9_MPa": 166.85007050728197,
+      "reference_accepted": true,
+      "fine_nominated_MPa": 161.42593409316734,
+      "fine_minimum_MPa": 161.42593409316734,
+      "nominated_reported_selection_mean_MPa": 171.15174067553835,
+      "nominated_reported_selection_gain_MPa": 45.19062472324696,
+      "nominated_fine_minus_best_observed_fine_MPa": 0.0,
+      "r9_minus_fine_for_nominated_MPa": 5.424136414114628,
+      "r9_nominated_minus_shared_start_MPa": -49.49229489150335,
+      "delivered_CAD_mass_kg": 25.558340471787353,
+      "maximum_CAD_mass_error_kg": 1.0658141036401503e-14,
+      "max_C_F_force_balance_error": 3.575344622970835e-07,
+      "online_seconds_before_final_r9": 15.511554799973965,
+      "coarse_fine_iga_seconds": {
+        "C": 0.4500080999569036,
+        "F": 4.600658099981956
+      },
+      "nominal_r9_shared_start_iga_seconds": 5.16475310001988,
+      "nominal_r9_finalist_iga_seconds": 5.197464599972591,
+      "seed": 13621,
+      "task": "fixed_1_1_mass_0.95",
+      "load": [
+        1.0,
+        1.0
+      ],
+      "method": "kernel_dual_joint_proposal_shared_coarse",
+      "independent": {
+        "8": {
+          "peak_MPa": 167.20882996854573,
+          "equilibrium_error": 7.19893231372215e-08,
+          "minus_9mm_for_same_delivered_shape_MPa": 0.3587594612637588
+        },
+        "7": {
+          "peak_MPa": 170.74916763242203,
+          "equilibrium_error": 1.1925537999900897e-07,
+          "minus_9mm_for_same_delivered_shape_MPa": 3.8990971251400595
+        }
+      }
+    },
+    {
+      "start_shape": [
+        -0.4521377203299888,
+        -0.6941246137553949,
+        0.040000000000000036,
+        -0.020000000000000018
+      ],
+      "nominated_shape": [
+        -1.0,
+        -0.26873928159609617,
+        1.0,
+        1.0
+      ],
+      "delivered_shape": [
+        -1.0,
+        -0.26873928159609617,
+        1.0,
+        1.0
+      ],
+      "start_r9_MPa": 216.34236539878532,
+      "nominated_r9_MPa": 166.85007050728197,
+      "delivered_r9_MPa": 166.85007050728197,
+      "reference_accepted": true,
+      "fine_nominated_MPa": 161.42593409316734,
+      "fine_minimum_MPa": 161.42593409316734,
+      "nominated_reported_selection_mean_MPa": 171.15174067553835,
+      "nominated_reported_selection_gain_MPa": 45.19062472324696,
+      "nominated_fine_minus_best_observed_fine_MPa": 0.0,
+      "r9_minus_fine_for_nominated_MPa": 5.424136414114628,
+      "r9_nominated_minus_shared_start_MPa": -49.49229489150335,
+      "delivered_CAD_mass_kg": 25.558340471787353,
+      "maximum_CAD_mass_error_kg": 8.952838470577262e-13,
+      "max_C_F_force_balance_error": 3.9042992628024824e-07,
+      "online_seconds_before_final_r9": 15.860496300039813,
+      "coarse_fine_iga_seconds": {
+        "C": 0.44674260006286204,
+        "F": 4.606681199977174
+      },
+      "nominal_r9_shared_start_iga_seconds": 5.16475310001988,
+      "nominal_r9_finalist_iga_seconds": 5.197464599972591,
+      "seed": 13621,
+      "task": "fixed_1_1_mass_0.95",
+      "load": [
+        1.0,
+        1.0
+      ],
+      "method": "kernel_dual_joint_proposal_full",
+      "independent": {
+        "8": {
+          "peak_MPa": 167.20882996854573,
+          "equilibrium_error": 7.19893231372215e-08,
+          "minus_9mm_for_same_delivered_shape_MPa": 0.3587594612637588
+        },
+        "7": {
+          "peak_MPa": 170.74916763242203,
+          "equilibrium_error": 1.1925537999900897e-07,
+          "minus_9mm_for_same_delivered_shape_MPa": 3.8990971251400595
+        }
+      }
+    },
+    {
+      "start_shape": [
+        -0.4521377203299888,
+        -0.6941246137553949,
+        0.040000000000000036,
+        -0.020000000000000018
+      ],
+      "nominated_shape": [
+        -0.6446490113328014,
+        -0.459557547699183,
+        1.0,
+        0.8465073410725945
+      ],
+      "delivered_shape": [
+        -0.6446490113328014,
+        -0.459557547699183,
+        1.0,
+        0.8465073410725945
+      ],
+      "start_r9_MPa": 108.17111608158642,
+      "nominated_r9_MPa": 96.95706763834954,
+      "delivered_r9_MPa": 96.95706763834954,
+      "reference_accepted": true,
+      "fine_nominated_MPa": 97.05946334993669,
+      "fine_minimum_MPa": 97.05946334993669,
+      "nominated_reported_selection_mean_MPa": 101.46148887998716,
+      "nominated_reported_selection_gain_MPa": 6.709627201599273,
+      "nominated_fine_minus_best_observed_fine_MPa": 0.0,
+      "r9_minus_fine_for_nominated_MPa": -0.10239571158714966,
+      "r9_nominated_minus_shared_start_MPa": -11.214048443236877,
+      "delivered_CAD_mass_kg": 25.55834047178734,
+      "maximum_CAD_mass_error_kg": 1.7763568394002505e-14,
+      "max_C_F_force_balance_error": 1.6776363355283343e-07,
+      "online_seconds_before_final_r9": 41.04846510000061,
+      "coarse_fine_iga_seconds": {
+        "C": 0.4534181000199169,
+        "F": 4.5993212999310344
+      },
+      "nominal_r9_shared_start_iga_seconds": 5.192056600004435,
+      "nominal_r9_finalist_iga_seconds": 5.146383000013884,
+      "seed": 13621,
+      "task": "fixed_1_0.5_mass_0.95",
+      "load": [
+        1.0,
+        0.5
+      ],
+      "method": "neural_dual_joint_proposal",
+      "independent": {
+        "8": {
+          "peak_MPa": 98.82617443514425,
+          "equilibrium_error": 1.5126134450104053e-07,
+          "minus_9mm_for_same_delivered_shape_MPa": 1.8691067967947106
+        },
+        "7": {
+          "peak_MPa": 96.94321825341545,
+          "equilibrium_error": 1.945987454145961e-07,
+          "minus_9mm_for_same_delivered_shape_MPa": -0.01384938493409038
+        }
+      }
+    },
+    {
+      "start_shape": [
+        -0.4521377203299888,
+        -0.6941246137553949,
+        0.040000000000000036,
+        -0.020000000000000018
+      ],
+      "nominated_shape": [
+        -0.6224625230735508,
+        -0.47737573239809084,
+        1.0,
+        0.7652242092805452
+      ],
+      "delivered_shape": [
+        -0.6224625230735508,
+        -0.47737573239809084,
+        1.0,
+        0.7652242092805452
+      ],
+      "start_r9_MPa": 108.17111608158642,
+      "nominated_r9_MPa": 99.08392464146169,
+      "delivered_r9_MPa": 99.08392464146169,
+      "reference_accepted": true,
+      "fine_nominated_MPa": 99.76138028575173,
+      "fine_minimum_MPa": 99.76138028575173,
+      "nominated_reported_selection_mean_MPa": 102.05070261778924,
+      "nominated_reported_selection_gain_MPa": 6.120413463797194,
+      "nominated_fine_minus_best_observed_fine_MPa": 0.0,
+      "r9_minus_fine_for_nominated_MPa": -0.6774556442900348,
+      "r9_nominated_minus_shared_start_MPa": -9.087191440124727,
+      "delivered_CAD_mass_kg": 25.558340471787353,
+      "maximum_CAD_mass_error_kg": 1.4210854715202004e-14,
+      "max_C_F_force_balance_error": 1.6776363355283343e-07,
+      "online_seconds_before_final_r9": 9.982389500015415,
+      "coarse_fine_iga_seconds": {
+        "C": 0.4451661999919452,
+        "F": 4.575877300114371
+      },
+      "nominal_r9_shared_start_iga_seconds": 5.192056600004435,
+      "nominal_r9_finalist_iga_seconds": 5.208327900036238,
+      "seed": 13621,
+      "task": "fixed_1_0.5_mass_0.95",
+      "load": [
+        1.0,
+        0.5
+      ],
+      "method": "neural_dual_signed",
+      "independent": {
+        "8": {
+          "peak_MPa": 97.66127562070604,
+          "equilibrium_error": 6.895541085001836e-08,
+          "minus_9mm_for_same_delivered_shape_MPa": -1.4226490207556566
+        },
+        "7": {
+          "peak_MPa": 97.38369602005547,
+          "equilibrium_error": 2.1797608399486902e-07,
+          "minus_9mm_for_same_delivered_shape_MPa": -1.7002286214062252
+        }
+      }
+    },
+    {
+      "start_shape": [
+        -0.4521377203299888,
+        -0.6941246137553949,
+        0.040000000000000036,
+        -0.020000000000000018
+      ],
+      "nominated_shape": [
+        -0.6260436113231375,
+        -0.47394599948991667,
+        1.0,
+        0.7856490385870198
+      ],
+      "delivered_shape": [
+        -0.6260436113231375,
+        -0.47394599948991667,
+        1.0,
+        0.7856490385870198
+      ],
+      "start_r9_MPa": 108.17111608158642,
+      "nominated_r9_MPa": 99.19257876505363,
+      "delivered_r9_MPa": 99.19257876505363,
+      "reference_accepted": true,
+      "fine_nominated_MPa": 99.12659384911379,
+      "fine_minimum_MPa": 96.22199094366245,
+      "nominated_reported_selection_mean_MPa": 99.79440260756178,
+      "nominated_reported_selection_gain_MPa": 8.37671347402463,
+      "nominated_fine_minus_best_observed_fine_MPa": 2.904602905451341,
+      "r9_minus_fine_for_nominated_MPa": 0.06598491593983624,
+      "r9_nominated_minus_shared_start_MPa": -8.978537316532794,
+      "delivered_CAD_mass_kg": 25.558340471787336,
+      "maximum_CAD_mass_error_kg": 1.0658141036401503e-14,
+      "max_C_F_force_balance_error": 1.6776363355283343e-07,
+      "online_seconds_before_final_r9": 20.588215499999933,
+      "coarse_fine_iga_seconds": {
+        "C": 0.4476003000163473,
+        "F": 4.573672199971043
+      },
+      "nominal_r9_shared_start_iga_seconds": 5.192056600004435,
+      "nominal_r9_finalist_iga_seconds": 5.183712299971376,
+      "seed": 13621,
+      "task": "fixed_1_0.5_mass_0.95",
+      "load": [
+        1.0,
+        0.5
+      ],
+      "method": "kernel_dual_joint_proposal_shared_coarse",
+      "independent": {
+        "8": {
+          "peak_MPa": 97.11113766608858,
+          "equilibrium_error": 7.857268219616749e-08,
+          "minus_9mm_for_same_delivered_shape_MPa": -2.081441098965044
+        },
+        "7": {
+          "peak_MPa": 97.70246684340185,
+          "equilibrium_error": 1.4730229301943224e-07,
+          "minus_9mm_for_same_delivered_shape_MPa": -1.4901119216517742
+        }
+      }
+    },
+    {
+      "start_shape": [
+        -0.4521377203299888,
+        -0.6941246137553949,
+        0.040000000000000036,
+        -0.020000000000000018
+      ],
+      "nominated_shape": [
+        -0.4861060295754108,
+        -0.5338718695639977,
+        1.0,
+        1.0
+      ],
+      "delivered_shape": [
+        -0.4861060295754108,
+        -0.5338718695639977,
+        1.0,
+        1.0
+      ],
+      "start_r9_MPa": 108.17111608158642,
+      "nominated_r9_MPa": 97.78796740548738,
+      "delivered_r9_MPa": 97.78796740548738,
+      "reference_accepted": true,
+      "fine_nominated_MPa": 99.77778376760763,
+      "fine_minimum_MPa": 97.20190300563412,
+      "nominated_reported_selection_mean_MPa": 100.05655041204007,
+      "nominated_reported_selection_gain_MPa": 8.114565669546344,
+      "nominated_fine_minus_best_observed_fine_MPa": 2.575880761973508,
+      "r9_minus_fine_for_nominated_MPa": -1.9898163621202514,
+      "r9_nominated_minus_shared_start_MPa": -10.38314867609904,
+      "delivered_CAD_mass_kg": 25.558340471787346,
+      "maximum_CAD_mass_error_kg": 3.979039320256561e-12,
+      "max_C_F_force_balance_error": 1.6776363355283343e-07,
+      "online_seconds_before_final_r9": 19.626492899958976,
+      "coarse_fine_iga_seconds": {
+        "C": 0.45016969996504486,
+        "F": 4.5791836000280455
+      },
+      "nominal_r9_shared_start_iga_seconds": 5.192056600004435,
+      "nominal_r9_finalist_iga_seconds": 5.138158900022972,
+      "seed": 13621,
+      "task": "fixed_1_0.5_mass_0.95",
+      "load": [
+        1.0,
+        0.5
+      ],
+      "method": "kernel_dual_joint_proposal_full",
+      "independent": {
+        "8": {
+          "peak_MPa": 99.10004420957205,
+          "equilibrium_error": 1.0811288170411439e-07,
+          "minus_9mm_for_same_delivered_shape_MPa": 1.3120768040846684
+        },
+        "7": {
+          "peak_MPa": 99.61876508554263,
+          "equilibrium_error": 1.0689828767927239e-07,
+          "minus_9mm_for_same_delivered_shape_MPa": 1.8307976800552552
+        }
+      }
+    }
+  ]
+}

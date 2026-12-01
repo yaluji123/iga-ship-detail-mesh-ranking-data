@@ -1,0 +1,25 @@
+{
+  "source": "SSC-387 Appendix D p. D-2 and SSC-475 BM-1",
+  "mesh_spacing_mm": 50.0,
+  "nodes": 19202,
+  "gmsh_version": "4.15.2",
+  "elements": {
+    "DECK": 5696,
+    "INSERT": 3779,
+    "STIFFENERS": 152,
+    "EDGE_PROBES": 202
+  },
+  "total_axial_force_n": {
+    "PLATE_ONLY": 1599999.9999999998,
+    "PLATE_AND_STIFFENER": 1757499.9999999998
+  },
+  "loaded_stiffener_node": 4,
+  "published_fine": {
+    "deck_peak_mpa": 196.9,
+    "insert_peak_mpa": 206.3,
+    "stiffener_axial_peak_mpa": 140.3,
+    "edge_axial_peak_mpa": 209.0,
+    "max_abs_ux_mm": 1.506,
+    "max_abs_uy_mm": 0.157
+  }
+}

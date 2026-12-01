@@ -1,0 +1,7 @@
+Case,Envelope,First load coefficient,Second load coefficient
+Hatch corner,Light,1.00,0.00–0.50
+Hatch corner,Nominal,1.00,0.55–1.00
+Hatch corner,High,1.00,0.90–1.30
+Side transition bracket,Light,0.65–0.95,0.65–0.95
+Side transition bracket,Nominal,0.85–1.00,0.80–1.00
+Side transition bracket,High,1.00–1.30,1.00–1.25

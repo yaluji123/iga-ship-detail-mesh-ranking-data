@@ -1,0 +1,154 @@
+{
+  "scope": "Static local-section benchmark; fixed mixtures are deterministic sensitivities.",
+  "loaded_span_hydrostatic_as_model_mm": 600.0,
+  "coefficient_order": [
+    "hydrostatic pressure basis",
+    "upper-platform equipment pressure basis"
+  ],
+  "basis_resultants_XY_kN": [
+    [
+      29.9319654375,
+      8.283492045097933
+    ],
+    [
+      0.0,
+      -61.3125
+    ]
+  ],
+  "basis_moments_about_local_origin_kN_m": [
+    -27.110765690310895,
+    -53.0353125
+  ],
+  "basis_force_max_abs_mismatch_vs_IGA_N": 3.710738383233547e-10,
+  "fixed_cases": {
+    "nominal_reference": {
+      "coefficients_hydrostatic_equipment": [
+        1.0,
+        1.0
+      ],
+      "waterline_mm": 8650.0,
+      "side_pressure_at_bottom_mpa": 0.0316740375,
+      "equipment_pressure_mpa": 0.05,
+      "equipment_force_kN": 61.3125,
+      "equipment_loaded_length_mm": 1730.0,
+      "equipment_loaded_effective_width_mm": 708.8150289017341,
+      "resultant_XY_kN": [
+        29.9319654375,
+        -53.02900795490206
+      ],
+      "resultant_norm_kN": 60.8933349360401,
+      "moment_about_local_origin_kN_m": -80.1460781903109
+    },
+    "equipment_amplitude_half": {
+      "coefficients_hydrostatic_equipment": [
+        1.0,
+        0.5
+      ],
+      "waterline_mm": 8650.0,
+      "side_pressure_at_bottom_mpa": 0.0316740375,
+      "equipment_pressure_mpa": 0.025,
+      "equipment_force_kN": 30.65625,
+      "equipment_loaded_length_mm": 1730.0,
+      "equipment_loaded_effective_width_mm": 708.8150289017341,
+      "resultant_XY_kN": [
+        29.9319654375,
+        -22.372757954902067
+      ],
+      "resultant_norm_kN": 37.369276865632926,
+      "moment_about_local_origin_kN_m": -53.62842194031089
+    },
+    "existing_light_hydro_favored": {
+      "coefficients_hydrostatic_equipment": [
+        0.95,
+        0.65
+      ],
+      "waterline_mm": 8650.0,
+      "side_pressure_at_bottom_mpa": 0.030090335625,
+      "equipment_pressure_mpa": 0.0325,
+      "equipment_force_kN": 39.853125,
+      "equipment_loaded_length_mm": 1730.0,
+      "equipment_loaded_effective_width_mm": 708.8150289017341,
+      "resultant_XY_kN": [
+        28.435367165624996,
+        -31.983807557156965
+      ],
+      "resultant_norm_kN": 42.796425688334715,
+      "moment_about_local_origin_kN_m": -60.22818053079535
+    },
+    "existing_light_equipment_favored": {
+      "coefficients_hydrostatic_equipment": [
+        0.65,
+        0.95
+      ],
+      "waterline_mm": 8650.0,
+      "side_pressure_at_bottom_mpa": 0.020588124375000003,
+      "equipment_pressure_mpa": 0.0475,
+      "equipment_force_kN": 58.246875,
+      "equipment_loaded_length_mm": 1730.0,
+      "equipment_loaded_effective_width_mm": 708.8150289017341,
+      "resultant_XY_kN": [
+        19.455777534375,
+        -52.862605170686344
+      ],
+      "resultant_norm_kN": 56.329231353702724,
+      "moment_about_local_origin_kN_m": -68.00554457370208
+    }
+  },
+  "equal_resultant_companion": {
+    "reference": {
+      "coefficients_hydrostatic_equipment": [
+        0.7977894456979461,
+        0.7977894456979461
+      ],
+      "waterline_mm": 8650.0,
+      "side_pressure_at_bottom_mpa": 0.025269212820140958,
+      "equipment_pressure_mpa": 0.03988947228489731,
+      "equipment_force_kN": 48.91446538935532,
+      "equipment_loaded_length_mm": 1730.0,
+      "equipment_loaded_effective_width_mm": 708.8150289017341,
+      "resultant_XY_kN": [
+        23.879406115033206,
+        -42.305982862253295
+      ],
+      "resultant_norm_kN": 48.58005992532281,
+      "moment_about_local_origin_kN_m": -63.93969529431237
+    },
+    "equipment_half_relative_to_hydro": {
+      "coefficients_hydrostatic_equipment": [
+        1.3,
+        0.65
+      ],
+      "waterline_mm": 8650.0,
+      "side_pressure_at_bottom_mpa": 0.041176248750000005,
+      "equipment_pressure_mpa": 0.0325,
+      "equipment_force_kN": 39.853125,
+      "equipment_loaded_length_mm": 1730.0,
+      "equipment_loaded_effective_width_mm": 708.8150289017341,
+      "resultant_XY_kN": [
+        38.91155506875,
+        -29.084585341372687
+      ],
+      "resultant_norm_kN": 48.58005992532281,
+      "moment_about_local_origin_kN_m": -69.71694852240417
+    }
+  },
+  "equal_resultant_companion_max_archive_von_mises_scaling_error_mpa": 5.684341886080802e-14,
+  "waterline_vs_amplitude_demonstration": {
+    "fixed_basis_scale": 0.65,
+    "baseline_waterline_mm": 8650.0,
+    "waterline_with_matched_horizontal_force_mm": 8039.611190714044,
+    "fixed_scale_wetted_height_mm": 3150.0,
+    "alternative_wetted_height_mm": 2539.6111907140435,
+    "fixed_scale_force_kN_and_moment_kN_m": [
+      19.455777534375,
+      5.3842698293136575,
+      -17.62199769870208
+    ],
+    "alternative_force_kN_and_moment_kN_m": [
+      19.45577753437501,
+      5.578257353771143,
+      -13.318940998314742
+    ],
+    "note": "Analytic resultant comparison; with equal horizontal force the vertical force and moment differ."
+  }
+}

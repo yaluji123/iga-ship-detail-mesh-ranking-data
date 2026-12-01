@@ -1,0 +1,1845 @@
+{
+  "C_archive_count": 24,
+  "fits": [
+    {
+      "seed": 6073,
+      "forecast_metrics": {
+        "neural_start": {
+          "pairs": 99,
+          "wrong_orders": 48,
+          "median_selection_regret_MPa": 1.646146600026995,
+          "median_task_mean_error_MPa": 4.311191993936413,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 6,
+              "selection_regret_MPa": 4.276079488452382,
+              "mean_error_MPa": 6.6535286920614904
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.4371586023628027
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 6,
+              "selection_regret_MPa": 4.501113479574457,
+              "mean_error_MPa": 7.003626165571279
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.5954592908851055
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 6,
+              "selection_regret_MPa": 1.9161921371647281,
+              "mean_error_MPa": 6.565712192137317
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 1.376101062889262,
+              "mean_error_MPa": 0.48771136348394606
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 3.159680823554453,
+              "mean_error_MPa": 6.095505239322267
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.20769816945244202,
+              "mean_error_MPa": 1.152808919851759
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 3.325982211622488,
+              "mean_error_MPa": 7.416772936476059
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.801816479530731
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 4.2177487280405614,
+              "mean_error_MPa": 8.894507878250057
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.3908402450683752,
+              "mean_error_MPa": 2.546668512506932
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 3.8890906802986933,
+              "mean_error_MPa": 8.949175958751306
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.9058234150076601,
+              "mean_error_MPa": 0.6306774549944236
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 7.371029615469894,
+              "mean_error_MPa": 8.568527688676914
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.4172154479364167
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 6,
+              "selection_regret_MPa": 7.617105941849331,
+              "mean_error_MPa": 5.820567508342094
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.7824862663884744,
+              "mean_error_MPa": 2.5744650886006752
+            }
+          ]
+        },
+        "neural_archive": {
+          "pairs": 99,
+          "wrong_orders": 26,
+          "median_selection_regret_MPa": 0.8433144900844098,
+          "median_task_mean_error_MPa": 1.6206693727239745,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.8974966304458576,
+              "mean_error_MPa": 1.798125064761757
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 1.0368109039123397,
+              "mean_error_MPa": 0.7593281526487943
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.9446845170514848,
+              "mean_error_MPa": 1.8927900652836627
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 1.0913798614852226,
+              "mean_error_MPa": 0.7132394530062243
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.264432424157934
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 1.376101062889262,
+              "mean_error_MPa": 1.5223296424658415
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 1.8882950123404498,
+              "mean_error_MPa": 1.7190091029821075
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.20769816945244202,
+              "mean_error_MPa": 0.6840143488837895
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 1.901321531744344,
+              "mean_error_MPa": 2.407582958861576
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.06700615387825337,
+              "mean_error_MPa": 0.4084011132016485
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 6,
+              "selection_regret_MPa": 3.513082476918015,
+              "mean_error_MPa": 3.36703602790609
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 0.3908402450683752,
+              "mean_error_MPa": 0.7078919815902622
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.7891323497229621,
+              "mean_error_MPa": 3.829288507068952
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.4947929523708524
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 3.556916971995804
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.27570277242198243
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 3.3061286217506733,
+              "mean_error_MPa": 2.7788877703473363
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.1942129186050863
+            }
+          ]
+        },
+        "kriging_start": {
+          "pairs": 99,
+          "wrong_orders": 21,
+          "median_selection_regret_MPa": 0.0,
+          "median_task_mean_error_MPa": 2.1485193254134485,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.8974966304458576,
+              "mean_error_MPa": 3.713617243582121
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.3590732301385686
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.9446845170514848,
+              "mean_error_MPa": 3.909115968672643
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.5795800774536701
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 4.786643512116558
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.5096269046342172
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 1.8882950123404498,
+              "mean_error_MPa": 1.8363595568511357
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 1.196987497470218,
+              "mean_error_MPa": 2.013789692985921
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 1.901321531744344,
+              "mean_error_MPa": 2.0595861461106724
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.353652958638179
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 3.513082476918015,
+              "mean_error_MPa": 2.4625501899162203
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 1.6563720491521678,
+              "mean_error_MPa": 2.8739854589677973
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.3148112226353816
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.9189394522917723
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.237452504716225
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.9714495171743124
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 3.4039861197741117
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 0.7824862663884744,
+              "mean_error_MPa": 1.8152473532032047
+            }
+          ]
+        },
+        "kriging_archive": {
+          "pairs": 99,
+          "wrong_orders": 12,
+          "median_selection_regret_MPa": 0.0,
+          "median_task_mean_error_MPa": 2.9835502212281995,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.8974966304458576,
+              "mean_error_MPa": 6.859297300223045
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.3389366017256008
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.9446845170514848,
+              "mean_error_MPa": 7.219836425690369
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.5056162751953253
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 10.158181841559145
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.8230643170853824
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 4.4983439855114735
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.5355191953332564
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 4.95689907212344
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.6410452658052919
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 2.093583270871136,
+              "mean_error_MPa": 4.75631905108894
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.34631419876062636
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 4.101513484040646
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.7310420135339996
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 4.466049424573851
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.9213175881099176
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 5.753144548202437
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.865586958415753
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 6229,
+      "forecast_metrics": {
+        "neural_start": {
+          "pairs": 99,
+          "wrong_orders": 52,
+          "median_selection_regret_MPa": 1.8099110834407242,
+          "median_task_mean_error_MPa": 5.1026657911712165,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 6,
+              "selection_regret_MPa": 4.276079488452382,
+              "mean_error_MPa": 7.033082630454112
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.43789736314067795,
+              "mean_error_MPa": 2.4076363542226034
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 6,
+              "selection_regret_MPa": 4.501113479574457,
+              "mean_error_MPa": 7.403162267772314
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.46093983623447343,
+              "mean_error_MPa": 2.2967210818166337
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 6,
+              "selection_regret_MPa": 1.9161921371647281,
+              "mean_error_MPa": 6.464799963784259
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 1.7036300297167202,
+              "mean_error_MPa": 1.0203300689134878
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 3.159680823554453,
+              "mean_error_MPa": 5.772636215464985
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.21707136078515532,
+              "mean_error_MPa": 1.3094357126805107
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 3.325982211622488,
+              "mean_error_MPa": 7.895891196978698
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.22851263163732938,
+              "mean_error_MPa": 2.972998946246361
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 4.2177487280405614,
+              "mean_error_MPa": 8.90922307942957
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.3908402450683752,
+              "mean_error_MPa": 1.985888978533643
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 3.8890906802986933,
+              "mean_error_MPa": 9.293271048670118
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.805539931424363,
+              "mean_error_MPa": 1.4375250924184797
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 7.371029615469894,
+              "mean_error_MPa": 8.753511349672891
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.7829405339888069,
+              "mean_error_MPa": 0.9510386758993775
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 3.3061286217506733,
+              "mean_error_MPa": 6.852550605546725
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.9237359989124627,
+              "mean_error_MPa": 4.432695366877448
+            }
+          ]
+        },
+        "neural_archive": {
+          "pairs": 99,
+          "wrong_orders": 26,
+          "median_selection_regret_MPa": 0.9342102579819738,
+          "median_task_mean_error_MPa": 1.3244757220496013,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.8974966304458576,
+              "mean_error_MPa": 1.2529541956015577
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 1.0368109039123397,
+              "mean_error_MPa": 1.3298953898039827
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.9446845170514848,
+              "mean_error_MPa": 1.3190560542952199
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 1.0913798614852226,
+              "mean_error_MPa": 1.2867821058702589
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.6643339624245528
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.6776347985097857,
+              "mean_error_MPa": 1.6060322405028415
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 1.8882950123404498,
+              "mean_error_MPa": 3.400263776455944
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.20769816945244202,
+              "mean_error_MPa": 0.9174244223122685
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 1.901321531744344,
+              "mean_error_MPa": 4.048529877876144
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.06700615387825337,
+              "mean_error_MPa": 0.7849098254633304
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 7,
+              "selection_regret_MPa": 3.513082476918015,
+              "mean_error_MPa": 4.467284798351881
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.3908402450683752,
+              "mean_error_MPa": 0.8868928568689342
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 3.8890906802986933,
+              "mean_error_MPa": 4.177520679571165
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.805539931424363,
+              "mean_error_MPa": 0.7843027798084904
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 7.371029615469894,
+              "mean_error_MPa": 3.835317197941322
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.7829405339888069,
+              "mean_error_MPa": 0.5748193045409039
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 3.3061286217506733,
+              "mean_error_MPa": 3.254724040694782
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.9237359989124627,
+              "mean_error_MPa": 0.6161160412736877
+            }
+          ]
+        },
+        "kriging_start": {
+          "pairs": 99,
+          "wrong_orders": 31,
+          "median_selection_regret_MPa": 1.0708360072608514,
+          "median_task_mean_error_MPa": 2.41229967868079,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.8974966304458576,
+              "mean_error_MPa": 5.656865748537337
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.1418832524507025
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.9446845170514848,
+              "mean_error_MPa": 5.954489073395786
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.3461050245038677
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 2.499957490021842,
+              "mean_error_MPa": 7.671052876834551
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.2581833107116154
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 2.7110204709238133,
+              "mean_error_MPa": 2.2758462993000137
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 1.196987497470218,
+              "mean_error_MPa": 1.7301050391039268
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 2.8556681210519628,
+              "mean_error_MPa": 2.668195446717175
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.059074702262927
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 2.984719252194651,
+              "mean_error_MPa": 3.728694383860568
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 1.6563720491521678,
+              "mean_error_MPa": 2.5572479327276767
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 3.8890906802986933,
+              "mean_error_MPa": 2.5487530580615667
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.8066545662757789
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 7.371029615469894,
+              "mean_error_MPa": 3.69425949444539
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.8019978170510058
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 3.3061286217506733,
+              "mean_error_MPa": 5.287511236684793
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.7824862663884744,
+              "mean_error_MPa": 1.4336347959741318
+            }
+          ]
+        },
+        "kriging_archive": {
+          "pairs": 99,
+          "wrong_orders": 18,
+          "median_selection_regret_MPa": 0.0,
+          "median_task_mean_error_MPa": 2.9491311514205023,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 0.8974966304458576,
+              "mean_error_MPa": 7.370099839484635
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.5582787941935805
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 0.9446845170514848,
+              "mean_error_MPa": 7.75627732857825
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.786027307903663
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 11.07921331064001
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.5745030540253353
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 3.936444825558476
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.01403494512894099,
+              "mean_error_MPa": 0.8350396164341305
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 4.248686477806302
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.014761389742091069,
+              "mean_error_MPa": 1.9618174772825285
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 2.093583270871136,
+              "mean_error_MPa": 4.7033899622600135
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.6183831214802922
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 3.9898853094829634
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.4508195014667251,
+              "mean_error_MPa": 0.7859798457948329
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 4.13023088179786
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.7829405339888069,
+              "mean_error_MPa": 1.0328595593151306
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 5.664631885563148
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.9489031959594
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 6451,
+      "forecast_metrics": {
+        "neural_start": {
+          "pairs": 99,
+          "wrong_orders": 34,
+          "median_selection_regret_MPa": 0.839991448417166,
+          "median_task_mean_error_MPa": 4.840798858489773,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.8974966304458576,
+              "mean_error_MPa": 7.650856344886438
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.6745616866093256
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.9446845170514848,
+              "mean_error_MPa": 8.053163804269525
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.7653109244610334
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 6,
+              "selection_regret_MPa": 2.499957490021842,
+              "mean_error_MPa": 7.377350317781941
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.6249425886730222
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 1.8882950123404498,
+              "mean_error_MPa": 4.564460264824595
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.6738183113209117
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 1.901321531744344,
+              "mean_error_MPa": 6.732197112467622
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 3.571341905360748
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 3.513082476918015,
+              "mean_error_MPa": 7.9489486102003415
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.4322087876438845
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 3.8890906802986933,
+              "mean_error_MPa": 9.246281507584815
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.9883316568476004
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 7.371029615469894,
+              "mean_error_MPa": 8.645779481511454
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.9999670994296879
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 3.3061286217506733,
+              "mean_error_MPa": 8.859009610987306
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.7824862663884744,
+              "mean_error_MPa": 5.117137452154952
+            }
+          ]
+        },
+        "neural_archive": {
+          "pairs": 99,
+          "wrong_orders": 37,
+          "median_selection_regret_MPa": 1.5562399701668,
+          "median_task_mean_error_MPa": 2.052564656334977,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.8974966304458576,
+              "mean_error_MPa": 2.0373591594606237
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 1.0368109039123397,
+              "mean_error_MPa": 1.0334838924120504
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.9446845170514848,
+              "mean_error_MPa": 2.1446613192350243
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 1.0913798614852226,
+              "mean_error_MPa": 1.0003352274417239
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 2.499957490021842,
+              "mean_error_MPa": 2.1392967142613086
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.6776347985097857,
+              "mean_error_MPa": 1.6094426629614418
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 1.8882950123404498,
+              "mean_error_MPa": 2.0677701532093296
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.20769816945244202,
+              "mean_error_MPa": 0.5445423917615869
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 1.901321531744344,
+              "mean_error_MPa": 2.9886164249922786
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.06700615387825337,
+              "mean_error_MPa": 0.5780411609801149
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 3.513082476918015,
+              "mean_error_MPa": 3.695976429623033
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 1.6563720491521678,
+              "mean_error_MPa": 0.6394485515053816
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 3.8890906802986933,
+              "mean_error_MPa": 3.8698317293705484
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 1.456107891181432,
+              "mean_error_MPa": 0.8018728656218059
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 7.371029615469894,
+              "mean_error_MPa": 3.831747027959915
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.6921645964412448,
+              "mean_error_MPa": 0.7627521287289027
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 3.3061286217506733,
+              "mean_error_MPa": 2.9322483787667295
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 2.0219564351857002,
+              "mean_error_MPa": 2.122367558840017
+            }
+          ]
+        },
+        "kriging_start": {
+          "pairs": 99,
+          "wrong_orders": 38,
+          "median_selection_regret_MPa": 0.9210905737486712,
+          "median_task_mean_error_MPa": 2.380224739098372,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.8974966304458576,
+              "mean_error_MPa": 5.690294222595139
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.5231469900948411
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.9446845170514848,
+              "mean_error_MPa": 5.989958696227342
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.7023042219757827
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 2.499957490021842,
+              "mean_error_MPa": 8.262003607969495
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.2362131631683653
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 2.7110204709238133,
+              "mean_error_MPa": 2.0987219835431405
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.578220360510835
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 2.8556681210519628,
+              "mean_error_MPa": 2.509523529990531
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.338645434909739
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 5,
+              "selection_regret_MPa": 2.984719252194651,
+              "mean_error_MPa": 3.9067071992172657
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 1.6563720491521678,
+              "mean_error_MPa": 2.4218040432870054
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 3.8890906802986933,
+              "mean_error_MPa": 2.918414135329306
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.5820694604875655
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 7.371029615469894,
+              "mean_error_MPa": 4.142969189396138
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.5835732025616551
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 6,
+              "selection_regret_MPa": 3.3061286217506733,
+              "mean_error_MPa": 6.009460916326441
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 0.7824862663884744,
+              "mean_error_MPa": 1.6186514410113375
+            }
+          ]
+        },
+        "kriging_archive": {
+          "pairs": 99,
+          "wrong_orders": 20,
+          "median_selection_regret_MPa": 0.0,
+          "median_task_mean_error_MPa": 2.8437996895161235,
+          "tasks": [
+            {
+              "name": "light_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 0.8974966304458576,
+              "mean_error_MPa": 7.461911624577698
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.7115625913639463
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 6,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 0.9446845170514848,
+              "mean_error_MPa": 7.854611219968615
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 5,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.003956518992078
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6073,
+              "significant_pairs": 8,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 11.329035531840542
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6073,
+              "significant_pairs": 3,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.7328064992303354
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 5,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 3.3374182275403657
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.01403494512894099,
+              "mean_error_MPa": 0.9120975831776661
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 6,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 3.7527478636203284
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.014761389742091069,
+              "mean_error_MPa": 2.3501811514918813
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6229,
+              "significant_pairs": 7,
+              "wrong_orders": 4,
+              "selection_regret_MPa": 2.093583270871136,
+              "mean_error_MPa": 4.1843725891837895
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6229,
+              "significant_pairs": 4,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 0.6700503147831285
+            },
+            {
+              "name": "light_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 8,
+              "wrong_orders": 2,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 4.757278063017111
+            },
+            {
+              "name": "light_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 2,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.4508195014667251,
+              "mean_error_MPa": 0.9729232180982649
+            },
+            {
+              "name": "nominal_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 9,
+              "wrong_orders": 1,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 4.4690060017852655
+            },
+            {
+              "name": "nominal_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 1,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 1.2185575733745566
+            },
+            {
+              "name": "high_mass_0.95",
+              "seed": 6451,
+              "significant_pairs": 10,
+              "wrong_orders": 3,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 6.345320899850185
+            },
+            {
+              "name": "high_mass_1.05",
+              "seed": 6451,
+              "significant_pairs": 7,
+              "wrong_orders": 0,
+              "selection_regret_MPa": 0.0,
+              "mean_error_MPa": 2.1964467762363085
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "scope": "Measured independent bracket stress on the previous fixed returns, identical regional readout for all coarse forecasts"
+}

@@ -1,0 +1,1142 @@
+{
+  "bracket": {
+    "observations": [
+      {
+        "seed": 3389,
+        "task": "light_mass_0.95",
+        "source": "neural_target",
+        "R": 158.01326507960755,
+        "original": {
+          "predicted_R_mpa": 159.8462559216902,
+          "sd_mpa": 1.1196690797201199,
+          "error_mpa": -1.832990842082637
+        },
+        "diverse": {
+          "predicted_R_mpa": 160.82980456641636,
+          "sd_mpa": 1.216508543299758,
+          "error_mpa": -2.816539486808807
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "light_mass_1.05",
+        "source": "kriging_target",
+        "R": 152.86692087503812,
+        "original": {
+          "predicted_R_mpa": 152.04928826248286,
+          "sd_mpa": 2.112273223407449,
+          "error_mpa": 0.8176326125552578
+        },
+        "diverse": {
+          "predicted_R_mpa": 156.63117543976298,
+          "sd_mpa": 2.0897329308545896,
+          "error_mpa": -3.7642545647248653
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "light_mass_1.05",
+        "source": "neural_target",
+        "R": 153.27836909092034,
+        "original": {
+          "predicted_R_mpa": 153.7115580172076,
+          "sd_mpa": 1.585936958438102,
+          "error_mpa": -0.4331889262872721
+        },
+        "diverse": {
+          "predicted_R_mpa": 157.31967375888763,
+          "sd_mpa": 1.6011206959993025,
+          "error_mpa": -4.041304667967296
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "nominal_mass_0.95",
+        "source": "neural_target",
+        "R": 166.56147152653028,
+        "original": {
+          "predicted_R_mpa": 166.00067055734286,
+          "sd_mpa": 1.4880732566394304,
+          "error_mpa": 0.5608009691874258
+        },
+        "diverse": {
+          "predicted_R_mpa": 167.14240837809007,
+          "sd_mpa": 1.4550863828726202,
+          "error_mpa": -0.5809368515597839
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "nominal_mass_1.05",
+        "source": "kriging_target",
+        "R": 160.91246553783037,
+        "original": {
+          "predicted_R_mpa": 160.0513013616147,
+          "sd_mpa": 2.223430939901254,
+          "error_mpa": 0.8611641762156808
+        },
+        "diverse": {
+          "predicted_R_mpa": 164.8742702456992,
+          "sd_mpa": 2.1996449232847093,
+          "error_mpa": -3.961804707868822
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "nominal_mass_1.05",
+        "source": "neural_target",
+        "R": 161.34565166981128,
+        "original": {
+          "predicted_R_mpa": 161.80165117811475,
+          "sd_mpa": 1.6694146471228366,
+          "error_mpa": -0.4559995083034778
+        },
+        "diverse": {
+          "predicted_R_mpa": 165.59961022037868,
+          "sd_mpa": 1.6854093620611408,
+          "error_mpa": -4.253958550567404
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "high_mass_0.95",
+        "source": "neural_target",
+        "R": 213.61009775811578,
+        "original": {
+          "predicted_R_mpa": 212.70223527251136,
+          "sd_mpa": 1.130337566847502,
+          "error_mpa": 0.9078624856044257
+        },
+        "diverse": {
+          "predicted_R_mpa": 215.10857242731453,
+          "sd_mpa": 1.6835760242482043,
+          "error_mpa": -1.4984746691987425
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "high_mass_1.05",
+        "source": "kriging_target",
+        "R": 200.2620133346416,
+        "original": {
+          "predicted_R_mpa": 193.6403935102135,
+          "sd_mpa": 2.368733606785186,
+          "error_mpa": 6.621619824428109
+        },
+        "diverse": {
+          "predicted_R_mpa": 199.11226235473177,
+          "sd_mpa": 1.7648811545755592,
+          "error_mpa": 1.1497509799098395
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "high_mass_1.05",
+        "source": "neural_target",
+        "R": 201.8011481493838,
+        "original": {
+          "predicted_R_mpa": 202.36646713484416,
+          "sd_mpa": 2.082418079408583,
+          "error_mpa": -0.5653189854603511
+        },
+        "diverse": {
+          "predicted_R_mpa": 207.0426462997238,
+          "sd_mpa": 2.1140262649098673,
+          "error_mpa": -5.241498150339993
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "light_mass_0.95",
+        "source": "kriging_target",
+        "R": 166.42273920793298,
+        "original": {
+          "predicted_R_mpa": 161.79138531154825,
+          "sd_mpa": 1.4206802487046284,
+          "error_mpa": 4.631353896384724
+        },
+        "diverse": {
+          "predicted_R_mpa": 163.6399519305215,
+          "sd_mpa": 1.7800752908589386,
+          "error_mpa": 2.7827872774114724
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "light_mass_0.95",
+        "source": "neural_target",
+        "R": 162.97526666987278,
+        "original": {
+          "predicted_R_mpa": 158.32337709621405,
+          "sd_mpa": 1.633980374908138,
+          "error_mpa": 4.651889573658735
+        },
+        "diverse": {
+          "predicted_R_mpa": 161.5161553288831,
+          "sd_mpa": 1.5220764036008472,
+          "error_mpa": 1.4591113409896934
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "light_mass_1.05",
+        "source": "kriging_target",
+        "R": 154.56012520771634,
+        "original": {
+          "predicted_R_mpa": 152.73838912199244,
+          "sd_mpa": 3.334752130153935,
+          "error_mpa": 1.8217360857238987
+        },
+        "diverse": {
+          "predicted_R_mpa": 154.10479764614473,
+          "sd_mpa": 2.1891916882564963,
+          "error_mpa": 0.4553275615716075
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "light_mass_1.05",
+        "source": "neural_target",
+        "R": 158.37591102665942,
+        "original": {
+          "predicted_R_mpa": 152.2856338192275,
+          "sd_mpa": 2.6121709479772055,
+          "error_mpa": 6.09027720743191
+        },
+        "diverse": {
+          "predicted_R_mpa": 155.413653416839,
+          "sd_mpa": 1.8165393646763126,
+          "error_mpa": 2.9622576098204263
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "nominal_mass_0.95",
+        "source": "kriging_target",
+        "R": 175.0047874104633,
+        "original": {
+          "predicted_R_mpa": 170.58252226682478,
+          "sd_mpa": 1.6263655736414897,
+          "error_mpa": 4.422265143638526
+        },
+        "diverse": {
+          "predicted_R_mpa": 172.72858967884204,
+          "sd_mpa": 1.8869046077435163,
+          "error_mpa": 2.2761977316212665
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "nominal_mass_0.95",
+        "source": "neural_target",
+        "R": 171.55595960961423,
+        "original": {
+          "predicted_R_mpa": 166.65437704400208,
+          "sd_mpa": 1.7202886567853717,
+          "error_mpa": 4.901582565612159
+        },
+        "diverse": {
+          "predicted_R_mpa": 170.01555340548535,
+          "sd_mpa": 1.6021980201884343,
+          "error_mpa": 1.5404062041288853
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "nominal_mass_1.05",
+        "source": "kriging_target",
+        "R": 162.6948686397014,
+        "original": {
+          "predicted_R_mpa": 160.77730064575573,
+          "sd_mpa": 3.5102784389127413,
+          "error_mpa": 1.9175679939456813
+        },
+        "diverse": {
+          "predicted_R_mpa": 162.21561720628878,
+          "sd_mpa": 2.304441877555958,
+          "error_mpa": 0.4792514334126281
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "nominal_mass_1.05",
+        "source": "neural_target",
+        "R": 167.22565667599008,
+        "original": {
+          "predicted_R_mpa": 159.86797125318054,
+          "sd_mpa": 2.964151081411183,
+          "error_mpa": 7.3576854228095385
+        },
+        "diverse": {
+          "predicted_R_mpa": 163.18814850744945,
+          "sd_mpa": 2.0689422755957487,
+          "error_mpa": 4.037508168540626
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "high_mass_0.95",
+        "source": "kriging_target",
+        "R": 211.1606264068411,
+        "original": {
+          "predicted_R_mpa": 213.96934636166344,
+          "sd_mpa": 1.148513887028018,
+          "error_mpa": -2.808719954822351
+        },
+        "diverse": {
+          "predicted_R_mpa": 214.60820604201632,
+          "sd_mpa": 1.986211173159187,
+          "error_mpa": -3.447579635175231
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "high_mass_0.95",
+        "source": "neural_target",
+        "R": 215.28669587682992,
+        "original": {
+          "predicted_R_mpa": 207.9014987181386,
+          "sd_mpa": 2.2286519468745447,
+          "error_mpa": 7.385197158691312
+        },
+        "diverse": {
+          "predicted_R_mpa": 213.0059145758106,
+          "sd_mpa": 1.791825247236215,
+          "error_mpa": 2.280781301019317
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "high_mass_1.05",
+        "source": "kriging_target",
+        "R": 200.2928398890781,
+        "original": {
+          "predicted_R_mpa": 196.02812658355916,
+          "sd_mpa": 1.8318172228944585,
+          "error_mpa": 4.264713305518939
+        },
+        "diverse": {
+          "predicted_R_mpa": 200.12639290677924,
+          "sd_mpa": 2.1648979753676456,
+          "error_mpa": 0.1664469822988508
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "high_mass_1.05",
+        "source": "neural_target",
+        "R": 209.03207386515993,
+        "original": {
+          "predicted_R_mpa": 199.96311683118398,
+          "sd_mpa": 3.7039043326346306,
+          "error_mpa": 9.068957033975948
+        },
+        "diverse": {
+          "predicted_R_mpa": 204.32569831545226,
+          "sd_mpa": 2.4037683423378318,
+          "error_mpa": 4.706375549707673
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "light_mass_0.95",
+        "source": "kriging_target",
+        "R": 162.96018179805515,
+        "original": {
+          "predicted_R_mpa": 159.05118220869613,
+          "sd_mpa": 1.3370387991260015,
+          "error_mpa": 3.908999589359013
+        },
+        "diverse": {
+          "predicted_R_mpa": 162.0596655245879,
+          "sd_mpa": 1.279076483095653,
+          "error_mpa": 0.9005162734672467
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "light_mass_0.95",
+        "source": "neural_target",
+        "R": 168.82769221180482,
+        "original": {
+          "predicted_R_mpa": 162.9411508975099,
+          "sd_mpa": 1.5790592417718896,
+          "error_mpa": 5.886541314294902
+        },
+        "diverse": {
+          "predicted_R_mpa": 166.73618776812958,
+          "sd_mpa": 1.408625869787064,
+          "error_mpa": 2.091504443675234
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "light_mass_1.05",
+        "source": "kriging_target",
+        "R": 153.24066080715255,
+        "original": {
+          "predicted_R_mpa": 152.3216812303047,
+          "sd_mpa": 1.8508433202118857,
+          "error_mpa": 0.9189795768478461
+        },
+        "diverse": {
+          "predicted_R_mpa": 157.8367582007333,
+          "sd_mpa": 1.6731745638470095,
+          "error_mpa": -4.596097393580749
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "light_mass_1.05",
+        "source": "neural_target",
+        "R": 152.3174665549474,
+        "original": {
+          "predicted_R_mpa": 150.28682513770192,
+          "sd_mpa": 1.3535615670160914,
+          "error_mpa": 2.0306414172454765
+        },
+        "diverse": {
+          "predicted_R_mpa": 154.99841753024344,
+          "sd_mpa": 1.939062736526632,
+          "error_mpa": -2.6809509752960423
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "nominal_mass_0.95",
+        "source": "kriging_target",
+        "R": 174.96947995679093,
+        "original": {
+          "predicted_R_mpa": 165.61669933594445,
+          "sd_mpa": 1.5471220056309414,
+          "error_mpa": 9.352780620846488
+        },
+        "diverse": {
+          "predicted_R_mpa": 169.5203695791444,
+          "sd_mpa": 1.249595508855844,
+          "error_mpa": 5.449110377646548
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "nominal_mass_0.95",
+        "source": "neural_target",
+        "R": 177.71336022295245,
+        "original": {
+          "predicted_R_mpa": 171.51701427855016,
+          "sd_mpa": 1.662174833843342,
+          "error_mpa": 6.196345944402282
+        },
+        "diverse": {
+          "predicted_R_mpa": 175.51177969312405,
+          "sd_mpa": 1.4827828647677648,
+          "error_mpa": 2.201580529828391
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "nominal_mass_1.05",
+        "source": "kriging_target",
+        "R": 161.3059587310211,
+        "original": {
+          "predicted_R_mpa": 160.33863414375224,
+          "sd_mpa": 1.9482627489419577,
+          "error_mpa": 0.9673245872688483
+        },
+        "diverse": {
+          "predicted_R_mpa": 166.14390181626652,
+          "sd_mpa": 1.7612610664955208,
+          "error_mpa": -4.837943085245428
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "nominal_mass_1.05",
+        "source": "neural_target",
+        "R": 160.33417533990433,
+        "original": {
+          "predicted_R_mpa": 158.19665803734475,
+          "sd_mpa": 1.4248068713909168,
+          "error_mpa": 2.137517302559587
+        },
+        "diverse": {
+          "predicted_R_mpa": 163.15619536827896,
+          "sd_mpa": 2.041146096826013,
+          "error_mpa": -2.8220200283746237
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "high_mass_0.95",
+        "source": "kriging_target",
+        "R": 217.7068935226355,
+        "original": {
+          "predicted_R_mpa": 207.00042689986597,
+          "sd_mpa": 2.023118124961345,
+          "error_mpa": 10.70646662276954
+        },
+        "diverse": {
+          "predicted_R_mpa": 211.5138125147147,
+          "sd_mpa": 1.6883391504267975,
+          "error_mpa": 6.193081007920824
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "high_mass_0.95",
+        "source": "neural_target",
+        "R": 217.239978429799,
+        "original": {
+          "predicted_R_mpa": 209.5713676396267,
+          "sd_mpa": 1.6101606743604535,
+          "error_mpa": 7.668610790172323
+        },
+        "diverse": {
+          "predicted_R_mpa": 213.2920594731229,
+          "sd_mpa": 1.804295284764449,
+          "error_mpa": 3.9479189566761193
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "high_mass_1.05",
+        "source": "kriging_target",
+        "R": 200.74597522366508,
+        "original": {
+          "predicted_R_mpa": 200.9485252188697,
+          "sd_mpa": 3.039297683724495,
+          "error_mpa": -0.20254999520460615
+        },
+        "diverse": {
+          "predicted_R_mpa": 208.08132909861382,
+          "sd_mpa": 2.7082873999118546,
+          "error_mpa": -7.335353874948737
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "high_mass_1.05",
+        "source": "neural_target",
+        "R": 200.64306254027736,
+        "original": {
+          "predicted_R_mpa": 198.5679894967518,
+          "sd_mpa": 1.7161074435121046,
+          "error_mpa": 2.075073043525549
+        },
+        "diverse": {
+          "predicted_R_mpa": 203.3662072892869,
+          "sd_mpa": 2.5270036467220134,
+          "error_mpa": -2.723144749009549
+        }
+      }
+    ],
+    "n": 33,
+    "overlapping_geometries_excluded": 3,
+    "metrics": {
+      "original": {
+        "mae_mpa": 3.7706168023283277,
+        "median_abs_error_mpa": 2.808719954822351,
+        "underestimates_above_3_mpa": 16
+      },
+      "diverse": {
+        "mae_mpa": 3.0206598521306884,
+        "median_abs_error_mpa": 2.816539486808807,
+        "underestimates_above_3_mpa": 5
+      }
+    }
+  },
+  "hatch_flex": {
+    "observations": [
+      {
+        "seed": 3389,
+        "task": "light_clearance",
+        "source": "kriging_target",
+        "R": 196.4750946796137,
+        "original": {
+          "predicted_R_mpa": 196.20195584544908,
+          "sd_mpa": 0.10692376008250078,
+          "error_mpa": 0.2731388341646266
+        },
+        "diverse": {
+          "predicted_R_mpa": 195.98003570696153,
+          "sd_mpa": 0.2956068387531164,
+          "error_mpa": 0.49505897265217413
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "light_clearance",
+        "source": "neural_target",
+        "R": 196.5087376959572,
+        "original": {
+          "predicted_R_mpa": 196.23587857821656,
+          "sd_mpa": 0.17638038799091565,
+          "error_mpa": 0.2728591177406372
+        },
+        "diverse": {
+          "predicted_R_mpa": 196.05264612685275,
+          "sd_mpa": 0.15958020196624387,
+          "error_mpa": 0.45609156910444426
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "light_larger_aperture",
+        "source": "kriging_target",
+        "R": 196.66594155995944,
+        "original": {
+          "predicted_R_mpa": 196.23706368952543,
+          "sd_mpa": 0.057199427228679656,
+          "error_mpa": 0.4288778704340075
+        },
+        "diverse": {
+          "predicted_R_mpa": 196.13901177135097,
+          "sd_mpa": 0.1967158585443847,
+          "error_mpa": 0.5269297886084701
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "light_larger_aperture",
+        "source": "neural_target",
+        "R": 196.0575394889236,
+        "original": {
+          "predicted_R_mpa": 195.77437881231745,
+          "sd_mpa": 0.16201568871045152,
+          "error_mpa": 0.2831606766061441
+        },
+        "diverse": {
+          "predicted_R_mpa": 195.41928880781262,
+          "sd_mpa": 0.2699082653053698,
+          "error_mpa": 0.6382506811109749
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "nominal_clearance",
+        "source": "kriging_target",
+        "R": 204.9448014867532,
+        "original": {
+          "predicted_R_mpa": 203.41869665411784,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5261048326353546
+        },
+        "diverse": {
+          "predicted_R_mpa": 203.5178035746507,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.426997912102479
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "nominal_clearance",
+        "source": "neural_target",
+        "R": 204.86775379056036,
+        "original": {
+          "predicted_R_mpa": 203.3429093073229,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5248444832374446
+        },
+        "diverse": {
+          "predicted_R_mpa": 203.4420162278558,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.425737562704569
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "nominal_larger_aperture",
+        "source": "kriging_target",
+        "R": 206.79885549702908,
+        "original": {
+          "predicted_R_mpa": 205.20944933738102,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.589406159648064
+        },
+        "diverse": {
+          "predicted_R_mpa": 205.323723208283,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.4751322887460674
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "nominal_larger_aperture",
+        "source": "neural_target",
+        "R": 204.36392010285584,
+        "original": {
+          "predicted_R_mpa": 202.80784066386101,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5560794389948285
+        },
+        "diverse": {
+          "predicted_R_mpa": 202.922114534763,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.441805568092832
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "high_clearance",
+        "source": "kriging_target",
+        "R": 209.69500022058227,
+        "original": {
+          "predicted_R_mpa": 208.1670198039499,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5279804166323743
+        },
+        "diverse": {
+          "predicted_R_mpa": 208.2808531862207,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.4141470343615765
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "high_clearance",
+        "source": "neural_target",
+        "R": 209.05771698452563,
+        "original": {
+          "predicted_R_mpa": 207.53834348987476,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5193734946508641
+        },
+        "diverse": {
+          "predicted_R_mpa": 207.65217687214556,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.4055401123800664
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "high_larger_aperture",
+        "source": "kriging_target",
+        "R": 209.5086840828412,
+        "original": {
+          "predicted_R_mpa": 207.96050899385338,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5481750889878185
+        },
+        "diverse": {
+          "predicted_R_mpa": 208.08307757390043,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.4256065089407741
+        }
+      },
+      {
+        "seed": 3389,
+        "task": "high_larger_aperture",
+        "source": "neural_target",
+        "R": 209.1359402164931,
+        "original": {
+          "predicted_R_mpa": 207.59282886529806,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5431113511950514
+        },
+        "diverse": {
+          "predicted_R_mpa": 207.7153974453451,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.420542771148007
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "light_clearance",
+        "source": "kriging_target",
+        "R": 196.68032486859448,
+        "original": {
+          "predicted_R_mpa": 196.12099676183192,
+          "sd_mpa": 0.1250782546783023,
+          "error_mpa": 0.559328106762564
+        },
+        "diverse": {
+          "predicted_R_mpa": 196.14674027860002,
+          "sd_mpa": 0.25255161356237965,
+          "error_mpa": 0.5335845899944616
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "light_clearance",
+        "source": "neural_target",
+        "R": 196.3865470585452,
+        "original": {
+          "predicted_R_mpa": 196.00098979367488,
+          "sd_mpa": 0.23576853345600296,
+          "error_mpa": 0.3855572648703287
+        },
+        "diverse": {
+          "predicted_R_mpa": 195.750372558441,
+          "sd_mpa": 0.2762550214545356,
+          "error_mpa": 0.6361745001042038
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "light_larger_aperture",
+        "source": "kriging_target",
+        "R": 196.69679360453273,
+        "original": {
+          "predicted_R_mpa": 196.08463688606807,
+          "sd_mpa": 0.10354920290753486,
+          "error_mpa": 0.6121567184646608
+        },
+        "diverse": {
+          "predicted_R_mpa": 196.15182227083463,
+          "sd_mpa": 0.20556966566447823,
+          "error_mpa": 0.5449713336981006
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "light_larger_aperture",
+        "source": "neural_target",
+        "R": 196.43650291343974,
+        "original": {
+          "predicted_R_mpa": 196.04369728621162,
+          "sd_mpa": 0.2517592362489936,
+          "error_mpa": 0.39280562722811396
+        },
+        "diverse": {
+          "predicted_R_mpa": 195.8060630635353,
+          "sd_mpa": 0.32230613428822635,
+          "error_mpa": 0.6304398499044339
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "nominal_clearance",
+        "source": "kriging_target",
+        "R": 204.71476016367734,
+        "original": {
+          "predicted_R_mpa": 203.10311834557152,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.6116418181058236
+        },
+        "diverse": {
+          "predicted_R_mpa": 203.2062234504212,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5085367132561487
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "nominal_clearance",
+        "source": "neural_target",
+        "R": 204.5511427335776,
+        "original": {
+          "predicted_R_mpa": 202.94168176023217,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.6094609733454206
+        },
+        "diverse": {
+          "predicted_R_mpa": 203.04478686508185,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5063558684957457
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "nominal_larger_aperture",
+        "source": "kriging_target",
+        "R": 204.5515641892792,
+        "original": {
+          "predicted_R_mpa": 202.92020785758874,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.631356331690455
+        },
+        "diverse": {
+          "predicted_R_mpa": 203.02983272559237,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5217314636868196
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "nominal_larger_aperture",
+        "source": "neural_target",
+        "R": 204.4463147437669,
+        "original": {
+          "predicted_R_mpa": 202.81639918362137,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.6299155601455197
+        },
+        "diverse": {
+          "predicted_R_mpa": 202.926024051625,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5202906921418844
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "high_clearance",
+        "source": "kriging_target",
+        "R": 209.26254142383277,
+        "original": {
+          "predicted_R_mpa": 207.64238186439096,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.6201595594418166
+        },
+        "diverse": {
+          "predicted_R_mpa": 207.77035733023652,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.4921840935962507
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "high_clearance",
+        "source": "neural_target",
+        "R": 209.2672922328231,
+        "original": {
+          "predicted_R_mpa": 207.64721353884124,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.620078693981867
+        },
+        "diverse": {
+          "predicted_R_mpa": 207.7751890046868,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.4921032281363011
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "high_larger_aperture",
+        "source": "kriging_target",
+        "R": 209.00859903930217,
+        "original": {
+          "predicted_R_mpa": 207.37820928801872,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.6303897512834453
+        },
+        "diverse": {
+          "predicted_R_mpa": 207.50896223059766,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.4996368087045084
+        }
+      },
+      {
+        "seed": 3527,
+        "task": "high_larger_aperture",
+        "source": "neural_target",
+        "R": 209.25324777717663,
+        "original": {
+          "predicted_R_mpa": 207.6195682919468,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.633679485229834
+        },
+        "diverse": {
+          "predicted_R_mpa": 207.75032123452573,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.502926542650897
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "light_clearance",
+        "source": "kriging_target",
+        "R": 196.5817445255711,
+        "original": {
+          "predicted_R_mpa": 196.26739707184635,
+          "sd_mpa": 0.07353804472961377,
+          "error_mpa": 0.31434745372476414
+        },
+        "diverse": {
+          "predicted_R_mpa": 196.14236893541633,
+          "sd_mpa": 0.2385573106457154,
+          "error_mpa": 0.439375590154782
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "light_clearance",
+        "source": "neural_target",
+        "R": 196.30299171151327,
+        "original": {
+          "predicted_R_mpa": 196.12090072720923,
+          "sd_mpa": 0.17591166312082457,
+          "error_mpa": 0.1820909843040397
+        },
+        "diverse": {
+          "predicted_R_mpa": 195.83248730826122,
+          "sd_mpa": 0.21215234142064018,
+          "error_mpa": 0.47050440325205045
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "light_larger_aperture",
+        "source": "kriging_target",
+        "R": 196.20976231696568,
+        "original": {
+          "predicted_R_mpa": 195.80552132350914,
+          "sd_mpa": 0.19567146236110838,
+          "error_mpa": 0.40424099345653985
+        },
+        "diverse": {
+          "predicted_R_mpa": 195.56000855994662,
+          "sd_mpa": 0.38227699259841064,
+          "error_mpa": 0.6497537570190559
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "light_larger_aperture",
+        "source": "neural_target",
+        "R": 196.43883567796922,
+        "original": {
+          "predicted_R_mpa": 196.17609212612874,
+          "sd_mpa": 0.15774501191161436,
+          "error_mpa": 0.2627435518404866
+        },
+        "diverse": {
+          "predicted_R_mpa": 195.98673235297363,
+          "sd_mpa": 0.19828743369336752,
+          "error_mpa": 0.4521033249955906
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "nominal_clearance",
+        "source": "kriging_target",
+        "R": 204.63774166344467,
+        "original": {
+          "predicted_R_mpa": 203.18649767572938,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.4512439877152872
+        },
+        "diverse": {
+          "predicted_R_mpa": 203.29666064572604,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.3410810177186363
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "nominal_clearance",
+        "source": "neural_target",
+        "R": 205.04325377016858,
+        "original": {
+          "predicted_R_mpa": 203.5866675647114,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.456586205457171
+        },
+        "diverse": {
+          "predicted_R_mpa": 203.69683053470806,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.3464232354605201
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "nominal_larger_aperture",
+        "source": "kriging_target",
+        "R": 206.20416916977592,
+        "original": {
+          "predicted_R_mpa": 204.70409594592172,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.5000732238542014
+        },
+        "diverse": {
+          "predicted_R_mpa": 204.82213313262355,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.3820360371523748
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "nominal_larger_aperture",
+        "source": "neural_target",
+        "R": 205.11887940039816,
+        "original": {
+          "predicted_R_mpa": 203.6337163291086,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.4851630712895485
+        },
+        "diverse": {
+          "predicted_R_mpa": 203.75175351581044,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.3671258845877219
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "high_clearance",
+        "source": "kriging_target",
+        "R": 209.56197208808246,
+        "original": {
+          "predicted_R_mpa": 209.2619450083247,
+          "sd_mpa": 0.09300824563428889,
+          "error_mpa": 0.30002707975776843
+        },
+        "diverse": {
+          "predicted_R_mpa": 208.22424685148147,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.3377252366009884
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "high_clearance",
+        "source": "neural_target",
+        "R": 209.1400887057718,
+        "original": {
+          "predicted_R_mpa": 208.87332147368002,
+          "sd_mpa": 0.08287913558534618,
+          "error_mpa": 0.2667672320917802
+        },
+        "diverse": {
+          "predicted_R_mpa": 207.8080685966394,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.3320201091324009
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "high_larger_aperture",
+        "source": "kriging_target",
+        "R": 209.7229918252655,
+        "original": {
+          "predicted_R_mpa": 209.4336777317255,
+          "sd_mpa": 0.05726036167835,
+          "error_mpa": 0.2893140935399856
+        },
+        "diverse": {
+          "predicted_R_mpa": 208.36942444018018,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.353567385085313
+        }
+      },
+      {
+        "seed": 3691,
+        "task": "high_larger_aperture",
+        "source": "neural_target",
+        "R": 209.1242525977169,
+        "original": {
+          "predicted_R_mpa": 208.84252380300404,
+          "sd_mpa": 0.09133300194903161,
+          "error_mpa": 0.28172879471284773
+        },
+        "diverse": {
+          "predicted_R_mpa": 207.77879245575883,
+          "sd_mpa": 0.0,
+          "error_mpa": 1.345460141958057
+        }
+      }
+    ],
+    "n": 36,
+    "overlapping_geometries_excluded": 0,
+    "metrics": {
+      "original": {
+        "mae_mpa": 1.0201102313117079,
+        "median_abs_error_mpa": 1.4708746383733597,
+        "underestimates_above_3_mpa": 0
+      },
+      "diverse": {
+        "mae_mpa": 1.1321653493733246,
+        "median_abs_error_mpa": 1.3603466348365174,
+        "underestimates_above_3_mpa": 0
+      }
+    }
+  }
+}

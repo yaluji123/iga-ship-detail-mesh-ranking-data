@@ -1,0 +1,4315 @@
+{
+  "case": "hatch_flex",
+  "seed": 8923,
+  "training_seed": 8923,
+  "offline_training": {
+    "with_peak_rank": {
+      "train_seconds": 3.8871357000025455,
+      "coarse": {
+        "epochs": 260,
+        "rank": 12,
+        "derivative_weight": 0.6,
+        "goal_weight": 0.0,
+        "seed": 8923,
+        "fit_seconds": 3.392816599982325,
+        "retained_training_variation": 0.9842337949638635
+      },
+      "fine_epochs": 180,
+      "fine_rank": 12,
+      "rank_weight": 0.35,
+      "peak_aware": false,
+      "reserved_peak_modes": 0,
+      "fine_peak_weight": 0.0,
+      "mesh_transfer": false,
+      "toe_competition": false
+    }
+  },
+  "coarse_training_shapes": 96,
+  "fine_training_shapes": 20,
+  "signed_observation_components_per_load": 659,
+  "source_sha256": "706575b2bdd8c1b9d59402880d9ff50fb3da08c4e2011be2235206507995ee46",
+  "paired_sha256": "48ad8db43342474b6ff10e872a39afad739718798638341a489130ac112544f8",
+  "tasks": [
+    {
+      "name": "light_clearance",
+      "loads": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "limit": 1.0,
+      "methods": [
+        {
+          "method": "neural_regional_promotion_pool",
+          "schedule": "CFCCFCFCCF",
+          "calls": {
+            "C": 6,
+            "F": 4
+          },
+          "online_seconds": 23.814056200004416,
+          "events": [
+            {
+              "level": "C",
+              "normalized": [
+                -0.2,
+                0.5,
+                -0.07162899340806951,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 204.0587042891918,
+              "geometry_ratio": 1.0,
+              "equilibrium_error": 1.0607209766194936e-10,
+              "iga_seconds": 0.11589180000009947,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 204.0587042891918,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.2,
+                0.5,
+                -0.07162899340806951,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 202.67332264834238,
+              "geometry_ratio": 1.0,
+              "equilibrium_error": 5.7723518693819643e-11,
+              "iga_seconds": 1.397382099996321,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 202.6732799924989,
+                "sampling_gap_mpa": 4.265584348672746e-05
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.2730679002599175,
+                -0.7126042971014975,
+                0.12307015416203684,
+                0.31669284194707864,
+                0.3454388059773348,
+                0.11130707874894141,
+                -0.48012229219079006
+              ],
+              "peak_mpa": 194.30586048537378,
+              "geometry_ratio": 1.0097269910498023,
+              "equilibrium_error": 6.525369826704266e-12,
+              "iga_seconds": 0.11102899999241345,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "gradient_proposals": 2,
+                "gradient_iterations": 16,
+                "expected_improvement_mpa": 10.021233347756558,
+                "predicted_peak_mpa": 192.56761549670264,
+                "candidate_pool_size": 719,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 194.30586048537378,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.28103226848508284,
+                -0.7126042971014976,
+                0.12635540916328797,
+                0.3166928419470787,
+                0.3671789593069078,
+                0.11130707874894141,
+                -0.48012229219079017
+              ],
+              "peak_mpa": 194.43843837882883,
+              "geometry_ratio": 1.0097754569401678,
+              "equilibrium_error": 6.3152401708066484e-12,
+              "iga_seconds": 0.11028009999427013,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.2730679002599175,
+                    -0.7126042971014975,
+                    0.12307015416203684,
+                    0.31669284194707864,
+                    0.3454388059773348,
+                    0.11130707874894141,
+                    -0.48012229219079006
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 196.76383641604224,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 28,
+                "expected_improvement_mpa": 4.193745149060526,
+                "predicted_peak_mpa": 192.57009126698176,
+                "candidate_pool_size": 715,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 194.43843837882883,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.2730679002599175,
+                -0.7126042971014975,
+                0.12307015416203684,
+                0.31669284194707864,
+                0.3454388059773348,
+                0.11130707874894141,
+                -0.48012229219079006
+              ],
+              "peak_mpa": 194.07644956683927,
+              "geometry_ratio": 1.0097269910498023,
+              "equilibrium_error": 5.42125827263272e-12,
+              "iga_seconds": 1.368316700012656,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 5.825012428416931,
+                "predicted_peak_mpa": 196.76383641604224,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 193.94384771597834,
+                "sampling_gap_mpa": 0.13260185086093657
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.4162551631650726,
+                -1.0,
+                0.19889717738461632,
+                0.9223299673702566,
+                0.8267956184535198,
+                0.47587809360205446,
+                -0.7457864531893281
+              ],
+              "peak_mpa": 193.30320995232307,
+              "geometry_ratio": 1.0121866573165768,
+              "equilibrium_error": 1.7526881129015243e-09,
+              "iga_seconds": 0.11087150001549162,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.28103226848508284,
+                    -0.7126042971014976,
+                    0.12635540916328797,
+                    0.3166928419470787,
+                    0.3671789593069078,
+                    0.11130707874894141,
+                    -0.48012229219079017
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 196.44105803397986,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 18,
+                "expected_improvement_mpa": 4.442033147150508,
+                "predicted_peak_mpa": 191.99902488682935,
+                "candidate_pool_size": 783,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 193.30320995232307,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.4162551631650726,
+                -1.0,
+                0.19889717738461632,
+                0.9223299673702566,
+                0.8267956184535198,
+                0.47587809360205446,
+                -0.7457864531893281
+              ],
+              "peak_mpa": 193.643988101305,
+              "geometry_ratio": 1.0121866573165768,
+              "equilibrium_error": 4.0079466998577115e-11,
+              "iga_seconds": 1.8116051999968477,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 0.33722882881545324,
+                "predicted_peak_mpa": 196.41146464821009,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 193.64391479478178,
+                "sampling_gap_mpa": 7.330652323389586e-05
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.4312354700823353,
+                -0.9999553463549942,
+                0.2024754093766365,
+                1.0,
+                0.774987600473658,
+                0.4922602187990332,
+                -0.9211654943119449
+              ],
+              "peak_mpa": 193.54813820446523,
+              "geometry_ratio": 1.0123399875650239,
+              "equilibrium_error": 1.562771358294413e-09,
+              "iga_seconds": 0.120817499991972,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.28103226848508284,
+                    -0.7126042971014976,
+                    0.12635540916328797,
+                    0.3166928419470787,
+                    0.3671789593069078,
+                    0.11130707874894141,
+                    -0.48012229219079017
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 196.3007305138498,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 19,
+                "expected_improvement_mpa": 4.323114856363009,
+                "predicted_peak_mpa": 191.9776156574868,
+                "candidate_pool_size": 775,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 193.54813820446523,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.43512766852790097,
+                -1.0,
+                0.17757207541788755,
+                1.0,
+                0.7577192976595993,
+                0.4790545526919643,
+                -0.8523248282597706
+              ],
+              "peak_mpa": 193.66193023781253,
+              "geometry_ratio": 1.0123002049490504,
+              "equilibrium_error": 1.6446837980765854e-09,
+              "iga_seconds": 0.114420700003393,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.28103226848508284,
+                    -0.7126042971014976,
+                    0.12635540916328797,
+                    0.3166928419470787,
+                    0.3671789593069078,
+                    0.11130707874894141,
+                    -0.48012229219079017
+                  ],
+                  [
+                    -0.4312354700823353,
+                    -0.9999553463549942,
+                    0.2024754093766365,
+                    1.0,
+                    0.774987600473658,
+                    0.4922602187990332,
+                    -0.9211654943119449
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 195.03054737811348,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 16,
+                "expected_improvement_mpa": 3.037860968654824,
+                "predicted_peak_mpa": 191.9926864094587,
+                "candidate_pool_size": 773,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 193.66193023781253,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.4312354700823353,
+                -0.9999553463549942,
+                0.2024754093766365,
+                1.0,
+                0.774987600473658,
+                0.4922602187990332,
+                -0.9211654943119449
+              ],
+              "peak_mpa": 193.97601436129887,
+              "geometry_ratio": 1.0123399875650239,
+              "equilibrium_error": 3.2323545643261503e-11,
+              "iga_seconds": 1.7724949000112247,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 1.302204118638521,
+                "predicted_peak_mpa": 195.03282026888826,
+                "candidate_pool_size": 3,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 193.97601436129887,
+                "sampling_gap_mpa": 0.0
+              }
+            }
+          ],
+          "coarse_best": [
+            -0.4162551631650726,
+            -1.0,
+            0.19889717738461632,
+            0.9223299673702566,
+            0.8267956184535198,
+            0.47587809360205446,
+            -0.7457864531893281
+          ],
+          "final_selection": "target_expected_improvement",
+          "fine_start_peak_mpa": 202.67332264834238,
+          "fine_selected_peak_mpa": 193.97601436129887,
+          "reference_start": {
+            "shape": {
+              "normalized": [
+                -0.2,
+                0.5,
+                -0.07162899340806951,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "parameters": [
+                300.0,
+                300.0,
+                0.7071067811865475,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "opening_ratio": 1.0,
+              "area_mm2": 700685.8347057704,
+              "convexity_margin": 0.23768181888242126,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  900.0,
+                  600.0
+                ],
+                [
+                  966.1443627634627,
+                  600.0
+                ],
+                [
+                  1033.9887807830482,
+                  583.3988780783048
+                ],
+                [
+                  1097.0562748477141,
+                  548.5281374238571
+                ],
+                [
+                  1148.528137423857,
+                  497.05627484771406
+                ],
+                [
+                  1183.398878078305,
+                  433.98878078304824
+                ],
+                [
+                  1200.0,
+                  366.1443627634627
+                ],
+                [
+                  1200.0,
+                  300.0
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9163162231961565,
+                0.8605270386602606,
+                0.8326324463923127,
+                0.8326324463923128,
+                0.8605270386602606,
+                0.9163162231961564,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 202.5888488444592,
+            "iga_seconds": 14.2904203000071,
+            "span_refinement_change_mpa": 0.0
+          },
+          "reference_frozen": {
+            "shape": {
+              "normalized": [
+                -0.4312354700823353,
+                -0.9999553463549942,
+                0.2024754093766365,
+                1.0,
+                0.774987600473658,
+                0.4922602187990332,
+                -0.9211654943119449
+              ],
+              "parameters": [
+                273.98600961573726,
+                180.00357229160045,
+                0.7564455736877945,
+                1.0,
+                0.774987600473658,
+                0.4922602187990332,
+                -0.9211654943119449
+              ],
+              "opening_ratio": 1.0123399875650239,
+              "area_mm2": 709332.2891930279,
+              "convexity_margin": 0.1417398795686163,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  926.0139903842628,
+                  600.0
+                ],
+                [
+                  989.6586911895943,
+                  600.0
+                ],
+                [
+                  1050.150538384868,
+                  586.3993886276785
+                ],
+                [
+                  1103.225102315324,
+                  564.987274265186
+                ],
+                [
+                  1149.56109755085,
+                  537.8197328550274
+                ],
+                [
+                  1190.7158992338534,
+                  504.4082080559737
+                ],
+                [
+                  1200.0,
+                  461.8097798516608
+                ],
+                [
+                  1200.0,
+                  419.99642770839955
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9304130210536555,
+                0.8840217017560925,
+                0.8608260421073111,
+                0.8608260421073111,
+                0.8840217017560925,
+                0.9304130210536556,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 195.5854621920398,
+            "iga_seconds": 12.602488799981074,
+            "span_refinement_change_mpa": 0.0
+          },
+          "reference_accepted": true,
+          "delivered": {
+            "shape": {
+              "normalized": [
+                -0.4312354700823353,
+                -0.9999553463549942,
+                0.2024754093766365,
+                1.0,
+                0.774987600473658,
+                0.4922602187990332,
+                -0.9211654943119449
+              ],
+              "parameters": [
+                273.98600961573726,
+                180.00357229160045,
+                0.7564455736877945,
+                1.0,
+                0.774987600473658,
+                0.4922602187990332,
+                -0.9211654943119449
+              ],
+              "opening_ratio": 1.0123399875650239,
+              "area_mm2": 709332.2891930279,
+              "convexity_margin": 0.1417398795686163,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  926.0139903842628,
+                  600.0
+                ],
+                [
+                  989.6586911895943,
+                  600.0
+                ],
+                [
+                  1050.150538384868,
+                  586.3993886276785
+                ],
+                [
+                  1103.225102315324,
+                  564.987274265186
+                ],
+                [
+                  1149.56109755085,
+                  537.8197328550274
+                ],
+                [
+                  1190.7158992338534,
+                  504.4082080559737
+                ],
+                [
+                  1200.0,
+                  461.8097798516608
+                ],
+                [
+                  1200.0,
+                  419.99642770839955
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9304130210536555,
+                0.8840217017560925,
+                0.8608260421073111,
+                0.8608260421073111,
+                0.8840217017560925,
+                0.9304130210536556,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 195.5854621920398,
+            "iga_seconds": 12.602488799981074,
+            "span_refinement_change_mpa": 0.0
+          },
+          "verification_calls": {
+            "shared_start": 1,
+            "finalist": 1
+          },
+          "target_recommendation": [
+            {
+              "normalized": [
+                -0.2730679002599175,
+                -0.7126042971014975,
+                0.12307015416203684,
+                0.31669284194707864,
+                0.3454388059773348,
+                0.11130707874894141,
+                -0.48012229219079006
+              ],
+              "fine_peak_mpa": 194.07644956683927,
+              "target_mean_mpa": 196.51432888234356,
+              "expected_verified_improvement_mpa": 6.074519962115643
+            },
+            {
+              "normalized": [
+                -0.4162551631650726,
+                -1.0,
+                0.19889717738461632,
+                0.9223299673702566,
+                0.8267956184535198,
+                0.47587809360205446,
+                -0.7457864531893281
+              ],
+              "fine_peak_mpa": 193.643988101305,
+              "target_mean_mpa": 196.3341930551587,
+              "expected_verified_improvement_mpa": 6.254655789300498
+            },
+            {
+              "normalized": [
+                -0.4312354700823353,
+                -0.9999553463549942,
+                0.2024754093766365,
+                1.0,
+                0.774987600473658,
+                0.4922602187990332,
+                -0.9211654943119449
+              ],
+              "fine_peak_mpa": 193.97601436129887,
+              "target_mean_mpa": 194.90293288473208,
+              "expected_verified_improvement_mpa": 7.685915959727125
+            }
+          ],
+          "fine_min_peak_mpa": 193.643988101305
+        }
+      ]
+    },
+    {
+      "name": "light_larger_aperture",
+      "loads": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "limit": 1.003,
+      "methods": [
+        {
+          "method": "neural_regional_promotion_pool",
+          "schedule": "CFCCFCFCCF",
+          "calls": {
+            "C": 6,
+            "F": 4
+          },
+          "online_seconds": 23.75986049999483,
+          "events": [
+            {
+              "level": "C",
+              "normalized": [
+                -0.3029566226682506,
+                0.3069563324970302,
+                0.06628513398527024,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 208.24589273672845,
+              "geometry_ratio": 1.003000000022384,
+              "equilibrium_error": 6.064129549832572e-12,
+              "iga_seconds": 0.11607910000020638,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 208.24589273672845,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.3029566226682506,
+                0.3069563324970302,
+                0.06628513398527024,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 205.4950335680798,
+              "geometry_ratio": 1.003000000022384,
+              "equilibrium_error": 4.356028512120247e-11,
+              "iga_seconds": 1.3665372999967076,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 205.4950335680798,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.27137728056528965,
+                -0.7126042971014975,
+                0.14314090437966176,
+                0.3166928419470787,
+                0.35086602541278183,
+                0.11130707874894141,
+                -0.4801222921907901
+              ],
+              "peak_mpa": 194.46641764578666,
+              "geometry_ratio": 1.009770254413154,
+              "equilibrium_error": 5.8364821597933784e-12,
+              "iga_seconds": 0.11394149999250658,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "gradient_proposals": 2,
+                "gradient_iterations": 18,
+                "expected_improvement_mpa": 12.901501492406119,
+                "predicted_peak_mpa": 192.592294887493,
+                "candidate_pool_size": 633,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 194.46542669994432,
+                "sampling_gap_mpa": 0.0009909458423464912
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.27694200299182126,
+                -0.7126042971014976,
+                0.1547188022834264,
+                0.3166928419470787,
+                0.3801473673158007,
+                0.11130707874894137,
+                -0.48012229219079017
+              ],
+              "peak_mpa": 194.56868582702518,
+              "geometry_ratio": 1.00982076970185,
+              "equilibrium_error": 5.521433195099236e-12,
+              "iga_seconds": 0.11403319999226369,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.27137728056528965,
+                    -0.7126042971014975,
+                    0.14314090437966176,
+                    0.3166928419470787,
+                    0.35086602541278183,
+                    0.11130707874894141,
+                    -0.4801222921907901
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 196.74010665459036,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 31,
+                "expected_improvement_mpa": 4.14850277408318,
+                "predicted_peak_mpa": 192.5916038805072,
+                "candidate_pool_size": 629,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 194.56868501858767,
+                "sampling_gap_mpa": 8.084375053840631e-07
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.27137728056528965,
+                -0.7126042971014975,
+                0.14314090437966176,
+                0.3166928419470787,
+                0.35086602541278183,
+                0.11130707874894141,
+                -0.4801222921907901
+              ],
+              "peak_mpa": 194.0595983541217,
+              "geometry_ratio": 1.009770254413154,
+              "equilibrium_error": 5.342169768280453e-12,
+              "iga_seconds": 1.370769900007872,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 8.753689725308796,
+                "predicted_peak_mpa": 196.74010665459036,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 194.0480295458335,
+                "sampling_gap_mpa": 0.01156880828821727
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.41858627940808174,
+                -1.0,
+                0.21488830005022821,
+                0.9223299673702567,
+                0.8640991537250688,
+                0.47633083611858085,
+                -0.7457864531893282
+              ],
+              "peak_mpa": 193.30421407122844,
+              "geometry_ratio": 1.0122184419356088,
+              "equilibrium_error": 1.7185928300023084e-09,
+              "iga_seconds": 0.1136036999814678,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.27694200299182126,
+                    -0.7126042971014976,
+                    0.1547188022834264,
+                    0.3166928419470787,
+                    0.3801473673158007,
+                    0.11130707874894137,
+                    -0.48012229219079017
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 196.41822027285025,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 20,
+                "expected_improvement_mpa": 4.434131714528867,
+                "predicted_peak_mpa": 191.9840885583214,
+                "candidate_pool_size": 697,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 193.30421407122844,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.41858627940808174,
+                -1.0,
+                0.21488830005022821,
+                0.9223299673702567,
+                0.8640991537250688,
+                0.47633083611858085,
+                -0.7457864531893282
+              ],
+              "peak_mpa": 193.65509088300237,
+              "geometry_ratio": 1.0122184419356088,
+              "equilibrium_error": 3.727225703187287e-11,
+              "iga_seconds": 1.7889128999959212,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 0.3221264253627254,
+                "predicted_peak_mpa": 196.43227341785894,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 193.65502039739104,
+                "sampling_gap_mpa": 7.048561133160547e-05
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.43163561964086544,
+                -1.0,
+                0.2348584146674779,
+                1.0,
+                0.790670013753567,
+                0.5055507477709088,
+                -0.9572200725174795
+              ],
+              "peak_mpa": 193.91494628922885,
+              "geometry_ratio": 1.0124164046386472,
+              "equilibrium_error": 1.4758302131667737e-09,
+              "iga_seconds": 0.12000039999838918,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.27694200299182126,
+                    -0.7126042971014976,
+                    0.1547188022834264,
+                    0.3166928419470787,
+                    0.3801473673158007,
+                    0.11130707874894137,
+                    -0.48012229219079017
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 196.32237198045328,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 19,
+                "expected_improvement_mpa": 4.365174911145466,
+                "predicted_peak_mpa": 191.95719706930782,
+                "candidate_pool_size": 687,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 193.91494628922885,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.43490082485635334,
+                -1.0,
+                0.2041773492665567,
+                1.0,
+                0.7680852514172107,
+                0.49137765029780583,
+                -0.8837517379964585
+              ],
+              "peak_mpa": 193.82687449643458,
+              "geometry_ratio": 1.0123608418454266,
+              "equilibrium_error": 1.5711363812442873e-09,
+              "iga_seconds": 0.110959699988598,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.27694200299182126,
+                    -0.7126042971014976,
+                    0.1547188022834264,
+                    0.3166928419470787,
+                    0.3801473673158007,
+                    0.11130707874894137,
+                    -0.48012229219079017
+                  ],
+                  [
+                    -0.43163561964086544,
+                    -1.0,
+                    0.2348584146674779,
+                    1.0,
+                    0.790670013753567,
+                    0.5055507477709088,
+                    -0.9572200725174795
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 195.0035356037693,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 21,
+                "expected_improvement_mpa": 3.030680948545707,
+                "predicted_peak_mpa": 191.9728546552236,
+                "candidate_pool_size": 687,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 193.82687449643458,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.43163561964086544,
+                -1.0,
+                0.2348584146674779,
+                1.0,
+                0.790670013753567,
+                0.5055507477709088,
+                -0.9572200725174795
+              ],
+              "peak_mpa": 194.20755790932375,
+              "geometry_ratio": 1.0124164046386472,
+              "equilibrium_error": 2.9059296976479273e-11,
+              "iga_seconds": 1.7648625999863725,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 1.3656379121009996,
+                "predicted_peak_mpa": 195.0049845314668,
+                "candidate_pool_size": 3,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 194.20755790932375,
+                "sampling_gap_mpa": 0.0
+              }
+            }
+          ],
+          "coarse_best": [
+            -0.41858627940808174,
+            -1.0,
+            0.21488830005022821,
+            0.9223299673702567,
+            0.8640991537250688,
+            0.47633083611858085,
+            -0.7457864531893282
+          ],
+          "final_selection": "target_expected_improvement",
+          "fine_start_peak_mpa": 205.4950335680798,
+          "fine_selected_peak_mpa": 194.20755790932375,
+          "reference_start": {
+            "shape": {
+              "normalized": [
+                -0.3029566226682506,
+                0.3069563324970302,
+                0.06628513398527024,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "parameters": [
+                288.4173799498218,
+                284.55650659976243,
+                0.7319313241173486,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "opening_ratio": 1.003000000022384,
+              "area_mm2": 702787.8922255718,
+              "convexity_margin": 0.2331668379365936,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  911.5826200501782,
+                  600.0
+                ],
+                [
+                  976.9001325944097,
+                  600.0
+                ],
+                [
+                  1042.5610304530464,
+                  584.4668573077178
+                ],
+                [
+                  1102.6886822432189,
+                  551.9956657287667
+                ],
+                [
+                  1151.3443411216094,
+                  503.99133145753336
+                ],
+                [
+                  1184.2561030453046,
+                  444.668573077178
+                ],
+                [
+                  1200.0,
+                  379.88663892983885
+                ],
+                [
+                  1200.0,
+                  315.44349340023757
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9234089497478138,
+                0.8723482495796897,
+                0.8468178994956277,
+                0.8468178994956277,
+                0.8723482495796897,
+                0.923408949747814,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 205.49379637989915,
+            "iga_seconds": 14.4248056000215,
+            "span_refinement_change_mpa": 8.279778461428577e-05
+          },
+          "reference_frozen": {
+            "shape": {
+              "normalized": [
+                -0.43163561964086544,
+                -1.0,
+                0.2348584146674779,
+                1.0,
+                0.790670013753567,
+                0.5055507477709088,
+                -0.9572200725174795
+              ],
+              "parameters": [
+                273.9409927904026,
+                180.0,
+                0.762274514640146,
+                1.0,
+                0.790670013753567,
+                0.5055507477709088,
+                -0.9572200725174795
+              ],
+              "opening_ratio": 1.0124164046386472,
+              "area_mm2": 709385.8335540455,
+              "convexity_margin": 0.13779745869355298,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  926.0590072095974,
+                  600.0
+                ],
+                [
+                  990.0690211989867,
+                  600.0
+                ],
+                [
+                  1050.652576586463,
+                  586.4426541585362
+                ],
+                [
+                  1103.5019333338753,
+                  565.0180317302273
+                ],
+                [
+                  1149.628885300415,
+                  537.9974834572432
+                ],
+                [
+                  1190.9594264658415,
+                  504.75741716703163
+                ],
+                [
+                  1200.0,
+                  462.0594318532883
+                ],
+                [
+                  1200.0,
+                  420.0
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9320784327543274,
+                0.8867973879238791,
+                0.8641568655086547,
+                0.8641568655086548,
+                0.886797387923879,
+                0.9320784327543274,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 195.55063569178571,
+            "iga_seconds": 12.5533208999841,
+            "span_refinement_change_mpa": 0.0
+          },
+          "reference_accepted": true,
+          "delivered": {
+            "shape": {
+              "normalized": [
+                -0.43163561964086544,
+                -1.0,
+                0.2348584146674779,
+                1.0,
+                0.790670013753567,
+                0.5055507477709088,
+                -0.9572200725174795
+              ],
+              "parameters": [
+                273.9409927904026,
+                180.0,
+                0.762274514640146,
+                1.0,
+                0.790670013753567,
+                0.5055507477709088,
+                -0.9572200725174795
+              ],
+              "opening_ratio": 1.0124164046386472,
+              "area_mm2": 709385.8335540455,
+              "convexity_margin": 0.13779745869355298,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  926.0590072095974,
+                  600.0
+                ],
+                [
+                  990.0690211989867,
+                  600.0
+                ],
+                [
+                  1050.652576586463,
+                  586.4426541585362
+                ],
+                [
+                  1103.5019333338753,
+                  565.0180317302273
+                ],
+                [
+                  1149.628885300415,
+                  537.9974834572432
+                ],
+                [
+                  1190.9594264658415,
+                  504.75741716703163
+                ],
+                [
+                  1200.0,
+                  462.0594318532883
+                ],
+                [
+                  1200.0,
+                  420.0
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9320784327543274,
+                0.8867973879238791,
+                0.8641568655086547,
+                0.8641568655086548,
+                0.886797387923879,
+                0.9320784327543274,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 195.55063569178571,
+            "iga_seconds": 12.5533208999841,
+            "span_refinement_change_mpa": 0.0
+          },
+          "verification_calls": {
+            "shared_start": 1,
+            "finalist": 1
+          },
+          "target_recommendation": [
+            {
+              "normalized": [
+                -0.27137728056528965,
+                -0.7126042971014975,
+                0.14314090437966176,
+                0.3166928419470787,
+                0.35086602541278183,
+                0.11130707874894141,
+                -0.4801222921907901
+              ],
+              "fine_peak_mpa": 194.0595983541217,
+              "target_mean_mpa": 196.49928637690633,
+              "expected_verified_improvement_mpa": 8.994510002992815
+            },
+            {
+              "normalized": [
+                -0.41858627940808174,
+                -1.0,
+                0.21488830005022821,
+                0.9223299673702567,
+                0.8640991537250688,
+                0.47633083611858085,
+                -0.7457864531893282
+              ],
+              "fine_peak_mpa": 193.65509088300237,
+              "target_mean_mpa": 196.37062244356778,
+              "expected_verified_improvement_mpa": 9.123173936331373
+            },
+            {
+              "normalized": [
+                -0.43163561964086544,
+                -1.0,
+                0.2348584146674779,
+                1.0,
+                0.790670013753567,
+                0.5055507477709088,
+                -0.9572200725174795
+              ],
+              "fine_peak_mpa": 194.20755790932375,
+              "target_mean_mpa": 194.9169403270218,
+              "expected_verified_improvement_mpa": 10.576856052877368
+            }
+          ],
+          "fine_min_peak_mpa": 193.65509088300237
+        }
+      ]
+    },
+    {
+      "name": "nominal_clearance",
+      "loads": [
+        [
+          1.0,
+          0.55
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "limit": 1.0,
+      "methods": [
+        {
+          "method": "neural_regional_promotion_pool",
+          "schedule": "CFCCFCFCCF",
+          "calls": {
+            "C": 6,
+            "F": 4
+          },
+          "online_seconds": 9.570448099984787,
+          "events": [
+            {
+              "level": "C",
+              "normalized": [
+                -0.2,
+                0.5,
+                -0.07162899340806951,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 210.1388239963842,
+              "geometry_ratio": 1.0,
+              "equilibrium_error": 1.0607209766194936e-10,
+              "iga_seconds": 0.12120740002137609,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 210.1388239963842,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.2,
+                0.5,
+                -0.07162899340806951,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 208.84060146257343,
+              "geometry_ratio": 1.0,
+              "equilibrium_error": 5.7723518693819643e-11,
+              "iga_seconds": 1.4056884000019636,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 208.84045976026974,
+                "sampling_gap_mpa": 0.0001417023036935916
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.2525403139014637,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.03563316002488137,
+                0.40417969852614594,
+                0.3468473688328531,
+                -0.6739706674218178
+              ],
+              "peak_mpa": 203.4750357653021,
+              "geometry_ratio": 1.0100440478379347,
+              "equilibrium_error": 5.462788976728918e-12,
+              "iga_seconds": 0.11922500000218861,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "gradient_proposals": 2,
+                "gradient_iterations": 16,
+                "expected_improvement_mpa": 8.068966798625116,
+                "predicted_peak_mpa": 200.66612772499911,
+                "candidate_pool_size": 719,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 203.4750357653021,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.2598416728706313,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.035633160024881455,
+                0.40882852891552957,
+                0.327843875622349,
+                -0.6739706674218177
+              ],
+              "peak_mpa": 203.69428351769142,
+              "geometry_ratio": 1.0101033015135181,
+              "equilibrium_error": 5.090842023491861e-12,
+              "iga_seconds": 0.11559060000581667,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.2525403139014637,
+                    -0.6472799887508154,
+                    0.4429243991523981,
+                    -0.03563316002488137,
+                    0.40417969852614594,
+                    0.3468473688328531,
+                    -0.6739706674218178
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 204.71778666210884,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 21,
+                "expected_improvement_mpa": 4.044326911228276,
+                "predicted_peak_mpa": 200.67345975088057,
+                "candidate_pool_size": 715,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 203.69428351769142,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.2525403139014637,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.03563316002488137,
+                0.40417969852614594,
+                0.3468473688328531,
+                -0.6739706674218178
+              ],
+              "peak_mpa": 203.03581035622793,
+              "geometry_ratio": 1.0100440478379347,
+              "equilibrium_error": 1.7396329591671626e-11,
+              "iga_seconds": 1.359300300013274,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 4.017307861515369,
+                "predicted_peak_mpa": 204.71778666210884,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 203.03553045110795,
+                "sampling_gap_mpa": 0.00027990511998154943
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.43675870283948504,
+                -0.9674248603060841,
+                0.203353433067425,
+                0.5700039653982967,
+                0.6882686827929866,
+                0.43553057582880217,
+                -0.939634828420356
+              ],
+              "peak_mpa": 201.7517751462046,
+              "geometry_ratio": 1.0123832649129896,
+              "equilibrium_error": 2.1648316760547467e-09,
+              "iga_seconds": 0.11577020000549965,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.2598416728706313,
+                    -0.6472799887508154,
+                    0.4429243991523981,
+                    -0.035633160024881455,
+                    0.40882852891552957,
+                    0.327843875622349,
+                    -0.6739706674218177
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 204.44321648320908,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 19,
+                "expected_improvement_mpa": 4.430923468800999,
+                "predicted_peak_mpa": 200.0122930144081,
+                "candidate_pool_size": 777,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 201.7517751462046,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.43675870283948504,
+                -0.9674248603060841,
+                0.203353433067425,
+                0.5700039653982967,
+                0.6882686827929866,
+                0.43553057582880217,
+                -0.939634828420356
+              ],
+              "peak_mpa": 201.95163286134775,
+              "geometry_ratio": 1.0123832649129896,
+              "equilibrium_error": 3.410599357078946e-11,
+              "iga_seconds": 1.7852967000217177,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 1.1864854042633226,
+                "predicted_peak_mpa": 203.355032349,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 201.95159033127757,
+                "sampling_gap_mpa": 4.253007017496202e-05
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.47158030703130754,
+                -1.0,
+                0.2581906432559139,
+                0.9424410373452352,
+                0.8040827072750503,
+                0.5120868664361053,
+                -0.9307948465070014
+              ],
+              "peak_mpa": 201.15944385701303,
+              "geometry_ratio": 1.012718958858553,
+              "equilibrium_error": 1.6162527026608592e-09,
+              "iga_seconds": 0.11542929999995977,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.2598416728706313,
+                    -0.6472799887508154,
+                    0.4429243991523981,
+                    -0.035633160024881455,
+                    0.40882852891552957,
+                    0.327843875622349,
+                    -0.6739706674218177
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 203.29092828949064,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 22,
+                "expected_improvement_mpa": 3.3415545557941932,
+                "predicted_peak_mpa": 199.94937373369646,
+                "candidate_pool_size": 770,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 201.15944385701303,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.3996203105466191,
+                -1.0,
+                0.08380532512015117,
+                0.8614297471465077,
+                0.7060204126062255,
+                0.4077952039257706,
+                -0.7318954003475385
+              ],
+              "peak_mpa": 197.82830473676086,
+              "geometry_ratio": 1.0119192605456382,
+              "equilibrium_error": 2.029443421633915e-09,
+              "iga_seconds": 0.11257100000511855,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.47158030703130754,
+                    -1.0,
+                    0.2581906432559139,
+                    0.9424410373452352,
+                    0.8040827072750503,
+                    0.5120868664361053,
+                    -0.9307948465070014
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 203.18840314747303,
+                "coarse_reserve_peak_mpa": 201.15944385701303,
+                "gradient_proposals": 3,
+                "gradient_iterations": 39,
+                "expected_improvement_mpa": 2.744029935962196,
+                "predicted_peak_mpa": 200.44437321151082,
+                "candidate_pool_size": 766,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 197.82830473676086,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.3996203105466191,
+                -1.0,
+                0.08380532512015117,
+                0.8614297471465077,
+                0.7060204126062255,
+                0.4077952039257706,
+                -0.7318954003475385
+              ],
+              "peak_mpa": 201.54773451731148,
+              "geometry_ratio": 1.0119192605456382,
+              "equilibrium_error": 6.356363883242011e-11,
+              "iga_seconds": 1.7632483000052162,
+              "selection": {
+                "kind": "reserved_coarse_best",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 0.0,
+                "predicted_peak_mpa": 204.75561536794993,
+                "candidate_pool_size": 1,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 199.327375147966,
+                "sampling_gap_mpa": 2.2203593693454877
+              }
+            }
+          ],
+          "coarse_best": [
+            -0.3996203105466191,
+            -1.0,
+            0.08380532512015117,
+            0.8614297471465077,
+            0.7060204126062255,
+            0.4077952039257706,
+            -0.7318954003475385
+          ],
+          "final_selection": "target_expected_improvement",
+          "fine_start_peak_mpa": 208.84060146257343,
+          "fine_selected_peak_mpa": 201.95163286134775,
+          "reference_start": {
+            "shape": {
+              "normalized": [
+                -0.2,
+                0.5,
+                -0.07162899340806951,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "parameters": [
+                300.0,
+                300.0,
+                0.7071067811865475,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "opening_ratio": 1.0,
+              "area_mm2": 700685.8347057704,
+              "convexity_margin": 0.23768181888242126,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  900.0,
+                  600.0
+                ],
+                [
+                  966.1443627634627,
+                  600.0
+                ],
+                [
+                  1033.9887807830482,
+                  583.3988780783048
+                ],
+                [
+                  1097.0562748477141,
+                  548.5281374238571
+                ],
+                [
+                  1148.528137423857,
+                  497.05627484771406
+                ],
+                [
+                  1183.398878078305,
+                  433.98878078304824
+                ],
+                [
+                  1200.0,
+                  366.1443627634627
+                ],
+                [
+                  1200.0,
+                  300.0
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9163162231961565,
+                0.8605270386602606,
+                0.8326324463923127,
+                0.8326324463923128,
+                0.8605270386602606,
+                0.9163162231961564,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 208.7350945236242,
+            "iga_seconds": 14.2904203000071,
+            "span_refinement_change_mpa": 0.0001257723314438408
+          },
+          "reference_frozen": {
+            "shape": {
+              "normalized": [
+                -0.43675870283948504,
+                -0.9674248603060841,
+                0.203353433067425,
+                0.5700039653982967,
+                0.6882686827929866,
+                0.43553057582880217,
+                -0.939634828420356
+              ],
+              "parameters": [
+                273.3646459305579,
+                182.6060111755133,
+                0.7566036179521365,
+                0.5700039653982967,
+                0.6882686827929866,
+                0.43553057582880217,
+                -0.939634828420356
+              ],
+              "opening_ratio": 1.0123832649129896,
+              "area_mm2": 709362.6130177111,
+              "convexity_margin": 0.13999313703917954,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  926.6353540694421,
+                  600.0
+                ],
+                [
+                  990.1459019884811,
+                  600.0
+                ],
+                [
+                  1051.4740789110888,
+                  587.9069712750202
+                ],
+                [
+                  1104.1064302128566,
+                  565.0682272780205
+                ],
+                [
+                  1150.2521302359132,
+                  537.212160267574
+                ],
+                [
+                  1190.8472323174212,
+                  503.06213532469235
+                ],
+                [
+                  1200.0,
+                  459.81866954202565
+                ],
+                [
+                  1200.0,
+                  417.3939888244867
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9304581765577533,
+                0.8840969609295888,
+                0.8609163531155064,
+                0.8609163531155065,
+                0.8840969609295888,
+                0.9304581765577533,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 203.84951093406164,
+            "iga_seconds": 12.478873199986992,
+            "span_refinement_change_mpa": 0.0
+          },
+          "reference_accepted": true,
+          "delivered": {
+            "shape": {
+              "normalized": [
+                -0.43675870283948504,
+                -0.9674248603060841,
+                0.203353433067425,
+                0.5700039653982967,
+                0.6882686827929866,
+                0.43553057582880217,
+                -0.939634828420356
+              ],
+              "parameters": [
+                273.3646459305579,
+                182.6060111755133,
+                0.7566036179521365,
+                0.5700039653982967,
+                0.6882686827929866,
+                0.43553057582880217,
+                -0.939634828420356
+              ],
+              "opening_ratio": 1.0123832649129896,
+              "area_mm2": 709362.6130177111,
+              "convexity_margin": 0.13999313703917954,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  926.6353540694421,
+                  600.0
+                ],
+                [
+                  990.1459019884811,
+                  600.0
+                ],
+                [
+                  1051.4740789110888,
+                  587.9069712750202
+                ],
+                [
+                  1104.1064302128566,
+                  565.0682272780205
+                ],
+                [
+                  1150.2521302359132,
+                  537.212160267574
+                ],
+                [
+                  1190.8472323174212,
+                  503.06213532469235
+                ],
+                [
+                  1200.0,
+                  459.81866954202565
+                ],
+                [
+                  1200.0,
+                  417.3939888244867
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9304581765577533,
+                0.8840969609295888,
+                0.8609163531155064,
+                0.8609163531155065,
+                0.8840969609295888,
+                0.9304581765577533,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 203.84951093406164,
+            "iga_seconds": 12.478873199986992,
+            "span_refinement_change_mpa": 0.0
+          },
+          "verification_calls": {
+            "shared_start": 1,
+            "finalist": 1
+          },
+          "target_recommendation": [
+            {
+              "normalized": [
+                -0.2525403139014637,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.03563316002488137,
+                0.40417969852614594,
+                0.3468473688328531,
+                -0.6739706674218178
+              ],
+              "fine_peak_mpa": 203.03581035622793,
+              "target_mean_mpa": 204.5413898843616,
+              "expected_verified_improvement_mpa": 4.193704639262628
+            },
+            {
+              "normalized": [
+                -0.43675870283948504,
+                -0.9674248603060841,
+                0.203353433067425,
+                0.5700039653982967,
+                0.6882686827929866,
+                0.43553057582880217,
+                -0.939634828420356
+              ],
+              "fine_peak_mpa": 201.95163286134775,
+              "target_mean_mpa": 203.29092828949064,
+              "expected_verified_improvement_mpa": 5.444166234133585
+            },
+            {
+              "normalized": [
+                -0.3996203105466191,
+                -1.0,
+                0.08380532512015117,
+                0.8614297471465077,
+                0.7060204126062255,
+                0.4077952039257706,
+                -0.7318954003475385
+              ],
+              "fine_peak_mpa": 201.54773451731148,
+              "target_mean_mpa": 204.4734966779273,
+              "expected_verified_improvement_mpa": 4.261597845696921
+            }
+          ],
+          "fine_min_peak_mpa": 201.54773451731148
+        }
+      ]
+    },
+    {
+      "name": "nominal_larger_aperture",
+      "loads": [
+        [
+          1.0,
+          0.55
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "limit": 1.003,
+      "methods": [
+        {
+          "method": "neural_regional_promotion_pool",
+          "schedule": "CFCCFCFCCF",
+          "calls": {
+            "C": 6,
+            "F": 4
+          },
+          "online_seconds": 9.282921500009252,
+          "events": [
+            {
+              "level": "C",
+              "normalized": [
+                -0.3029566226682506,
+                0.3069563324970302,
+                0.06628513398527024,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 214.49041105514237,
+              "geometry_ratio": 1.003000000022384,
+              "equilibrium_error": 6.064129549832572e-12,
+              "iga_seconds": 0.11376850001397543,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 214.49041105514237,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.3029566226682506,
+                0.3069563324970302,
+                0.06628513398527024,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 211.60571020385223,
+              "geometry_ratio": 1.003000000022384,
+              "equilibrium_error": 4.356028512120247e-11,
+              "iga_seconds": 1.3685135999985505,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 211.60571020385223,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.2523024273219909,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.03563316002488141,
+                0.3722119650748679,
+                0.3535607976466417,
+                -0.6739706674218178
+              ],
+              "peak_mpa": 203.70509595027022,
+              "geometry_ratio": 1.010060715178791,
+              "equilibrium_error": 5.378096830099823e-12,
+              "iga_seconds": 0.1142456000088714,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "gradient_proposals": 2,
+                "gradient_iterations": 18,
+                "expected_improvement_mpa": 10.944664692674834,
+                "predicted_peak_mpa": 200.68126299204624,
+                "candidate_pool_size": 633,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 203.70509595027022,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.2625299923643175,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.0356331600248814,
+                0.39357457055436323,
+                0.32235276086247233,
+                -0.6739706674218177
+              ],
+              "peak_mpa": 203.9012020550414,
+              "geometry_ratio": 1.0101362368416793,
+              "equilibrium_error": 4.941393854096533e-12,
+              "iga_seconds": 0.11274139999295585,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.2523024273219909,
+                    -0.6472799887508154,
+                    0.4429243991523981,
+                    -0.03563316002488141,
+                    0.3722119650748679,
+                    0.3535607976466417,
+                    -0.6739706674218178
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 204.70379571428253,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 23,
+                "expected_improvement_mpa": 4.018515684044203,
+                "predicted_peak_mpa": 200.6852800302383,
+                "candidate_pool_size": 629,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 203.9012020550414,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.2523024273219909,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.03563316002488141,
+                0.3722119650748679,
+                0.3535607976466417,
+                -0.6739706674218178
+              ],
+              "peak_mpa": 203.2255885144096,
+              "geometry_ratio": 1.010060715178791,
+              "equilibrium_error": 1.6958201451907084e-11,
+              "iga_seconds": 1.3464821000234224,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 6.922131970438598,
+                "predicted_peak_mpa": 204.70379571428253,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 203.2255885144096,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.4352121548872402,
+                -0.9674248603060841,
+                0.24283733216994377,
+                0.5700039653982966,
+                0.7196423409386398,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "peak_mpa": 201.92590001292973,
+              "geometry_ratio": 1.0124480505593796,
+              "equilibrium_error": 2.061644336208702e-09,
+              "iga_seconds": 0.11324920001788996,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.2625299923643175,
+                    -0.6472799887508154,
+                    0.4429243991523981,
+                    -0.0356331600248814,
+                    0.39357457055436323,
+                    0.32235276086247233,
+                    -0.6739706674218177
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 204.44783413892975,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 17,
+                "expected_improvement_mpa": 4.44201605453903,
+                "predicted_peak_mpa": 200.00581808439068,
+                "candidate_pool_size": 691,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 201.92590001292973,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.4352121548872402,
+                -0.9674248603060841,
+                0.24283733216994377,
+                0.5700039653982966,
+                0.7196423409386398,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "peak_mpa": 202.0843165463734,
+              "geometry_ratio": 1.0124480505593796,
+              "equilibrium_error": 3.1347135229716225e-11,
+              "iga_seconds": 1.7547290000075009,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 1.2257921966195147,
+                "predicted_peak_mpa": 203.3131114678664,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 202.0843165463734,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.47135318180109304,
+                -1.0,
+                0.2938244903042542,
+                0.942441037345235,
+                0.8213657795269572,
+                0.5148578323268298,
+                -0.9854387877401363
+              ],
+              "peak_mpa": 201.3141202216382,
+              "geometry_ratio": 1.0128073807093716,
+              "equilibrium_error": 1.4984037261456256e-09,
+              "iga_seconds": 0.1122441999905277,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.2625299923643175,
+                    -0.6472799887508154,
+                    0.4429243991523981,
+                    -0.0356331600248814,
+                    0.39357457055436323,
+                    0.32235276086247233,
+                    -0.6739706674218177
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 203.24811134290832,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 17,
+                "expected_improvement_mpa": 3.3188760127240986,
+                "predicted_peak_mpa": 199.92923533018424,
+                "candidate_pool_size": 684,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 201.3141202216382,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.4029230994551233,
+                -1.0,
+                0.11133792292921815,
+                0.8614297471465076,
+                0.741791792161032,
+                0.4230950653367711,
+                -0.7772509339674804
+              ],
+              "peak_mpa": 197.93141794335978,
+              "geometry_ratio": 1.0119934179212424,
+              "equilibrium_error": 1.9284234440419828e-09,
+              "iga_seconds": 0.11353269999381155,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.47135318180109304,
+                    -1.0,
+                    0.2938244903042542,
+                    0.942441037345235,
+                    0.8213657795269572,
+                    0.5148578323268298,
+                    -0.9854387877401363
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 203.14409971516528,
+                "coarse_reserve_peak_mpa": 201.3141202216382,
+                "gradient_proposals": 3,
+                "gradient_iterations": 35,
+                "expected_improvement_mpa": 2.7281116880890366,
+                "predicted_peak_mpa": 200.41598802707625,
+                "candidate_pool_size": 680,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 197.93141794335978,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.4029230994551233,
+                -1.0,
+                0.11133792292921815,
+                0.8614297471465076,
+                0.741791792161032,
+                0.4230950653367711,
+                -0.7772509339674804
+              ],
+              "peak_mpa": 201.51085453380506,
+              "geometry_ratio": 1.0119934179212424,
+              "equilibrium_error": 5.475871148519218e-11,
+              "iga_seconds": 1.756276700005401,
+              "selection": {
+                "kind": "reserved_coarse_best",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 0.0,
+                "predicted_peak_mpa": 204.77697031497593,
+                "candidate_pool_size": 1,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 199.57180274395643,
+                "sampling_gap_mpa": 1.9390517898486337
+              }
+            }
+          ],
+          "coarse_best": [
+            -0.4029230994551233,
+            -1.0,
+            0.11133792292921815,
+            0.8614297471465076,
+            0.741791792161032,
+            0.4230950653367711,
+            -0.7772509339674804
+          ],
+          "final_selection": "target_expected_improvement",
+          "fine_start_peak_mpa": 211.60571020385223,
+          "fine_selected_peak_mpa": 202.0843165463734,
+          "reference_start": {
+            "shape": {
+              "normalized": [
+                -0.3029566226682506,
+                0.3069563324970302,
+                0.06628513398527024,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "parameters": [
+                288.4173799498218,
+                284.55650659976243,
+                0.7319313241173486,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "opening_ratio": 1.003000000022384,
+              "area_mm2": 702787.8922255718,
+              "convexity_margin": 0.2331668379365936,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  911.5826200501782,
+                  600.0
+                ],
+                [
+                  976.9001325944097,
+                  600.0
+                ],
+                [
+                  1042.5610304530464,
+                  584.4668573077178
+                ],
+                [
+                  1102.6886822432189,
+                  551.9956657287667
+                ],
+                [
+                  1151.3443411216094,
+                  503.99133145753336
+                ],
+                [
+                  1184.2561030453046,
+                  444.668573077178
+                ],
+                [
+                  1200.0,
+                  379.88663892983885
+                ],
+                [
+                  1200.0,
+                  315.44349340023757
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9234089497478138,
+                0.8723482495796897,
+                0.8468178994956277,
+                0.8468178994956277,
+                0.8723482495796897,
+                0.923408949747814,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 211.6259276847211,
+            "iga_seconds": 14.4248056000215,
+            "span_refinement_change_mpa": 0.0
+          },
+          "reference_frozen": {
+            "shape": {
+              "normalized": [
+                -0.4352121548872402,
+                -0.9674248603060841,
+                0.24283733216994377,
+                0.5700039653982966,
+                0.7196423409386398,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "parameters": [
+                273.5386325751855,
+                182.6060111755133,
+                0.7637107197905899,
+                0.5700039653982966,
+                0.7196423409386398,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "opening_ratio": 1.0124480505593796,
+              "area_mm2": 709408.0074024289,
+              "convexity_margin": 0.13929776718039413,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  926.4613674248145,
+                  600.0
+                ],
+                [
+                  990.4696095486546,
+                  600.0
+                ],
+                [
+                  1051.9521597851685,
+                  587.9533877644186
+                ],
+                [
+                  1104.2673642919547,
+                  565.0207138288857
+                ],
+                [
+                  1150.3855330917452,
+                  537.4759729599333
+                ],
+                [
+                  1190.8755897518824,
+                  503.42534997738375
+                ],
+                [
+                  1200.0,
+                  460.1239303561577
+                ],
+                [
+                  1200.0,
+                  417.3939888244867
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9324887770830257,
+                0.8874812951383761,
+                0.8649775541660514,
+                0.8649775541660514,
+                0.8874812951383761,
+                0.9324887770830257,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 203.8207359661148,
+            "iga_seconds": 12.376375299994834,
+            "span_refinement_change_mpa": 0.0
+          },
+          "reference_accepted": true,
+          "delivered": {
+            "shape": {
+              "normalized": [
+                -0.4352121548872402,
+                -0.9674248603060841,
+                0.24283733216994377,
+                0.5700039653982966,
+                0.7196423409386398,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "parameters": [
+                273.5386325751855,
+                182.6060111755133,
+                0.7637107197905899,
+                0.5700039653982966,
+                0.7196423409386398,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "opening_ratio": 1.0124480505593796,
+              "area_mm2": 709408.0074024289,
+              "convexity_margin": 0.13929776718039413,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  926.4613674248145,
+                  600.0
+                ],
+                [
+                  990.4696095486546,
+                  600.0
+                ],
+                [
+                  1051.9521597851685,
+                  587.9533877644186
+                ],
+                [
+                  1104.2673642919547,
+                  565.0207138288857
+                ],
+                [
+                  1150.3855330917452,
+                  537.4759729599333
+                ],
+                [
+                  1190.8755897518824,
+                  503.42534997738375
+                ],
+                [
+                  1200.0,
+                  460.1239303561577
+                ],
+                [
+                  1200.0,
+                  417.3939888244867
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9324887770830257,
+                0.8874812951383761,
+                0.8649775541660514,
+                0.8649775541660514,
+                0.8874812951383761,
+                0.9324887770830257,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 203.8207359661148,
+            "iga_seconds": 12.376375299994834,
+            "span_refinement_change_mpa": 0.0
+          },
+          "verification_calls": {
+            "shared_start": 1,
+            "finalist": 1
+          },
+          "target_recommendation": [
+            {
+              "normalized": [
+                -0.2523024273219909,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.03563316002488141,
+                0.3722119650748679,
+                0.3535607976466417,
+                -0.6739706674218178
+              ],
+              "fine_peak_mpa": 203.2255885144096,
+              "target_mean_mpa": 204.53890366448593,
+              "expected_verified_improvement_mpa": 7.087024020235162
+            },
+            {
+              "normalized": [
+                -0.4352121548872402,
+                -0.9674248603060841,
+                0.24283733216994377,
+                0.5700039653982966,
+                0.7196423409386398,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "fine_peak_mpa": 202.0843165463734,
+              "target_mean_mpa": 203.24811134290832,
+              "expected_verified_improvement_mpa": 8.377816341812764
+            },
+            {
+              "normalized": [
+                -0.4029230994551233,
+                -1.0,
+                0.11133792292921815,
+                0.8614297471465076,
+                0.741791792161032,
+                0.4230950653367711,
+                -0.7772509339674804
+              ],
+              "fine_peak_mpa": 201.51085453380506,
+              "target_mean_mpa": 204.5072681508598,
+              "expected_verified_improvement_mpa": 7.118659533861304
+            }
+          ],
+          "fine_min_peak_mpa": 201.51085453380506
+        }
+      ]
+    },
+    {
+      "name": "high_clearance",
+      "loads": [
+        [
+          1.0,
+          0.9
+        ],
+        [
+          1.0,
+          1.3
+        ]
+      ],
+      "limit": 1.0,
+      "methods": [
+        {
+          "method": "neural_regional_promotion_pool",
+          "schedule": "CFCCFCFCCF",
+          "calls": {
+            "C": 6,
+            "F": 4
+          },
+          "online_seconds": 9.794023700000253,
+          "events": [
+            {
+              "level": "C",
+              "normalized": [
+                -0.2,
+                0.5,
+                -0.07162899340806951,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 213.78941669633872,
+              "geometry_ratio": 1.0,
+              "equilibrium_error": 1.0607209766194936e-10,
+              "iga_seconds": 0.11860650000744499,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 213.78906150155458,
+                "sampling_gap_mpa": 0.0003551947841344827
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.2,
+                0.5,
+                -0.07162899340806951,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 212.54857293964395,
+              "geometry_ratio": 1.0,
+              "equilibrium_error": 5.7723518693819643e-11,
+              "iga_seconds": 1.401804399996763,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 212.54857293964395,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.2797305534883481,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.035633160024881386,
+                0.4326860487987799,
+                0.3535607976466417,
+                -0.6739706674218178
+              ],
+              "peak_mpa": 207.56651982212492,
+              "geometry_ratio": 1.010201106075939,
+              "equilibrium_error": 4.791654646396638e-12,
+              "iga_seconds": 0.11436629999661818,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "gradient_proposals": 2,
+                "gradient_iterations": 20,
+                "expected_improvement_mpa": 7.264995784527879,
+                "predicted_peak_mpa": 205.41912280182754,
+                "candidate_pool_size": 719,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 207.56651982212492,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.28524077814779614,
+                -0.6472799887508154,
+                0.4429243991523982,
+                -0.03563316002488141,
+                0.4045245394006532,
+                0.35283085528928254,
+                -0.6739706674218178
+              ],
+              "peak_mpa": 207.97977569032452,
+              "geometry_ratio": 1.0102587077149607,
+              "equilibrium_error": 4.564644768834115e-12,
+              "iga_seconds": 0.11910609999904409,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.2797305534883481,
+                    -0.6472799887508154,
+                    0.4429243991523981,
+                    -0.035633160024881386,
+                    0.4326860487987799,
+                    0.3535607976466417,
+                    -0.6739706674218178
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 209.95957390815542,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 20,
+                "expected_improvement_mpa": 4.538356909504192,
+                "predicted_peak_mpa": 205.42121699865123,
+                "candidate_pool_size": 715,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 207.97977569032452,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.2797305534883481,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.035633160024881386,
+                0.4326860487987799,
+                0.3535607976466417,
+                -0.6739706674218178
+              ],
+              "peak_mpa": 207.2815934786237,
+              "geometry_ratio": 1.010201106075939,
+              "equilibrium_error": 1.1726533846249656e-11,
+              "iga_seconds": 1.3629699999873992,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 2.7245446782000053,
+                "predicted_peak_mpa": 209.95957390815542,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 207.28147840836743,
+                "sampling_gap_mpa": 0.00011507025627111034
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.46089673865145103,
+                -0.9674248603060841,
+                0.2284756477986186,
+                0.5700039653982967,
+                0.7120822788116415,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "peak_mpa": 206.1750515564436,
+              "geometry_ratio": 1.0125772313183379,
+              "equilibrium_error": 1.9624683773145085e-09,
+              "iga_seconds": 0.11420929999439977,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.28524077814779614,
+                    -0.6472799887508154,
+                    0.4429243991523982,
+                    -0.03563316002488141,
+                    0.4045245394006532,
+                    0.35283085528928254,
+                    -0.6739706674218178
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 209.65027541734963,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 24,
+                "expected_improvement_mpa": 4.8702680714172635,
+                "predicted_peak_mpa": 204.78000734593235,
+                "candidate_pool_size": 777,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 206.1750515564436,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.46089673865145103,
+                -0.9674248603060841,
+                0.2284756477986186,
+                0.5700039653982967,
+                0.7120822788116415,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "peak_mpa": 206.4143107502323,
+              "geometry_ratio": 1.0125772313183379,
+              "equilibrium_error": 2.6416299598557608e-11,
+              "iga_seconds": 1.8015866000205278,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 1.203590582010909,
+                "predicted_peak_mpa": 208.5729003654319,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 206.4143107502323,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.495448098982638,
+                -1.0,
+                0.29228185739848916,
+                0.9424410373452352,
+                0.8087331747103932,
+                0.5584857848422459,
+                -0.9482879987887161
+              ],
+              "peak_mpa": 205.82896668095285,
+              "geometry_ratio": 1.0129235685670357,
+              "equilibrium_error": 1.4469420420937244e-09,
+              "iga_seconds": 0.1139582000032533,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.28524077814779614,
+                    -0.6472799887508154,
+                    0.4429243991523982,
+                    -0.03563316002488141,
+                    0.4045245394006532,
+                    0.35283085528928254,
+                    -0.6739706674218178
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 208.57513363983287,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 22,
+                "expected_improvement_mpa": 3.842263215583171,
+                "predicted_peak_mpa": 204.7328704242497,
+                "candidate_pool_size": 770,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 205.82896668095285,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.41868862765613307,
+                -1.0,
+                0.1439180301653859,
+                0.9435862525714095,
+                0.7177367547518253,
+                0.4934546549108848,
+                -0.7274299720771509
+              ],
+              "peak_mpa": 202.47790718044496,
+              "geometry_ratio": 1.0121069647861913,
+              "equilibrium_error": 1.877457980299369e-09,
+              "iga_seconds": 0.11534260000917129,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.495448098982638,
+                    -1.0,
+                    0.29228185739848916,
+                    0.9424410373452352,
+                    0.8087331747103932,
+                    0.5584857848422459,
+                    -0.9482879987887161
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 208.45082971483478,
+                "coarse_reserve_peak_mpa": 205.82896668095285,
+                "gradient_proposals": 3,
+                "gradient_iterations": 36,
+                "expected_improvement_mpa": 3.2357629124426897,
+                "predicted_peak_mpa": 205.21506680239213,
+                "candidate_pool_size": 766,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 202.37724485854747,
+                "sampling_gap_mpa": 0.10066232189748803
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.41868862765613307,
+                -1.0,
+                0.1439180301653859,
+                0.9435862525714095,
+                0.7177367547518253,
+                0.4934546549108848,
+                -0.7274299720771509
+              ],
+              "peak_mpa": 206.39084459937155,
+              "geometry_ratio": 1.0121069647861913,
+              "equilibrium_error": 4.759029252454638e-11,
+              "iga_seconds": 1.779284899996128,
+              "selection": {
+                "kind": "reserved_coarse_best",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 0.0,
+                "predicted_peak_mpa": 209.95300420947336,
+                "candidate_pool_size": 1,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 206.1506404504318,
+                "sampling_gap_mpa": 0.24020414893973907
+              }
+            }
+          ],
+          "coarse_best": [
+            -0.41868862765613307,
+            -1.0,
+            0.1439180301653859,
+            0.9435862525714095,
+            0.7177367547518253,
+            0.4934546549108848,
+            -0.7274299720771509
+          ],
+          "final_selection": "target_expected_improvement",
+          "fine_start_peak_mpa": 212.54857293964395,
+          "fine_selected_peak_mpa": 206.4143107502323,
+          "reference_start": {
+            "shape": {
+              "normalized": [
+                -0.2,
+                0.5,
+                -0.07162899340806951,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "parameters": [
+                300.0,
+                300.0,
+                0.7071067811865475,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "opening_ratio": 1.0,
+              "area_mm2": 700685.8347057704,
+              "convexity_margin": 0.23768181888242126,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  900.0,
+                  600.0
+                ],
+                [
+                  966.1443627634627,
+                  600.0
+                ],
+                [
+                  1033.9887807830482,
+                  583.3988780783048
+                ],
+                [
+                  1097.0562748477141,
+                  548.5281374238571
+                ],
+                [
+                  1148.528137423857,
+                  497.05627484771406
+                ],
+                [
+                  1183.398878078305,
+                  433.98878078304824
+                ],
+                [
+                  1200.0,
+                  366.1443627634627
+                ],
+                [
+                  1200.0,
+                  300.0
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9163162231961565,
+                0.8605270386602606,
+                0.8326324463923127,
+                0.8326324463923128,
+                0.8605270386602606,
+                0.9163162231961564,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 212.68411858635542,
+            "iga_seconds": 14.2904203000071,
+            "span_refinement_change_mpa": 0.0
+          },
+          "reference_frozen": {
+            "shape": {
+              "normalized": [
+                -0.46089673865145103,
+                -0.9674248603060841,
+                0.2284756477986186,
+                0.5700039653982967,
+                0.7120822788116415,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "parameters": [
+                270.64911690171175,
+                182.6060111755133,
+                0.7611256166037513,
+                0.5700039653982967,
+                0.7120822788116415,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "opening_ratio": 1.0125772313183379,
+              "area_mm2": 709498.5225303476,
+              "convexity_margin": 0.13954954209649764,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  929.3508830982883,
+                  600.0
+                ],
+                [
+                  992.51863564859,
+                  600.0
+                ],
+                [
+                  1053.310488150514,
+                  587.936545103182
+                ],
+                [
+                  1105.1703842242953,
+                  565.0121133712835
+                ],
+                [
+                  1150.8261240345994,
+                  537.3680846717941
+                ],
+                [
+                  1190.9597037738047,
+                  503.29354745067366
+                ],
+                [
+                  1200.0,
+                  460.0130502135598
+                ],
+                [
+                  1200.0,
+                  417.3939888244867
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9317501761725003,
+                0.8862502936208339,
+                0.8635003523450007,
+                0.8635003523450007,
+                0.8862502936208339,
+                0.9317501761725004,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 208.73914797315987,
+            "iga_seconds": 12.615731099998811,
+            "span_refinement_change_mpa": 0.0
+          },
+          "reference_accepted": true,
+          "delivered": {
+            "shape": {
+              "normalized": [
+                -0.46089673865145103,
+                -0.9674248603060841,
+                0.2284756477986186,
+                0.5700039653982967,
+                0.7120822788116415,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "parameters": [
+                270.64911690171175,
+                182.6060111755133,
+                0.7611256166037513,
+                0.5700039653982967,
+                0.7120822788116415,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "opening_ratio": 1.0125772313183379,
+              "area_mm2": 709498.5225303476,
+              "convexity_margin": 0.13954954209649764,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  929.3508830982883,
+                  600.0
+                ],
+                [
+                  992.51863564859,
+                  600.0
+                ],
+                [
+                  1053.310488150514,
+                  587.936545103182
+                ],
+                [
+                  1105.1703842242953,
+                  565.0121133712835
+                ],
+                [
+                  1150.8261240345994,
+                  537.3680846717941
+                ],
+                [
+                  1190.9597037738047,
+                  503.29354745067366
+                ],
+                [
+                  1200.0,
+                  460.0130502135598
+                ],
+                [
+                  1200.0,
+                  417.3939888244867
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9317501761725003,
+                0.8862502936208339,
+                0.8635003523450007,
+                0.8635003523450007,
+                0.8862502936208339,
+                0.9317501761725004,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 208.73914797315987,
+            "iga_seconds": 12.615731099998811,
+            "span_refinement_change_mpa": 0.0
+          },
+          "verification_calls": {
+            "shared_start": 1,
+            "finalist": 1
+          },
+          "target_recommendation": [
+            {
+              "normalized": [
+                -0.2797305534883481,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.035633160024881386,
+                0.4326860487987799,
+                0.3535607976466417,
+                -0.6739706674218178
+              ],
+              "fine_peak_mpa": 207.2815934786237,
+              "target_mean_mpa": 209.77602302640642,
+              "expected_verified_improvement_mpa": 2.9080955599489995
+            },
+            {
+              "normalized": [
+                -0.46089673865145103,
+                -0.9674248603060841,
+                0.2284756477986186,
+                0.5700039653982967,
+                0.7120822788116415,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "fine_peak_mpa": 206.4143107502323,
+              "target_mean_mpa": 208.57513363983287,
+              "expected_verified_improvement_mpa": 4.108984946522558
+            },
+            {
+              "normalized": [
+                -0.41868862765613307,
+                -1.0,
+                0.1439180301653859,
+                0.9435862525714095,
+                0.7177367547518253,
+                0.4934546549108848,
+                -0.7274299720771509
+              ],
+              "fine_peak_mpa": 206.39084459937155,
+              "target_mean_mpa": 209.74231862946206,
+              "expected_verified_improvement_mpa": 2.941799956893367
+            }
+          ],
+          "fine_min_peak_mpa": 206.39084459937155
+        }
+      ]
+    },
+    {
+      "name": "high_larger_aperture",
+      "loads": [
+        [
+          1.0,
+          0.9
+        ],
+        [
+          1.0,
+          1.3
+        ]
+      ],
+      "limit": 1.003,
+      "methods": [
+        {
+          "method": "neural_regional_promotion_pool",
+          "schedule": "CFCCFCFCCF",
+          "calls": {
+            "C": 6,
+            "F": 4
+          },
+          "online_seconds": 9.449511199985864,
+          "events": [
+            {
+              "level": "C",
+              "normalized": [
+                -0.3029566226682506,
+                0.3069563324970302,
+                0.06628513398527024,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 218.23721338775448,
+              "geometry_ratio": 1.003000000022384,
+              "equilibrium_error": 6.064129549832572e-12,
+              "iga_seconds": 0.11901319999014959,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 218.23721338775448,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.3029566226682506,
+                0.3069563324970302,
+                0.06628513398527024,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "peak_mpa": 215.28198165086283,
+              "geometry_ratio": 1.003000000022384,
+              "equilibrium_error": 4.356028512120247e-11,
+              "iga_seconds": 1.358691400004318,
+              "selection": {
+                "kind": "shared_start",
+                "regular_peak_mpa": 215.28198165086283,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.280236693635954,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.03563316002488137,
+                0.39014665388572534,
+                0.3535607976466417,
+                -0.6739706674218178
+              ],
+              "peak_mpa": 207.89610225203833,
+              "geometry_ratio": 1.0102349197349436,
+              "equilibrium_error": 4.627072485163809e-12,
+              "iga_seconds": 0.11585130001185462,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "gradient_proposals": 2,
+                "gradient_iterations": 19,
+                "expected_improvement_mpa": 9.8784054560907,
+                "predicted_peak_mpa": 205.4345976925732,
+                "candidate_pool_size": 633,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 207.89610225203833,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.2901468011717954,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.03563316002488141,
+                0.40054400089272324,
+                0.3323341831621499,
+                -0.6739706674218178
+              ],
+              "peak_mpa": 208.1776989157851,
+              "geometry_ratio": 1.0103090042851188,
+              "equilibrium_error": 4.242174327373506e-12,
+              "iga_seconds": 0.1125494999869261,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.280236693635954,
+                    -0.6472799887508154,
+                    0.4429243991523981,
+                    -0.03563316002488137,
+                    0.39014665388572534,
+                    0.3535607976466417,
+                    -0.6739706674218178
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 209.94476014636308,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 17,
+                "expected_improvement_mpa": 4.507231190243638,
+                "predicted_peak_mpa": 205.43752895611942,
+                "candidate_pool_size": 629,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 208.1776989157851,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.280236693635954,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.03563316002488137,
+                0.39014665388572534,
+                0.3535607976466417,
+                -0.6739706674218178
+              ],
+              "peak_mpa": 207.53151039711292,
+              "geometry_ratio": 1.0102349197349436,
+              "equilibrium_error": 1.0864136533604728e-11,
+              "iga_seconds": 1.401972099993145,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 5.368243002300819,
+                "predicted_peak_mpa": 209.94476014636308,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 207.53151039711292,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.46061466469629314,
+                -0.9674248603060841,
+                0.2589496663641703,
+                0.5700039653982967,
+                0.7268881877407481,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "peak_mpa": 206.39785834444862,
+              "geometry_ratio": 1.0126408168819965,
+              "equilibrium_error": 1.876531896414236e-09,
+              "iga_seconds": 0.11274579999735579,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.2901468011717954,
+                    -0.6472799887508154,
+                    0.4429243991523981,
+                    -0.03563316002488141,
+                    0.40054400089272324,
+                    0.3323341831621499,
+                    -0.6739706674218178
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 209.65938971704617,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 23,
+                "expected_improvement_mpa": 4.8849039693318845,
+                "predicted_peak_mpa": 204.7744857477143,
+                "candidate_pool_size": 691,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 206.39785834444862,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.46061466469629314,
+                -0.9674248603060841,
+                0.2589496663641703,
+                0.5700039653982967,
+                0.7268881877407481,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "peak_mpa": 206.58450868476044,
+              "geometry_ratio": 1.0126408168819965,
+              "equilibrium_error": 2.4564187264158614e-11,
+              "iga_seconds": 1.7457750999892596,
+              "selection": {
+                "kind": "neural_fine_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 1.2257325919121653,
+                "predicted_peak_mpa": 208.54229235102937,
+                "candidate_pool_size": 2,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 206.58450868476044,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.49747814781892796,
+                -1.0,
+                0.3300342870246705,
+                0.9424410373452352,
+                0.8613618515704465,
+                0.5501544524408548,
+                -0.958733014308473
+              ],
+              "peak_mpa": 205.94271321102897,
+              "geometry_ratio": 1.0130025479925417,
+              "equilibrium_error": 1.3546555419452492e-09,
+              "iga_seconds": 0.11169879999943078,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.2901468011717954,
+                    -0.6472799887508154,
+                    0.4429243991523981,
+                    -0.03563316002488141,
+                    0.40054400089272324,
+                    0.3323341831621499,
+                    -0.6739706674218178
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 208.5503209102446,
+                "coarse_reserve_peak_mpa": null,
+                "gradient_proposals": 2,
+                "gradient_iterations": 20,
+                "expected_improvement_mpa": 3.835667381051029,
+                "predicted_peak_mpa": 204.71465352919358,
+                "candidate_pool_size": 685,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 205.94271321102897,
+                "sampling_gap_mpa": 0.0
+              }
+            },
+            {
+              "level": "C",
+              "normalized": [
+                -0.42365153630565816,
+                -1.0,
+                0.15835577776832963,
+                0.9435862525714095,
+                0.7424594757441049,
+                0.4778467560675207,
+                -0.7668057348500361
+              ],
+              "peak_mpa": 202.4399808997922,
+              "geometry_ratio": 1.0121811766351239,
+              "equilibrium_error": 1.787155342753977e-09,
+              "iga_seconds": 0.11176759999943897,
+              "selection": {
+                "kind": "neural_coarse_expected_improvement",
+                "acquisition_reference": "regional_target",
+                "proposal_reference": "promotion_pool",
+                "pool_geometries": [
+                  [
+                    -0.49747814781892796,
+                    -1.0,
+                    0.3300342870246705,
+                    0.9424410373452352,
+                    0.8613618515704465,
+                    0.5501544524408548,
+                    -0.958733014308473
+                  ]
+                ],
+                "mean_pool_cutoff_mpa": 208.42796560227302,
+                "coarse_reserve_peak_mpa": 205.94271321102897,
+                "gradient_proposals": 3,
+                "gradient_iterations": 42,
+                "expected_improvement_mpa": 3.2353903681661604,
+                "predicted_peak_mpa": 205.19257523410687,
+                "candidate_pool_size": 682,
+                "used_continuous_proposal": true,
+                "regular_peak_mpa": 202.17499477911113,
+                "sampling_gap_mpa": 0.26498612068107263
+              }
+            },
+            {
+              "level": "F",
+              "normalized": [
+                -0.42365153630565816,
+                -1.0,
+                0.15835577776832963,
+                0.9435862525714095,
+                0.7424594757441049,
+                0.4778467560675207,
+                -0.7668057348500361
+              ],
+              "peak_mpa": 206.35226221734322,
+              "geometry_ratio": 1.0121811766351239,
+              "equilibrium_error": 4.1744933696463704e-11,
+              "iga_seconds": 1.7681001000164542,
+              "selection": {
+                "kind": "reserved_coarse_best",
+                "acquisition_reference": "regional_target",
+                "expected_improvement_mpa": 0.33085405134784285,
+                "predicted_peak_mpa": 208.38912532700047,
+                "candidate_pool_size": 1,
+                "used_continuous_proposal": false,
+                "regular_peak_mpa": 204.08370850684767,
+                "sampling_gap_mpa": 2.268553710495553
+              }
+            }
+          ],
+          "coarse_best": [
+            -0.42365153630565816,
+            -1.0,
+            0.15835577776832963,
+            0.9435862525714095,
+            0.7424594757441049,
+            0.4778467560675207,
+            -0.7668057348500361
+          ],
+          "final_selection": "target_expected_improvement",
+          "fine_start_peak_mpa": 215.28198165086283,
+          "fine_selected_peak_mpa": 206.35226221734322,
+          "reference_start": {
+            "shape": {
+              "normalized": [
+                -0.3029566226682506,
+                0.3069563324970302,
+                0.06628513398527024,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "parameters": [
+                288.4173799498218,
+                284.55650659976243,
+                0.7319313241173486,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "opening_ratio": 1.003000000022384,
+              "area_mm2": 702787.8922255718,
+              "convexity_margin": 0.2331668379365936,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  911.5826200501782,
+                  600.0
+                ],
+                [
+                  976.9001325944097,
+                  600.0
+                ],
+                [
+                  1042.5610304530464,
+                  584.4668573077178
+                ],
+                [
+                  1102.6886822432189,
+                  551.9956657287667
+                ],
+                [
+                  1151.3443411216094,
+                  503.99133145753336
+                ],
+                [
+                  1184.2561030453046,
+                  444.668573077178
+                ],
+                [
+                  1200.0,
+                  379.88663892983885
+                ],
+                [
+                  1200.0,
+                  315.44349340023757
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9234089497478138,
+                0.8723482495796897,
+                0.8468178994956277,
+                0.8468178994956277,
+                0.8723482495796897,
+                0.923408949747814,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 215.31300314866388,
+            "iga_seconds": 14.4248056000215,
+            "span_refinement_change_mpa": 0.0
+          },
+          "reference_frozen": {
+            "shape": {
+              "normalized": [
+                -0.42365153630565816,
+                -1.0,
+                0.15835577776832963,
+                0.9435862525714095,
+                0.7424594757441049,
+                0.4778467560675207,
+                -0.7668057348500361
+              ],
+              "parameters": [
+                274.8392021656135,
+                180.0,
+                0.7485040399982993,
+                0.9435862525714095,
+                0.7424594757441049,
+                0.4778467560675207,
+                -0.7668057348500361
+              ],
+              "opening_ratio": 1.0121811766351239,
+              "area_mm2": 709221.0126240505,
+              "convexity_margin": 0.15713356942671708,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  925.1607978343866,
+                  600.0
+                ],
+                [
+                  988.4878710465161,
+                  600.0
+                ],
+                [
+                  1049.1556028602272,
+                  586.561890275767
+                ],
+                [
+                  1102.649004109578,
+                  565.0209891798362
+                ],
+                [
+                  1149.2842821728764,
+                  537.5600478495921
+                ],
+                [
+                  1189.7234778370728,
+                  503.7748714671494
+                ],
+                [
+                  1200.0,
+                  461.4746989816779
+                ],
+                [
+                  1200.0,
+                  420.0
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9281440114280856,
+                0.8802400190468092,
+                0.8562880228561709,
+                0.856288022856171,
+                0.8802400190468092,
+                0.9281440114280854,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 209.0607606547262,
+            "iga_seconds": 12.394599399995059,
+            "span_refinement_change_mpa": 0.0
+          },
+          "reference_accepted": true,
+          "delivered": {
+            "shape": {
+              "normalized": [
+                -0.42365153630565816,
+                -1.0,
+                0.15835577776832963,
+                0.9435862525714095,
+                0.7424594757441049,
+                0.4778467560675207,
+                -0.7668057348500361
+              ],
+              "parameters": [
+                274.8392021656135,
+                180.0,
+                0.7485040399982993,
+                0.9435862525714095,
+                0.7424594757441049,
+                0.4778467560675207,
+                -0.7668057348500361
+              ],
+              "opening_ratio": 1.0121811766351239,
+              "area_mm2": 709221.0126240505,
+              "convexity_margin": 0.15713356942671708,
+              "degree": 7,
+              "control_points_mm": [
+                [
+                  925.1607978343866,
+                  600.0
+                ],
+                [
+                  988.4878710465161,
+                  600.0
+                ],
+                [
+                  1049.1556028602272,
+                  586.561890275767
+                ],
+                [
+                  1102.649004109578,
+                  565.0209891798362
+                ],
+                [
+                  1149.2842821728764,
+                  537.5600478495921
+                ],
+                [
+                  1189.7234778370728,
+                  503.7748714671494
+                ],
+                [
+                  1200.0,
+                  461.4746989816779
+                ],
+                [
+                  1200.0,
+                  420.0
+                ]
+              ],
+              "weights": [
+                1.0,
+                0.9281440114280856,
+                0.8802400190468092,
+                0.8562880228561709,
+                0.856288022856171,
+                0.8802400190468092,
+                0.9281440114280854,
+                1.0
+              ],
+              "knots": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "peak_mpa": 209.0607606547262,
+            "iga_seconds": 12.394599399995059,
+            "span_refinement_change_mpa": 0.0
+          },
+          "verification_calls": {
+            "shared_start": 1,
+            "finalist": 1
+          },
+          "target_recommendation": [
+            {
+              "normalized": [
+                -0.280236693635954,
+                -0.6472799887508154,
+                0.4429243991523981,
+                -0.03563316002488137,
+                0.39014665388572534,
+                0.3535607976466417,
+                -0.6739706674218178
+              ],
+              "fine_peak_mpa": 207.53151039711292,
+              "target_mean_mpa": 209.76802494294157,
+              "expected_verified_improvement_mpa": 5.544978205722332
+            },
+            {
+              "normalized": [
+                -0.46061466469629314,
+                -0.9674248603060841,
+                0.2589496663641703,
+                0.5700039653982967,
+                0.7268881877407481,
+                0.44224400464259084,
+                -0.939634828420356
+              ],
+              "fine_peak_mpa": 206.58450868476044,
+              "target_mean_mpa": 208.5503209102446,
+              "expected_verified_improvement_mpa": 6.762682238419308
+            },
+            {
+              "normalized": [
+                -0.42365153630565816,
+                -1.0,
+                0.15835577776832963,
+                0.9435862525714095,
+                0.7424594757441049,
+                0.4778467560675207,
+                -0.7668057348500361
+              ],
+              "fine_peak_mpa": 206.35226221734322,
+              "target_mean_mpa": 208.20817309695747,
+              "expected_verified_improvement_mpa": 7.104830051706446
+            }
+          ],
+          "fine_min_peak_mpa": 206.35226221734322
+        }
+      ]
+    }
+  ],
+  "interval_samples": 17,
+  "excluded_target_archive_sha256": "b800296e4b135c609d97c19d23e9a6589d4b904d6569eeb6a3be26ae7cf4f73c",
+  "excluded_training_geometry_count": 67,
+  "profile_verification_sha256": "1fec4bfb011ecb723147ff37e32178175b86a756cbd9bd54858a4ef9d264cc71",
+  "profile_verification_region": "horizontal_edge",
+  "profile_verification_stations": [
+    0.004166666666666667,
+    0.0125,
+    0.020833333333333332,
+    0.029166666666666667,
+    0.0375,
+    0.04583333333333333,
+    0.05416666666666667,
+    0.0625,
+    0.07083333333333333,
+    0.07916666666666666,
+    0.0875,
+    0.09583333333333334,
+    0.10416666666666667,
+    0.1125,
+    0.12083333333333333,
+    0.12916666666666668,
+    0.1375,
+    0.14583333333333334,
+    0.15416666666666667,
+    0.1625,
+    0.17083333333333334,
+    0.17916666666666667,
+    0.1875,
+    0.19583333333333333,
+    0.20416666666666666,
+    0.2125,
+    0.22083333333333333,
+    0.22916666666666666,
+    0.2375,
+    0.24583333333333332,
+    0.25416666666666665,
+    0.2625,
+    0.2708333333333333,
+    0.2791666666666667,
+    0.2875,
+    0.29583333333333334,
+    0.30416666666666664,
+    0.3125,
+    0.32083333333333336,
+    0.32916666666666666,
+    0.3375,
+    0.3458333333333333,
+    0.3541666666666667,
+    0.3625,
+    0.37083333333333335,
+    0.37916666666666665,
+    0.3875,
+    0.3958333333333333,
+    0.4041666666666667,
+    0.4125,
+    0.42083333333333334,
+    0.42916666666666664,
+    0.4375,
+    0.44583333333333336,
+    0.45416666666666666,
+    0.4625,
+    0.4708333333333333,
+    0.4791666666666667,
+    0.4875,
+    0.49583333333333335,
+    0.5040983606557377,
+    0.5122950819672131,
+    0.5204918032786885,
+    0.5286885245901639,
+    0.5368852459016393,
+    0.5450819672131147,
+    0.5532786885245902,
+    0.5614754098360656,
+    0.569672131147541,
+    0.5778688524590164,
+    0.5860655737704918,
+    0.5942622950819672,
+    0.6024590163934427,
+    0.610655737704918,
+    0.6188524590163934,
+    0.6270491803278688,
+    0.6352459016393442,
+    0.6434426229508197,
+    0.6516393442622951,
+    0.6598360655737705,
+    0.6680327868852459,
+    0.6762295081967213,
+    0.6844262295081968,
+    0.6926229508196722,
+    0.7008196721311475,
+    0.709016393442623,
+    0.7172131147540983,
+    0.7254098360655737,
+    0.7336065573770492,
+    0.7418032786885246,
+    0.75,
+    0.7581967213114754,
+    0.7663934426229508,
+    0.7745901639344263,
+    0.7827868852459017,
+    0.790983606557377,
+    0.7991803278688525,
+    0.8073770491803278,
+    0.8155737704918034,
+    0.8237704918032787,
+    0.8319672131147541,
+    0.8401639344262295,
+    0.8483606557377049,
+    0.8565573770491803,
+    0.8647540983606558,
+    0.8729508196721312,
+    0.8811475409836065,
+    0.889344262295082,
+    0.8975409836065573,
+    0.9057377049180328,
+    0.9139344262295082,
+    0.9221311475409837,
+    0.930327868852459,
+    0.9385245901639344,
+    0.9467213114754098,
+    0.9549180327868853,
+    0.9631147540983607,
+    0.9713114754098361,
+    0.9795081967213115,
+    0.9877049180327868,
+    0.9959016393442623
+  ],
+  "regional_labels_sha256": "37d1b795405319ad560c4e904a59cfb986d7bc7fa73d6e4aa40638335ecda2af",
+  "regional_coarse_anchors": {
+    "neural_regional_promotion_pool": 24
+  },
+  "regional_rank_fit": {
+    "neural_regional_promotion_pool": [
+      {
+        "load_envelope": 0,
+        "verification_outputs": 5,
+        "profile_modes": 3,
+        "profile_observations": 121,
+        "profile_latent_outputs": 9,
+        "median_absolute_peak_remainder_mpa": 11.97599525217342,
+        "held_region_max_rmse_mpa": 2.2144970101623636,
+        "held_profile_rmse_mpa": 0.991923849636293,
+        "held_peak_order_errors": 7,
+        "held_peak_order_pairs": 800,
+        "median_omitted_geometry_count": 1.0
+      },
+      {
+        "load_envelope": 1,
+        "verification_outputs": 5,
+        "profile_modes": 3,
+        "profile_observations": 121,
+        "profile_latent_outputs": 9,
+        "median_absolute_peak_remainder_mpa": 12.462808993408373,
+        "held_region_max_rmse_mpa": 2.3463446112480035,
+        "held_profile_rmse_mpa": 0.9987404227892475,
+        "held_peak_order_errors": 11,
+        "held_peak_order_pairs": 800,
+        "median_omitted_geometry_count": 1.0
+      },
+      {
+        "load_envelope": 2,
+        "verification_outputs": 5,
+        "profile_modes": 3,
+        "profile_observations": 121,
+        "profile_latent_outputs": 9,
+        "median_absolute_peak_remainder_mpa": 12.754917679217854,
+        "held_region_max_rmse_mpa": 2.4326129199149418,
+        "held_profile_rmse_mpa": 1.0029854750478593,
+        "held_peak_order_errors": 17,
+        "held_peak_order_pairs": 792,
+        "median_omitted_geometry_count": 1.0
+      }
+    ]
+  },
+  "regional_acquisition": "joint_coefficients_after_conditioning_fine",
+  "verification_spacing_mm": 12.0,
+  "verification_training_shapes": 44,
+  "target_archive_sha256": "ceeeaa367e8eea68baee377a912839cb834161701208f0032855a2e6c1926d55",
+  "verification_residual_expectation": "analytic_conditional_normal",
+  "target_rank_fit": {},
+  "target_rank_fit_seconds": 0.24909520000801422,
+  "held_out_paired_prediction": {
+    "geometry_count": 8,
+    "eligible_pairs_across_loads": 84,
+    "order_errors": {
+      "coarse": 7,
+      "neural_rank": 9
+    },
+    "field_rmse_mpa": {
+      "coarse": 2.972351687933995,
+      "neural_rank": 2.5525136177207464
+    }
+  },
+  "distinct_verification_solves": 8
+}

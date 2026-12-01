@@ -1,0 +1,9 @@
+axis,artist,series,label,coordinates,point,x,y
+0,line,0,Upper side toe,data,0,0.0,201.50970347448546
+0,line,0,Upper side toe,data,1,1.0,206.30798349293073
+0,line,0,Upper side toe,data,2,2.0,204.59074462697566
+0,line,0,Upper side toe,data,3,3.0,203.39004597434916
+0,line,1,Upper platform toe,data,0,0.0,169.38589168518698
+0,line,1,Upper platform toe,data,1,1.0,200.22746215276504
+0,line,1,Upper platform toe,data,2,2.0,210.34521440185162
+0,line,1,Upper platform toe,data,3,3.0,214.28014367615748

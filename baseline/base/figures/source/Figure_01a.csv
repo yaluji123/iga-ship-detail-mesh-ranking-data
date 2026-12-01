@@ -1,0 +1,76 @@
+axis,artist,series,label,coordinates,point,x,y
+0,patch_outline,0,,data,0,0.261,0.833
+0,patch_outline,0,,data,1,0.739,0.833
+0,patch_outline,0,,data,2,0.757,0.833
+0,patch_outline,0,,data,3,0.757,0.851
+0,patch_outline,0,,data,4,0.757,0.949
+0,patch_outline,0,,data,5,0.757,0.967
+0,patch_outline,0,,data,6,0.739,0.967
+0,patch_outline,0,,data,7,0.261,0.967
+0,patch_outline,0,,data,8,0.243,0.967
+0,patch_outline,0,,data,9,0.243,0.949
+0,patch_outline,0,,data,10,0.243,0.851
+0,patch_outline,0,,data,11,0.243,0.833
+0,patch_outline,0,,data,12,0.261,0.833
+0,patch_outline,0,,data,13,0.261,0.833
+0,patch_outline,1,,data,0,0.061,0.538
+0,patch_outline,1,,data,1,0.439,0.538
+0,patch_outline,1,,data,2,0.457,0.538
+0,patch_outline,1,,data,3,0.457,0.556
+0,patch_outline,1,,data,4,0.457,0.704
+0,patch_outline,1,,data,5,0.457,0.722
+0,patch_outline,1,,data,6,0.439,0.722
+0,patch_outline,1,,data,7,0.061,0.722
+0,patch_outline,1,,data,8,0.043,0.722
+0,patch_outline,1,,data,9,0.043,0.704
+0,patch_outline,1,,data,10,0.043,0.556
+0,patch_outline,1,,data,11,0.043,0.538
+0,patch_outline,1,,data,12,0.061,0.538
+0,patch_outline,1,,data,13,0.061,0.538
+0,patch_outline,2,,data,0,0.5609999999999999,0.538
+0,patch_outline,2,,data,1,0.939,0.538
+0,patch_outline,2,,data,2,0.957,0.538
+0,patch_outline,2,,data,3,0.957,0.556
+0,patch_outline,2,,data,4,0.957,0.704
+0,patch_outline,2,,data,5,0.957,0.722
+0,patch_outline,2,,data,6,0.939,0.722
+0,patch_outline,2,,data,7,0.5609999999999999,0.722
+0,patch_outline,2,,data,8,0.5429999999999999,0.722
+0,patch_outline,2,,data,9,0.5429999999999999,0.704
+0,patch_outline,2,,data,10,0.5429999999999999,0.556
+0,patch_outline,2,,data,11,0.5429999999999999,0.538
+0,patch_outline,2,,data,12,0.5609999999999999,0.538
+0,patch_outline,2,,data,13,0.5609999999999999,0.538
+0,patch_outline,3,,data,0,0.156,0.27799999999999997
+0,patch_outline,3,,data,1,0.844,0.27799999999999997
+0,patch_outline,3,,data,2,0.862,0.27799999999999997
+0,patch_outline,3,,data,3,0.862,0.296
+0,patch_outline,3,,data,4,0.862,0.4039999999999999
+0,patch_outline,3,,data,5,0.862,0.42199999999999993
+0,patch_outline,3,,data,6,0.844,0.42199999999999993
+0,patch_outline,3,,data,7,0.156,0.42199999999999993
+0,patch_outline,3,,data,8,0.138,0.42199999999999993
+0,patch_outline,3,,data,9,0.138,0.4039999999999999
+0,patch_outline,3,,data,10,0.138,0.296
+0,patch_outline,3,,data,11,0.138,0.27799999999999997
+0,patch_outline,3,,data,12,0.156,0.27799999999999997
+0,patch_outline,3,,data,13,0.156,0.27799999999999997
+0,text,0,Shape coordinates,data,0,0.5,0.9
+0,text,1,,data,0,0.43,0.83
+0,arrow_target,1,,data,0,0.27,0.73
+0,text,2,,data,0,0.57,0.83
+0,arrow_target,2,,data,0,0.73,0.73
+0,text,3,"Coarse neural field
+Stress and sensitivities",data,0,0.25,0.63
+0,text,4,"Neural discrepancy
+Fine fields and peak order",data,0,0.75,0.63
+0,text,5,,data,0,0.456,0.63
+0,arrow_target,5,,data,0,0.545,0.63
+0,text,6,,data,0,0.28,0.53
+0,arrow_target,6,,data,0,0.43,0.43
+0,text,7,,data,0,0.72,0.53
+0,arrow_target,7,,data,0,0.57,0.43
+0,text,8,Updated signed fine stress distribution,data,0,0.5,0.35
+0,text,9,,data,0,0.5,0.27
+0,arrow_target,9,,data,0,0.5,0.2
+0,text,10,Peak over physical probes and loads,data,0,0.5,0.13

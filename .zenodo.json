@@ -1,0 +1,40 @@
+{
+  "title": "Ship structural detail shape optimization and mesh ranking data",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Ji, Yuheng",
+      "affiliation": "State Key Laboratory of Ocean Engineering and School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    },
+    {
+      "name": "Dai, Zhijie",
+      "affiliation": "State Key Laboratory of Ocean Engineering and School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    },
+    {
+      "name": "Wang, Deyu",
+      "affiliation": "State Key Laboratory of Ocean Engineering and School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    },
+    {
+      "name": "Wang, Yao",
+      "affiliation": "Hudong-Zhonghua Shipbuilding (Group) Co., Ltd., Shanghai, China"
+    },
+    {
+      "name": "Li, Chuntong",
+      "affiliation": "State Key Laboratory of Ocean Engineering and School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    }
+  ],
+  "description": "<p>Numerical replication data and supporting code for a neural multifidelity isogeometric contour search and mesh-dependent stress ranking in a reinforced hatch corner and reconstructed side transition bracket. The archive includes baseline training fields and regional-kernel comparisons, matching-station IGA and Abaqus stress readouts, frozen equal-mass bracket searches, fixed-pool choice penalties, recovery-offset sensitivity and final figure artwork. The equal-mass coarse-target comparison changes only the proposed use of a second predicted grid, with the downstream decision rules shared. Reported comparisons are limited to the investigated contours, load settings, and discrete verification meshes.</p>",
+  "access_right": "open",
+  "license": "other-closed",
+  "keywords": [
+    "isogeometric analysis",
+    "ship structural details",
+    "shape optimization",
+    "multifidelity optimization",
+    "signed stress fields",
+    "mesh sensitivity",
+    "contour selection",
+    "research data"
+  ]
+}

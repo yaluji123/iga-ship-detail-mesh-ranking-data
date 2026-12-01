@@ -1,0 +1,104 @@
+{
+  "methods": {
+    "profile": {
+      "x": [
+        -0.34586659729858865,
+        -0.9430693017605113,
+        -0.25475109242394106,
+        0.49728314979773447,
+        -0.4599422085423858,
+        -0.32815626492002653,
+        -0.9672320820739734
+      ],
+      "IGA_10mm_native": 209.796845426632,
+      "IGA_10mm_common": 205.2534267506072,
+      "Abaqus_14mm_common": {
+        "peak_mpa": 206.42207434773093,
+        "probe_projection_max_mm": 0.0054184713910048286,
+        "reaction_errors": {
+          "PLATE_ONLY": 1.754764234647161e-09,
+          "PLATE_AND_STIFFENER": 1.389132666893064e-09
+        },
+        "nodes": 97183
+      },
+      "Abaqus_9mm_common": {
+        "peak_mpa": 205.2611805447631,
+        "probe_projection_max_mm": 0.002214615748200243,
+        "reaction_errors": {
+          "PLATE_ONLY": 5.340605275705473e-10,
+          "PLATE_AND_STIFFENER": 5.695459619694395e-09
+        },
+        "nodes": 233779
+      }
+    },
+    "regional": {
+      "x": [
+        -0.3557319277662482,
+        -0.7483534678055745,
+        0.5894464182108641,
+        0.3370700364559889,
+        0.8418349919977274,
+        0.4166664017736912,
+        -0.8490424500587921
+      ],
+      "IGA_10mm_native": 209.71164549280576,
+      "IGA_10mm_common": 206.99931220863175,
+      "Abaqus_14mm_common": {
+        "peak_mpa": 206.95022228264827,
+        "probe_projection_max_mm": 0.004788683072839465,
+        "reaction_errors": {
+          "PLATE_ONLY": 4.806515062227862e-09,
+          "PLATE_AND_STIFFENER": 3.1950156261368227e-09
+        },
+        "nodes": 97210
+      },
+      "Abaqus_9mm_common": {
+        "peak_mpa": 206.9436038399465,
+        "probe_projection_max_mm": 0.0019858316915797253,
+        "reaction_errors": {
+          "PLATE_ONLY": 6.866484181955477e-10,
+          "PLATE_AND_STIFFENER": 4.479960454985575e-09
+        },
+        "nodes": 233824
+      }
+    },
+    "kriging": {
+      "x": [
+        -0.21755772919556804,
+        -0.9456973534691641,
+        0.7755406603717588,
+        1.0,
+        0.851651347314044,
+        0.8242296771817079,
+        -0.9414637969449167
+      ],
+      "IGA_10mm_native": 209.97247751216517,
+      "IGA_10mm_common": 204.8758792204115,
+      "Abaqus_14mm_common": {
+        "peak_mpa": 206.52446874975806,
+        "probe_projection_max_mm": 0.005437747757844635,
+        "reaction_errors": {
+          "PLATE_ONLY": 2.8228724841028552e-09,
+          "PLATE_AND_STIFFENER": 7.640215360253522e-10
+        },
+        "nodes": 97206
+      },
+      "Abaqus_9mm_common": {
+        "peak_mpa": 202.2347495240337,
+        "probe_projection_max_mm": 0.00234944878875359,
+        "reaction_errors": {
+          "PLATE_ONLY": 3.2043427927419635e-09,
+          "PLATE_AND_STIFFENER": 5.556516889827194e-10
+        },
+        "nodes": 233851
+      }
+    }
+  },
+  "task": "high_larger_aperture",
+  "seed": 8581,
+  "meshes_mm": [
+    14.0,
+    9.0
+  ],
+  "n_shared_probes_per_contour": 659
+}

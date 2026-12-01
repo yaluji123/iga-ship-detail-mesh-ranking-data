@@ -1,0 +1,114 @@
+{
+  "unit": "process CPU milliseconds",
+  "scope": "Fixed archived states and one CPU thread. Each timing block averages repeated acquisition calls. IGA runtime is excluded.",
+  "rows": [
+    {
+      "case": "bracket",
+      "candidate_count": 52,
+      "measurements": {
+        "simultaneous": {
+          "score": {
+            "per_call_median_ms": 50.78125,
+            "per_call_block_ms": [
+              51.432291666666664,
+              50.78125,
+              50.78125,
+              50.130208333333336,
+              50.78125
+            ],
+            "calls_per_block": 24
+          },
+          "gradient": {
+            "per_call_median_ms": 5.37109375,
+            "per_call_block_ms": [
+              5.045572916666667,
+              5.37109375,
+              5.37109375,
+              5.37109375,
+              5.37109375
+            ],
+            "calls_per_block": 96
+          }
+        },
+        "lookahead": {
+          "score": {
+            "per_call_median_ms": 52.734375,
+            "per_call_block_ms": [
+              54.036458333333336,
+              52.734375,
+              52.083333333333336,
+              52.083333333333336,
+              54.036458333333336
+            ],
+            "calls_per_block": 24
+          },
+          "gradient": {
+            "per_call_median_ms": 5.37109375,
+            "per_call_block_ms": [
+              5.37109375,
+              5.208333333333333,
+              5.208333333333333,
+              5.533854166666667,
+              5.37109375
+            ],
+            "calls_per_block": 96
+          }
+        }
+      }
+    },
+    {
+      "case": "hatch_flex",
+      "candidate_count": 64,
+      "measurements": {
+        "simultaneous": {
+          "score": {
+            "per_call_median_ms": 10.416666666666666,
+            "per_call_block_ms": [
+              10.416666666666666,
+              10.416666666666666,
+              10.416666666666666,
+              10.416666666666666,
+              11.067708333333334
+            ],
+            "calls_per_block": 24
+          },
+          "gradient": {
+            "per_call_median_ms": 2.9296875,
+            "per_call_block_ms": [
+              2.9296875,
+              2.9296875,
+              3.2552083333333335,
+              3.0924479166666665,
+              2.9296875
+            ],
+            "calls_per_block": 96
+          }
+        },
+        "lookahead": {
+          "score": {
+            "per_call_median_ms": 14.973958333333334,
+            "per_call_block_ms": [
+              14.973958333333334,
+              14.973958333333334,
+              15.625,
+              14.973958333333334,
+              14.322916666666666
+            ],
+            "calls_per_block": 24
+          },
+          "gradient": {
+            "per_call_median_ms": 3.41796875,
+            "per_call_block_ms": [
+              3.41796875,
+              3.41796875,
+              3.2552083333333335,
+              3.2552083333333335,
+              3.41796875
+            ],
+            "calls_per_block": 96
+          }
+        }
+      }
+    }
+  ]
+}

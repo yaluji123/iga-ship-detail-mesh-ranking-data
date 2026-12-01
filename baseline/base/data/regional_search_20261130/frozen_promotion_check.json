@@ -1,0 +1,206 @@
+{
+  "task": "high_mass_0.95",
+  "observed_coarse_fixed": true,
+  "actual_R_MPa": [
+    207.8864450752517,
+    210.34521440185162
+  ],
+  "actual_T_MPa": [
+    210.39549324609317,
+    214.28014367615748
+  ],
+  "decisions": [
+    {
+      "seed": 6073,
+      "model": "aggregate",
+      "observed_fine": 1,
+      "expected_verification_MPa": [
+        210.74671819804,
+        210.27509270718443
+      ],
+      "expected_gain_MPa": [
+        52.37849714053205,
+        52.8501226313877
+      ],
+      "selected_event": 9,
+      "selected_actual_R_MPa": 210.34521440185162,
+      "stress_order_correct": false
+    },
+    {
+      "seed": 6073,
+      "model": "aggregate",
+      "observed_fine": 3,
+      "expected_verification_MPa": [
+        210.6683540711433,
+        210.22699088273902
+      ],
+      "expected_gain_MPa": [
+        6.0214601635234395,
+        6.282153641765246
+      ],
+      "selected_event": 9,
+      "selected_actual_R_MPa": 210.34521440185162,
+      "stress_order_correct": false
+    },
+    {
+      "seed": 6073,
+      "model": "regional",
+      "observed_fine": 1,
+      "expected_verification_MPa": [
+        202.38418742129926,
+        203.29724839434283
+      ],
+      "expected_gain_MPa": [
+        60.74102791727287,
+        59.82796694422929
+      ],
+      "selected_event": 8,
+      "selected_actual_R_MPa": 207.8864450752517,
+      "stress_order_correct": true
+    },
+    {
+      "seed": 6073,
+      "model": "regional",
+      "observed_fine": 3,
+      "expected_verification_MPa": [
+        202.40802694434507,
+        203.27645439776438
+      ],
+      "expected_gain_MPa": [
+        18.749665199463216,
+        17.88123774604393
+      ],
+      "selected_event": 8,
+      "selected_actual_R_MPa": 207.8864450752517,
+      "stress_order_correct": true
+    },
+    {
+      "seed": 6229,
+      "model": "aggregate",
+      "observed_fine": 1,
+      "expected_verification_MPa": [
+        211.71616052897105,
+        210.94961011943514
+      ],
+      "expected_gain_MPa": [
+        51.40905480960106,
+        52.17560521913697
+      ],
+      "selected_event": 9,
+      "selected_actual_R_MPa": 210.34521440185162,
+      "stress_order_correct": false
+    },
+    {
+      "seed": 6229,
+      "model": "aggregate",
+      "observed_fine": 3,
+      "expected_verification_MPa": [
+        211.33499926483546,
+        210.78081696000305
+      ],
+      "expected_gain_MPa": [
+        6.463562455350885,
+        6.988021238458773
+      ],
+      "selected_event": 9,
+      "selected_actual_R_MPa": 210.34521440185162,
+      "stress_order_correct": false
+    },
+    {
+      "seed": 6229,
+      "model": "regional",
+      "observed_fine": 1,
+      "expected_verification_MPa": [
+        203.32058197121444,
+        203.98255492238857
+      ],
+      "expected_gain_MPa": [
+        59.804633367357674,
+        59.14266041618352
+      ],
+      "selected_event": 8,
+      "selected_actual_R_MPa": 207.8864450752517,
+      "stress_order_correct": true
+    },
+    {
+      "seed": 6229,
+      "model": "regional",
+      "observed_fine": 3,
+      "expected_verification_MPa": [
+        203.22125466923148,
+        203.90990048831577
+      ],
+      "expected_gain_MPa": [
+        18.728538076793328,
+        18.03989225770905
+      ],
+      "selected_event": 8,
+      "selected_actual_R_MPa": 207.8864450752517,
+      "stress_order_correct": true
+    },
+    {
+      "seed": 6451,
+      "model": "aggregate",
+      "observed_fine": 1,
+      "expected_verification_MPa": [
+        212.23493724427234,
+        211.26427645105434
+      ],
+      "expected_gain_MPa": [
+        50.89027809429976,
+        51.860938887517754
+      ],
+      "selected_event": 9,
+      "selected_actual_R_MPa": 210.34521440185162,
+      "stress_order_correct": false
+    },
+    {
+      "seed": 6451,
+      "model": "aggregate",
+      "observed_fine": 3,
+      "expected_verification_MPa": [
+        212.1828764727514,
+        211.32731169805072
+      ],
+      "expected_gain_MPa": [
+        5.4713768809331675,
+        6.10987597305344
+      ],
+      "selected_event": 9,
+      "selected_actual_R_MPa": 210.34521440185162,
+      "stress_order_correct": false
+    },
+    {
+      "seed": 6451,
+      "model": "regional",
+      "observed_fine": 1,
+      "expected_verification_MPa": [
+        203.80981198757848,
+        204.94490017084541
+      ],
+      "expected_gain_MPa": [
+        59.315403350993634,
+        58.18031516772668
+      ],
+      "selected_event": 8,
+      "selected_actual_R_MPa": 207.8864450752517,
+      "stress_order_correct": true
+    },
+    {
+      "seed": 6451,
+      "model": "regional",
+      "observed_fine": 3,
+      "expected_verification_MPa": [
+        203.79092141041457,
+        204.96481865994798
+      ],
+      "expected_gain_MPa": [
+        17.861198794414285,
+        16.687301544880878
+      ],
+      "selected_event": 8,
+      "selected_actual_R_MPa": 207.8864450752517,
+      "stress_order_correct": true
+    }
+  ]
+}

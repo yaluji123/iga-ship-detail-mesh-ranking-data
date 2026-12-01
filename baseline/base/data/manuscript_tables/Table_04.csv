@@ -1,0 +1,7 @@
+Case,Discretization,Size (mm),Peak stress (MPa),Displacement (mm)
+Hatch corner,SSC converged FE reference,—,209.0,1.506
+Hatch corner,IGA,16,208.742,1.50583
+Hatch corner,Abaqus,16,208.737,1.50583
+Side transition bracket,IGA,22,190.16,−33.18
+Side transition bracket,Abaqus,22,194.29,−33.39
+Side transition bracket,Abaqus with toe refinement,14 / 4,208.13,−33.42

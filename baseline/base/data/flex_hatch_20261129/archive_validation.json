@@ -1,0 +1,17 @@
+{
+  "coarse_sha256": "706575b2bdd8c1b9d59402880d9ff50fb3da08c4e2011be2235206507995ee46",
+  "fine_sha256": "48ad8db43342474b6ff10e872a39afad739718798638341a489130ac112544f8",
+  "coarse_count": 96,
+  "fine_count": 20,
+  "fine_counts_strict_loose_other": [
+    8,
+    6,
+    6
+  ],
+  "min_convexity_turn": 0.0001819546125723671,
+  "max_coarse_force_error": 1.5561316104140136e-09,
+  "max_fine_force_error": 2.7446134481579065e-10,
+  "coarse_interval_minus_fixed_median_mpa": 0.01549988241984579,
+  "fine_interval_minus_fixed_median_mpa": 0.0023254273380786117,
+  "held_out_archives_disjoint": true
+}

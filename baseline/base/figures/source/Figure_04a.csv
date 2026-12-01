@@ -1,0 +1,13 @@
+axis,artist,series,label,coordinates,point,x,y
+0,line,0,IGA 52 mm,data,0,12.0,155.71601759658424
+0,line,0,IGA 52 mm,data,1,30.0,172.06751771401213
+0,line,0,IGA 52 mm,data,2,60.0,178.13136202089947
+0,line,1,"IGA 52 mm, shifted",data,0,12.0,179.22108791181103
+0,line,1,"IGA 52 mm, shifted",data,1,30.0,195.42221365392606
+0,line,1,"IGA 52 mm, shifted",data,2,60.0,174.0773576389963
+0,line,2,IGA 26 mm,data,0,12.0,187.34426156208454
+0,line,2,IGA 26 mm,data,1,30.0,200.02191831517186
+0,line,2,IGA 26 mm,data,2,60.0,163.13739052450043
+0,line,3,IGA 18 mm,data,0,12.0,190.24551244514333
+0,line,3,IGA 18 mm,data,1,30.0,197.70821856363503
+0,line,3,IGA 18 mm,data,2,60.0,157.61295182584334

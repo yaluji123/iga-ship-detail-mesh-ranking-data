@@ -1,0 +1,5 @@
+Comparator,8 mm median (MPa),7 mm median (MPa),Lower at 7 mm,Higher at 7 mm,Tie at 7 mm
+"Kriging, competitive reference",−4.23,−1.11,12,6,0
+"Regional, starting reference",−0.01,0.00,9,9,0
+"Regional, single grid",−0.06,+0.04,7,10,1
+"Kriging, single grid",−5.79,−5.87,15,3,0

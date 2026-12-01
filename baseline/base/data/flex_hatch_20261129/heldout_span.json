@@ -1,0 +1,71 @@
+{
+  "fine_excluded_shapes": 8,
+  "results": {
+    "1103": {
+      "coarse_interval": {
+        "peak_mae_mpa": 6.673355173880669,
+        "order_errors": 7,
+        "eligible_pairs": 84
+      },
+      "neural_fixed": {
+        "peak_mae_mpa": 5.38336985419059,
+        "order_errors": 12,
+        "eligible_pairs": 84
+      },
+      "neural_interval": {
+        "peak_mae_mpa": 4.6844003888128976,
+        "order_errors": 12,
+        "eligible_pairs": 84
+      },
+      "kriging_interval": {
+        "peak_mae_mpa": 5.08504408286507,
+        "order_errors": 9,
+        "eligible_pairs": 84
+      }
+    },
+    "1217": {
+      "coarse_interval": {
+        "peak_mae_mpa": 6.673355173880669,
+        "order_errors": 7,
+        "eligible_pairs": 84
+      },
+      "neural_fixed": {
+        "peak_mae_mpa": 4.550526316297241,
+        "order_errors": 9,
+        "eligible_pairs": 84
+      },
+      "neural_interval": {
+        "peak_mae_mpa": 3.7959722493904273,
+        "order_errors": 9,
+        "eligible_pairs": 84
+      },
+      "kriging_interval": {
+        "peak_mae_mpa": 5.08504408286507,
+        "order_errors": 9,
+        "eligible_pairs": 84
+      }
+    },
+    "1301": {
+      "coarse_interval": {
+        "peak_mae_mpa": 6.673355173880669,
+        "order_errors": 7,
+        "eligible_pairs": 84
+      },
+      "neural_fixed": {
+        "peak_mae_mpa": 4.235787015993631,
+        "order_errors": 8,
+        "eligible_pairs": 84
+      },
+      "neural_interval": {
+        "peak_mae_mpa": 3.795269820085759,
+        "order_errors": 7,
+        "eligible_pairs": 84
+      },
+      "kriging_interval": {
+        "peak_mae_mpa": 5.08504408286507,
+        "order_errors": 9,
+        "eligible_pairs": 84
+      }
+    }
+  }
+}

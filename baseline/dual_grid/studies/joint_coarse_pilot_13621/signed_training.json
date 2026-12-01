@@ -1,0 +1,54 @@
+{
+  "fit_and_calibration_seconds": 3.5087926000123844,
+  "source_geometry_count": 44,
+  "prospective_meshes_mm": [
+    9.0,
+    8.0
+  ],
+  "geometrically_folded_residual_fit_sizes": {
+    "neural": [
+      {
+        "training": 35,
+        "validation": 9
+      },
+      {
+        "training": 35,
+        "validation": 9
+      },
+      {
+        "training": 35,
+        "validation": 9
+      },
+      {
+        "training": 35,
+        "validation": 9
+      },
+      {
+        "training": 36,
+        "validation": 8
+      }
+    ],
+    "kernel": [
+      {
+        "training": 35,
+        "validation": 9
+      },
+      {
+        "training": 35,
+        "validation": 9
+      },
+      {
+        "training": 35,
+        "validation": 9
+      },
+      {
+        "training": 35,
+        "validation": 9
+      },
+      {
+        "training": 36,
+        "validation": 8
+      }
+    ]
+  }
+}

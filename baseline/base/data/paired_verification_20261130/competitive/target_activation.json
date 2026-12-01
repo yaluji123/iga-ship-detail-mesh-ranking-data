@@ -1,0 +1,122 @@
+[
+  {
+    "task": "light_mass_0.95",
+    "feasible_count": 20,
+    "start": {
+      "reference_mpa": [
+        199.97514822518588,
+        205.12914900413486
+      ],
+      "secondary_controls_all": 0,
+      "secondary_controls_feasible": 0
+    },
+    "archive": {
+      "reference_mpa": [
+        158.5075772437433,
+        158.84838834345442
+      ],
+      "secondary_controls_all": 22,
+      "secondary_controls_feasible": 13
+    }
+  },
+  {
+    "task": "light_mass_1.05",
+    "feasible_count": 38,
+    "start": {
+      "reference_mpa": [
+        192.33116279919497,
+        197.04810116917582
+      ],
+      "secondary_controls_all": 0,
+      "secondary_controls_feasible": 0
+    },
+    "archive": {
+      "reference_mpa": [
+        151.97304902951484,
+        151.7514859289443
+      ],
+      "secondary_controls_all": 32,
+      "secondary_controls_feasible": 28
+    }
+  },
+  {
+    "task": "nominal_mass_0.95",
+    "feasible_count": 20,
+    "start": {
+      "reference_mpa": [
+        210.50015602651146,
+        215.92523702523516
+      ],
+      "secondary_controls_all": 0,
+      "secondary_controls_feasible": 0
+    },
+    "archive": {
+      "reference_mpa": [
+        166.85007526617096,
+        167.2088298352152
+      ],
+      "secondary_controls_all": 22,
+      "secondary_controls_feasible": 13
+    }
+  },
+  {
+    "task": "nominal_mass_1.05",
+    "feasible_count": 38,
+    "start": {
+      "reference_mpa": [
+        202.4538555781,
+        207.41905386229035
+      ],
+      "secondary_controls_all": 0,
+      "secondary_controls_feasible": 0
+    },
+    "archive": {
+      "reference_mpa": [
+        159.97163055738403,
+        159.73840624099398
+      ],
+      "secondary_controls_all": 32,
+      "secondary_controls_feasible": 28
+    }
+  },
+  {
+    "task": "high_mass_0.95",
+    "feasible_count": 20,
+    "start": {
+      "reference_mpa": [
+        263.1252153385721,
+        269.90661526176393
+      ],
+      "secondary_controls_all": 0,
+      "secondary_controls_feasible": 0
+    },
+    "archive": {
+      "reference_mpa": [
+        208.56259636083115,
+        209.0110428218761
+      ],
+      "secondary_controls_all": 22,
+      "secondary_controls_feasible": 13
+    }
+  },
+  {
+    "task": "high_mass_1.05",
+    "feasible_count": 38,
+    "start": {
+      "reference_mpa": [
+        253.06735304917134,
+        259.2738295179705
+      ],
+      "secondary_controls_all": 0,
+      "secondary_controls_feasible": 0
+    },
+    "archive": {
+      "reference_mpa": [
+        200.1129712681398,
+        199.81200980224568
+      ],
+      "secondary_controls_all": 32,
+      "secondary_controls_feasible": 28
+    }
+  }
+]

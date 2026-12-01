@@ -1,0 +1,24 @@
+{
+  "promotion": {
+    "snapshot_commit": "c163ad28f6f932a2f6480bcbf3f43d4d13e4848f",
+    "campaign_method_commit": "cbec7e445cffd0eb242d990f1cbdec77185ae916",
+    "comparison_source_commit": "d4613081a7d80ad7316bcdfde0af2a02a44e5551",
+    "python_modules": 52
+  },
+  "joint_proposal": {
+    "snapshot_commit": "7adfa43026a897e50187cb0627badd7f452386cf",
+    "campaign_method_commit": "7adfa43026a897e50187cb0627badd7f452386cf",
+    "comparison_source_commit": "d4613081a7d80ad7316bcdfde0af2a02a44e5551",
+    "python_modules": 54
+  },
+  "core_regional": {
+    "campaign_method_commit": "b4bfffe90873e57affe5aff9507fdf886266e704",
+    "comparison_source_commit": "c163ad28f6f932a2f6480bcbf3f43d4d13e4848f",
+    "python_modules": 41
+  },
+  "common_start_generator": {
+    "commit": "a834ec1cb19033e3ca5893995ecc99e6a81c0a7b",
+    "source": "model/promotion/aitools/ship_shape_bench/check_common_starts.py",
+    "applies_to": "core regional-control common-start independent checks"
+  }
+}

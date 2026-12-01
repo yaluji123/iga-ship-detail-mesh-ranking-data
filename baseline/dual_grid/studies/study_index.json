@@ -1,0 +1,66 @@
+{
+  "matched_three_seeds": {
+    "seeds": [
+      12713,
+      13001,
+      13309
+    ],
+    "code_tree": "promotion",
+    "comparisons": [
+      [
+        "neural_dual_signed",
+        "neural_single_objective"
+      ],
+      [
+        "neural_dual_signed",
+        "kernel_dual_signed_shared_coarse"
+      ],
+      [
+        "neural_dual_signed",
+        "kernel_dual_signed_full"
+      ]
+    ]
+  },
+  "joint_coarse_pilot_13621": {
+    "seeds": [
+      13621
+    ],
+    "code_tree": "joint_proposal",
+    "comparisons": [
+      [
+        "neural_dual_joint_proposal",
+        "neural_dual_signed"
+      ],
+      [
+        "neural_dual_joint_proposal",
+        "kernel_dual_joint_proposal_shared_coarse"
+      ],
+      [
+        "neural_dual_joint_proposal",
+        "kernel_dual_joint_proposal_full"
+      ]
+    ]
+  },
+  "joint_coarse_three_seeds": {
+    "seeds": [
+      13907,
+      14243,
+      14503
+    ],
+    "code_tree": "joint_proposal",
+    "comparisons": [
+      [
+        "neural_dual_joint_proposal",
+        "neural_dual_signed"
+      ],
+      [
+        "neural_dual_joint_proposal",
+        "kernel_dual_joint_proposal_shared_coarse"
+      ],
+      [
+        "neural_dual_joint_proposal",
+        "kernel_dual_joint_proposal_full"
+      ]
+    ]
+  }
+}

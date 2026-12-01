@@ -1,0 +1,9 @@
+axis,artist,series,label,coordinates,point,x,y
+0,line,0,IGA,data,0,100.0,212.23686732333107
+0,line,0,IGA,data,1,64.0,210.1388239963834
+0,line,0,IGA,data,2,40.0,208.44812091238387
+0,line,0,IGA,data,3,25.0,208.67843725548963
+0,line,0,IGA,data,4,16.0,208.74238652138158
+0,line,1,SSC reference,x_fraction_y_data,0,0.0,209.0
+0,line,1,SSC reference,x_fraction_y_data,1,1.0,209.0
+0,line,2,Abaqus,data,0,16.0,208.73745727539062

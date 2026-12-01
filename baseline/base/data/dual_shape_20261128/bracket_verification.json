@@ -1,0 +1,819 @@
+{
+  "nominal": {
+    "normalized": [
+      -0.33333333333333337,
+      -0.6,
+      0.0,
+      0.0
+    ],
+    "parameters_mm_mm_ratio_ratio": [
+      600.0,
+      600.0,
+      1.0,
+      1.0
+    ],
+    "added_bracket_mass_kg": 26.903516286091946,
+    "arm_added_areas_mm2": [
+      68477.0238813377,
+      81999.04056762476
+    ],
+    "lower_fillet": {
+      "degree": 2,
+      "knots": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "control_points_local_mm": [
+        [
+          782.8402940267795,
+          764.1707030437503
+        ],
+        [
+          952.688542567896,
+          180.0
+        ],
+        [
+          1561.0501437781584,
+          180.0
+        ]
+      ],
+      "weights": [
+        1.0,
+        0.799746718352052,
+        1.0
+      ],
+      "reference_circle_radius_mm": 810.4360383113732,
+      "reference_circle_weight": 0.799746718352052
+    },
+    "upper_fillet": {
+      "degree": 2,
+      "knots": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "control_points_local_mm": [
+        [
+          367.7012532420059,
+          2424.224671085117
+        ],
+        [
+          242.9457783656211,
+          3020.0
+        ],
+        [
+          851.6428878176615,
+          3020.0
+        ]
+      ],
+      "weights": [
+        1.0,
+        0.6304938808867834,
+        1.0
+      ],
+      "reference_circle_radius_mm": 494.4378523464881,
+      "reference_circle_weight": 0.6304938808867834
+    }
+  },
+  "solution_sequence": [
+    {
+      "iga_spacing_mm": 96.0,
+      "peak_mises_mpa": 165.05232459273114,
+      "peak_xy_mm": [
+        368.3534743279572,
+        2364.224671085117
+      ],
+      "tip_mm": [
+        13.994389754648527,
+        -32.941743136654246
+      ],
+      "free_dofs": 1130,
+      "relative_equilibrium_residual": 1.4478988214814006e-11,
+      "relative_force_error": 5.04632218336414e-08
+    },
+    {
+      "iga_spacing_mm": 72.0,
+      "peak_mises_mpa": 172.34016521282226,
+      "peak_xy_mm": [
+        881.6428878176615,
+        3032.0
+      ],
+      "tip_mm": [
+        14.006554147120603,
+        -33.01562715992915
+      ],
+      "free_dofs": 1654,
+      "relative_equilibrium_residual": 3.310498957574852e-11,
+      "relative_force_error": 7.656190807389774e-09
+    },
+    {
+      "iga_spacing_mm": 52.0,
+      "peak_mises_mpa": 182.88129019657316,
+      "peak_xy_mm": [
+        911.6428878176615,
+        3032.0
+      ],
+      "tip_mm": [
+        14.015888116548687,
+        -33.03754387264178
+      ],
+      "free_dofs": 2662,
+      "relative_equilibrium_residual": 3.995513860825389e-11,
+      "relative_force_error": 1.2222995277061993e-06
+    },
+    {
+      "iga_spacing_mm": 34.0,
+      "peak_mises_mpa": 185.02438993562203,
+      "peak_xy_mm": [
+        881.6428878176615,
+        3032.0
+      ],
+      "tip_mm": [
+        14.022854539738844,
+        -33.105069025700004
+      ],
+      "free_dofs": 5239,
+      "relative_equilibrium_residual": 1.1525668734113112e-10,
+      "relative_force_error": 6.378623570697915e-08
+    },
+    {
+      "iga_spacing_mm": 26.0,
+      "peak_mises_mpa": 191.22891506736863,
+      "peak_xy_mm": [
+        863.6428878176615,
+        3032.0
+      ],
+      "tip_mm": [
+        14.027379073881228,
+        -33.17031435778184
+      ],
+      "free_dofs": 7855,
+      "relative_equilibrium_residual": 2.2905280060553562e-10,
+      "relative_force_error": 1.0158057430619389e-07
+    },
+    {
+      "iga_spacing_mm": 22.0,
+      "peak_mises_mpa": 190.1565565473786,
+      "peak_xy_mm": [
+        863.6428878176615,
+        3032.0
+      ],
+      "tip_mm": [
+        14.027355494845779,
+        -33.182572618416465
+      ],
+      "free_dofs": 10898,
+      "relative_equilibrium_residual": 3.5900297869156844e-10,
+      "relative_force_error": 5.61580213044288e-08
+    },
+    {
+      "iga_spacing_mm": 18.0,
+      "peak_mises_mpa": 194.2226145698601,
+      "peak_xy_mm": [
+        881.6428878176615,
+        3032.0
+      ],
+      "tip_mm": [
+        14.028895276735193,
+        -33.188797396661265
+      ],
+      "free_dofs": 15233,
+      "relative_equilibrium_residual": 5.994263396947918e-10,
+      "relative_force_error": 5.330425837007257e-08
+    },
+    {
+      "iga_spacing_mm": 14.0,
+      "peak_mises_mpa": 194.2436863835787,
+      "peak_xy_mm": [
+        881.6428878176615,
+        3032.0
+      ],
+      "tip_mm": [
+        14.030673221334233,
+        -33.206995872743875
+      ],
+      "free_dofs": 23898,
+      "relative_equilibrium_residual": 1.2258664178433005e-09,
+      "relative_force_error": 8.385270681415104e-08
+    }
+  ],
+  "directional_derivatives": [
+    {
+      "shape": [
+        -0.33333333333333337,
+        -0.6,
+        0.0,
+        0.0
+      ],
+      "direction": [
+        1.0,
+        -0.3,
+        0.4,
+        0.2
+      ],
+      "independent_central_step": 0.005,
+      "relative_l2": 0.0011591034876173528
+    },
+    {
+      "shape": [
+        -0.1,
+        0.15,
+        0.2,
+        -0.25
+      ],
+      "direction": [
+        1.0,
+        -0.3,
+        0.4,
+        0.2
+      ],
+      "independent_central_step": 0.005,
+      "relative_l2": 0.037840392029547705
+    },
+    {
+      "shape": [
+        0.43,
+        -0.28,
+        -0.35,
+        0.15
+      ],
+      "direction": [
+        1.0,
+        -0.3,
+        0.4,
+        0.2
+      ],
+      "independent_central_step": 0.005,
+      "relative_l2": 0.034470307201400686
+    }
+  ],
+  "independent_fem": [
+    {
+      "file": "..\\results\\dual_shape_20261128\\abaqus\\side_bracket_h34_results.json",
+      "parameters": [
+        600.0,
+        600.0,
+        1.0,
+        1.0
+      ],
+      "spacing_mm": 34.0,
+      "fem_toe_spacing_mm": null,
+      "iga": {
+        "peak_mises_mpa": 185.02438993562203,
+        "peak_xy_mm": [
+          881.6428878176615,
+          3032.0
+        ],
+        "tip_mm": [
+          14.022854539738844,
+          -33.105069025700004
+        ],
+        "free_dofs": 5239,
+        "relative_equilibrium_residual": 1.1525668734113112e-10,
+        "relative_force_error": 6.378623570697915e-08
+      },
+      "abaqus_peak_mises_mpa": 251.87676807291268,
+      "abaqus_hotspot_mm": [
+        863.6428878176615,
+        3032.0
+      ],
+      "abaqus_tip_mm": [
+        14.047049522399902,
+        -33.36738157272339
+      ],
+      "mises_profile_rmse_mpa": 6.393675016254932,
+      "abaqus_reaction_check": {
+        "HYDROSTATIC": {
+          "forces_n": [
+            -29931.96485241875,
+            -8283.488998180255
+          ],
+          "relative_error": 9.989945564948249e-08
+        },
+        "EQUIPMENT": {
+          "forces_n": [
+            0.0001168474555015564,
+            61312.49861601414
+          ],
+          "relative_error": 2.2652963650653926e-08
+        }
+      },
+      "area_occ_iga_relative_delta": [
+        -1.5733714331389592e-10,
+        3.67027164216438e-09
+      ]
+    },
+    {
+      "file": "..\\results\\dual_shape_20261128\\abaqus\\side_bracket_h22_results.json",
+      "parameters": [
+        600.0,
+        600.0,
+        1.0,
+        1.0
+      ],
+      "spacing_mm": 22.0,
+      "fem_toe_spacing_mm": null,
+      "iga": {
+        "peak_mises_mpa": 190.1565565473786,
+        "peak_xy_mm": [
+          863.6428878176615,
+          3032.0
+        ],
+        "tip_mm": [
+          14.027355494845779,
+          -33.182572618416465
+        ],
+        "free_dofs": 10898,
+        "relative_equilibrium_residual": 3.5900297869156844e-10,
+        "relative_force_error": 5.61580213044288e-08
+      },
+      "abaqus_peak_mises_mpa": 194.28632673084874,
+      "abaqus_hotspot_mm": [
+        846.7788914423894,
+        3031.9766417476135
+      ],
+      "abaqus_tip_mm": [
+        14.04822587966919,
+        -33.391987323760986
+      ],
+      "mises_profile_rmse_mpa": 3.155918655316397,
+      "abaqus_reaction_check": {
+        "HYDROSTATIC": {
+          "forces_n": [
+            -29931.964414473623,
+            -8283.490380002186
+          ],
+          "relative_error": 6.292475254125036e-08
+        },
+        "EQUIPMENT": {
+          "forces_n": [
+            0.0005200749728828669,
+            61312.498830704484
+          ],
+          "relative_error": 2.0872390346953535e-08
+        }
+      },
+      "area_occ_iga_relative_delta": [
+        -1.5733714331389592e-10,
+        3.67027164216438e-09
+      ]
+    },
+    {
+      "file": "..\\results\\dual_shape_20261128\\abaqus\\side_bracket_h14_results.json",
+      "parameters": [
+        600.0,
+        600.0,
+        1.0,
+        1.0
+      ],
+      "spacing_mm": 14.0,
+      "fem_toe_spacing_mm": null,
+      "iga": {
+        "peak_mises_mpa": 194.2436863835787,
+        "peak_xy_mm": [
+          881.6428878176615,
+          3032.0
+        ],
+        "tip_mm": [
+          14.030673221334233,
+          -33.206995872743875
+        ],
+        "free_dofs": 23898,
+        "relative_equilibrium_residual": 1.2258664178433005e-09,
+        "relative_force_error": 8.385270681415104e-08
+      },
+      "abaqus_peak_mises_mpa": 213.23804897471493,
+      "abaqus_hotspot_mm": [
+        863.6428878176615,
+        3032.0
+      ],
+      "abaqus_tip_mm": [
+        14.048991203308105,
+        -33.40863752365112
+      ],
+      "mises_profile_rmse_mpa": 2.2625438225423427,
+      "abaqus_reaction_check": {
+        "HYDROSTATIC": {
+          "forces_n": [
+            -29931.966493025422,
+            -8283.49157134816
+          ],
+          "relative_error": 3.725293852947689e-08
+        },
+        "EQUIPMENT": {
+          "forces_n": [
+            0.00010367820505052805,
+            61312.501495480305
+          ],
+          "relative_error": 2.4449656951178798e-08
+        }
+      },
+      "area_occ_iga_relative_delta": [
+        -1.5733714331389592e-10,
+        3.67027164216438e-09
+      ]
+    },
+    {
+      "file": "..\\results\\dual_shape_20261128\\abaqus\\kriging_results.json",
+      "parameters": [
+        575.7345505796162,
+        697.3623330866644,
+        1.2,
+        1.2
+      ],
+      "spacing_mm": 22.0,
+      "fem_toe_spacing_mm": null,
+      "iga": {
+        "peak_mises_mpa": 165.75211387943045,
+        "peak_xy_mm": [
+          382.82860327498656,
+          2296.5832123824443
+        ],
+        "tip_mm": [
+          14.126845800292319,
+          -31.132543089607143
+        ],
+        "free_dofs": 10904,
+        "relative_equilibrium_residual": 4.3328670393081836e-10,
+        "relative_force_error": 6.65503925842699e-08
+      },
+      "abaqus_peak_mises_mpa": 162.18194987506203,
+      "abaqus_hotspot_mm": [
+        382.82860327498656,
+        2296.5832123824443
+      ],
+      "abaqus_tip_mm": [
+        14.146839141845703,
+        -31.32995319366455
+      ],
+      "mises_profile_rmse_mpa": 2.7278345344887334,
+      "abaqus_reaction_check": {
+        "HYDROSTATIC": {
+          "forces_n": [
+            -29931.96509195678,
+            -8283.488089762628
+          ],
+          "relative_error": 1.2784219639152966e-07
+        },
+        "EQUIPMENT": {
+          "forces_n": [
+            0.0004297378472983837,
+            61312.50150323077
+          ],
+          "relative_error": 2.5499698641112832e-08
+        }
+      },
+      "area_occ_iga_relative_delta": [
+        1.765476653758924e-12,
+        2.732387649473367e-10
+      ]
+    },
+    {
+      "file": "..\\results\\dual_shape_20261128\\abaqus\\neural_residual_results.json",
+      "parameters": [
+        510.8210738748312,
+        687.5444976612926,
+        0.8442645803093911,
+        0.988656172528863
+      ],
+      "spacing_mm": 22.0,
+      "fem_toe_spacing_mm": null,
+      "iga": {
+        "peak_mises_mpa": 164.58155135724115,
+        "peak_xy_mm": [
+          387.1823226306989,
+          2276.440980030965
+        ],
+        "tip_mm": [
+          14.383904710129704,
+          -31.160170357505542
+        ],
+        "free_dofs": 10950,
+        "relative_equilibrium_residual": 4.792433549640637e-10,
+        "relative_force_error": 6.84606939481524e-08
+      },
+      "abaqus_peak_mises_mpa": 163.41495671008641,
+      "abaqus_hotspot_mm": [
+        376.83994426261313,
+        2324.440980030965
+      ],
+      "abaqus_tip_mm": [
+        14.403190612792969,
+        -31.319818019866943
+      ],
+      "mises_profile_rmse_mpa": 2.8685873815026843,
+      "abaqus_reaction_check": {
+        "HYDROSTATIC": {
+          "forces_n": [
+            -29931.965257700533,
+            -8283.488271303475
+          ],
+          "relative_error": 1.216494121070148e-07
+        },
+        "EQUIPMENT": {
+          "forces_n": [
+            0.0003680496010929346,
+            61312.49951348256
+          ],
+          "relative_error": 9.949832730457185e-09
+        }
+      },
+      "area_occ_iga_relative_delta": [
+        -4.198156489110261e-09,
+        4.418309496045936e-09
+      ]
+    },
+    {
+      "file": "..\\results\\dual_shape_20261128\\abaqus\\kriging_h14_results.json",
+      "parameters": [
+        575.7345505796162,
+        697.3623330866644,
+        1.2,
+        1.2
+      ],
+      "spacing_mm": 14.0,
+      "fem_toe_spacing_mm": null,
+      "iga": {
+        "peak_mises_mpa": 162.20026433609033,
+        "peak_xy_mm": [
+          389.32031347071506,
+          2266.5832123824443
+        ],
+        "tip_mm": [
+          14.130471277821169,
+          -31.17765735243167
+        ],
+        "free_dofs": 23924,
+        "relative_equilibrium_residual": 1.2723898152254196e-09,
+        "relative_force_error": 4.836573162201761e-08
+      },
+      "abaqus_peak_mises_mpa": 168.18298984163437,
+      "abaqus_hotspot_mm": [
+        961.0052209043259,
+        3032.0
+      ],
+      "abaqus_tip_mm": [
+        14.147544860839844,
+        -31.343481063842773
+      ],
+      "mises_profile_rmse_mpa": 1.9664456994160204,
+      "abaqus_reaction_check": {
+        "HYDROSTATIC": {
+          "forces_n": [
+            -29931.96448007226,
+            -8283.490107031539
+          ],
+          "relative_error": 6.960284673740296e-08
+        },
+        "EQUIPMENT": {
+          "forces_n": [
+            0.0001924693351611495,
+            61312.50139705383
+          ],
+          "relative_error": 2.300100760790266e-08
+        }
+      },
+      "area_occ_iga_relative_delta": [
+        1.765476653758924e-12,
+        2.732387649473367e-10
+      ]
+    },
+    {
+      "file": "..\\results\\dual_shape_20261128\\abaqus\\neural_residual_h14_results.json",
+      "parameters": [
+        510.8210738748312,
+        687.5444976612926,
+        0.8442645803093911,
+        0.988656172528863
+      ],
+      "spacing_mm": 14.0,
+      "fem_toe_spacing_mm": null,
+      "iga": {
+        "peak_mises_mpa": 161.78886063101058,
+        "peak_xy_mm": [
+          387.1823226306989,
+          2276.440980030965
+        ],
+        "tip_mm": [
+          14.387375123056794,
+          -31.168438740462793
+        ],
+        "free_dofs": 24033,
+        "relative_equilibrium_residual": 1.2344962696865186e-09,
+        "relative_force_error": 6.348735041469984e-08
+      },
+      "abaqus_peak_mises_mpa": 164.54388526454366,
+      "abaqus_hotspot_mm": [
+        951.1873854789541,
+        3032.0
+      ],
+      "abaqus_tip_mm": [
+        14.403894901275635,
+        -31.33338165283203
+      ],
+      "mises_profile_rmse_mpa": 1.8083441164956544,
+      "abaqus_reaction_check": {
+        "HYDROSTATIC": {
+          "forces_n": [
+            -29931.965561455116,
+            -8283.491097019054
+          ],
+          "relative_error": 3.078663795813122e-08
+        },
+        "EQUIPMENT": {
+          "forces_n": [
+            -0.0004029406700283289,
+            61312.49790033465
+          ],
+          "relative_error": 3.48702083334579e-08
+        }
+      },
+      "area_occ_iga_relative_delta": [
+        -4.198156489110261e-09,
+        4.418309496045936e-09
+      ]
+    },
+    {
+      "file": "..\\results\\dual_shape_20261128\\abaqus\\side_bracket_toe4_results.json",
+      "parameters": [
+        600.0,
+        600.0,
+        1.0,
+        1.0
+      ],
+      "spacing_mm": 14.0,
+      "fem_toe_spacing_mm": 4.0,
+      "iga": {
+        "peak_mises_mpa": 194.2436863835787,
+        "peak_xy_mm": [
+          881.6428878176615,
+          3032.0
+        ],
+        "tip_mm": [
+          14.030673221334233,
+          -33.206995872743875
+        ],
+        "free_dofs": 23898,
+        "relative_equilibrium_residual": 1.2258664178433005e-09,
+        "relative_force_error": 8.385270681415104e-08
+      },
+      "abaqus_peak_mises_mpa": 208.13225908578215,
+      "abaqus_hotspot_mm": [
+        863.6428878176615,
+        3032.0
+      ],
+      "abaqus_tip_mm": [
+        14.049118995666504,
+        -33.42137813568115
+      ],
+      "mises_profile_rmse_mpa": 2.355671287031847,
+      "abaqus_reaction_check": {
+        "HYDROSTATIC": {
+          "forces_n": [
+            -29931.965046886355,
+            -8283.495269519277
+          ],
+          "relative_error": 1.0458176979403799e-07
+        },
+        "EQUIPMENT": {
+          "forces_n": [
+            -0.00048519496340304613,
+            61312.500964365085
+          ],
+          "relative_error": 1.7607229199612986e-08
+        }
+      },
+      "area_occ_iga_relative_delta": [
+        -1.5733714331389592e-10,
+        3.67027164216438e-09
+      ]
+    },
+    {
+      "file": "..\\results\\dual_shape_20261128\\abaqus\\kriging_toe4_results.json",
+      "parameters": [
+        575.7345505796162,
+        697.3623330866644,
+        1.2,
+        1.2
+      ],
+      "spacing_mm": 14.0,
+      "fem_toe_spacing_mm": 4.0,
+      "iga": {
+        "peak_mises_mpa": 162.20026433609033,
+        "peak_xy_mm": [
+          389.32031347071506,
+          2266.5832123824443
+        ],
+        "tip_mm": [
+          14.130471277821169,
+          -31.17765735243167
+        ],
+        "free_dofs": 23924,
+        "relative_equilibrium_residual": 1.2723898152254196e-09,
+        "relative_force_error": 4.836573162201761e-08
+      },
+      "abaqus_peak_mises_mpa": 164.1903584472989,
+      "abaqus_hotspot_mm": [
+        961.0052209043259,
+        3032.0
+      ],
+      "abaqus_tip_mm": [
+        14.147676467895508,
+        -31.35311508178711
+      ],
+      "mises_profile_rmse_mpa": 1.656197123676988,
+      "abaqus_reaction_check": {
+        "HYDROSTATIC": {
+          "forces_n": [
+            -29931.964595525526,
+            -8283.490518378094
+          ],
+          "relative_error": 5.613863950283907e-08
+        },
+        "EQUIPMENT": {
+          "forces_n": [
+            -0.00041826535016298294,
+            61312.5016851034
+          ],
+          "relative_error": 2.831782832376297e-08
+        }
+      },
+      "area_occ_iga_relative_delta": [
+        1.765476653758924e-12,
+        2.732387649473367e-10
+      ]
+    },
+    {
+      "file": "..\\results\\dual_shape_20261128\\abaqus\\neural_residual_toe4_results.json",
+      "parameters": [
+        510.8210738748312,
+        687.5444976612926,
+        0.8442645803093911,
+        0.988656172528863
+      ],
+      "spacing_mm": 14.0,
+      "fem_toe_spacing_mm": 4.0,
+      "iga": {
+        "peak_mises_mpa": 161.78886063101058,
+        "peak_xy_mm": [
+          387.1823226306989,
+          2276.440980030965
+        ],
+        "tip_mm": [
+          14.387375123056794,
+          -31.168438740462793
+        ],
+        "free_dofs": 24033,
+        "relative_equilibrium_residual": 1.2344962696865186e-09,
+        "relative_force_error": 6.348735041469984e-08
+      },
+      "abaqus_peak_mises_mpa": 168.92713790272586,
+      "abaqus_hotspot_mm": [
+        951.1873854789541,
+        3032.0
+      ],
+      "abaqus_tip_mm": [
+        14.404052734375,
+        -31.34296989440918
+      ],
+      "mises_profile_rmse_mpa": 2.184219497722323,
+      "abaqus_reaction_check": {
+        "HYDROSTATIC": {
+          "forces_n": [
+            -29931.965316287242,
+            -8283.48892966751
+          ],
+          "relative_error": 1.0038892097354359e-07
+        },
+        "EQUIPMENT": {
+          "forces_n": [
+            0.00011306023225188255,
+            61312.500026675756
+          ],
+          "relative_error": 1.894630354987028e-09
+        }
+      },
+      "area_occ_iga_relative_delta": [
+        -4.198156489110261e-09,
+        4.418309496045936e-09
+      ]
+    }
+  ],
+  "load_resultants_n": {
+    "HYDROSTATIC": [
+      29931.96543750007,
+      8283.492045097953
+    ],
+    "EQUIPMENT": [
+      0.0,
+      -61312.50000000032
+    ]
+  }
+}

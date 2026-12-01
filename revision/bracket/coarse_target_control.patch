@@ -1,0 +1,160 @@
+diff --git a/aitools/ship_shape_bench/dual_coarse_acquisition.py b/aitools/ship_shape_bench/dual_coarse_acquisition.py
+index b22b55ce..e263c33d 100644
+--- a/aitools/ship_shape_bench/dual_coarse_acquisition.py
++++ b/aitools/ship_shape_bench/dual_coarse_acquisition.py
+@@ -10,8 +10,9 @@ from .dual_grid_acquisition import DualGridSignedAcquisition, make_dual_grid_acq
+ class DualGridCoarseAcquisition(DualGridSignedAcquisition):
+     """Reuse the regional coarse posterior, reserve gate and continuous search."""
+ 
+-    def __init__(self, *args, prediction, **kwargs):
++    def __init__(self, *args, prediction, coarse_dual_grid, **kwargs):
+         self.proposal_prediction = prediction
++        self.coarse_dual_grid = coarse_dual_grid
+         super().__init__(*args, **kwargs)
+         modes = self.coarse_model.field.physical_modes
+         self.signed_coarse_modes = modes.reshape(len(modes), -1)
+@@ -32,7 +33,7 @@ class DualGridCoarseAcquisition(DualGridSignedAcquisition):
+         if peaks.shape != (*c.shape[:2], 2) or not torch.isfinite(peaks).all():
+             raise ValueError("Expected a finite R9 and R8 peak for each shape and coarse draw.")
+         changes = peaks - self.start_prediction_mpa
+-        change = changes.amax(dim=-1) if self.dual_grid else changes[..., 0]
++        change = changes.amax(dim=-1) if self.coarse_dual_grid else changes[..., 0]
+         verification = self.observed_start_peak + change
+         combined = self.loads @ c.flatten(start_dim=-2)
+         coarse_peak = self.rank.coarse_peak(self.rank.sites(combined))
+@@ -40,12 +41,15 @@ class DualGridCoarseAcquisition(DualGridSignedAcquisition):
+ 
+ 
+ def make_dual_coarse_acquisition(conditioner, region_sizes, *, dual_grid, support9=None, support8=None, draws=128,
+-                                 coarse_with_joint_predictor=False, prediction=None):
+-    """Build a paired control or activate joint predictions for coarse candidate search."""
++                                 coarse_with_joint_predictor=False, prediction=None, coarse_dual_grid=None):
++    """Configure the coarse target independently of promotion and nomination."""
+     base = make_dual_grid_acquisition(conditioner, region_sizes, dual_grid=dual_grid,
+                                      support9=support9, support8=support8, draws=draws)
+     if not coarse_with_joint_predictor:
+         return base
+     if prediction is None:
+         raise ValueError("Supply the differentiable joint prediction interface.")
+-    return partial(DualGridCoarseAcquisition, prediction=prediction, **base.keywords)
++    if coarse_dual_grid is None:
++        coarse_dual_grid = dual_grid
++    return partial(DualGridCoarseAcquisition, prediction=prediction,
++                   coarse_dual_grid=coarse_dual_grid, **base.keywords)
+diff --git a/aitools/ship_shape_bench/dual_grid_campaign.py b/aitools/ship_shape_bench/dual_grid_campaign.py
+index a2a9e8fb..5767c278 100644
+--- a/aitools/ship_shape_bench/dual_grid_campaign.py
++++ b/aitools/ship_shape_bench/dual_grid_campaign.py
+@@ -23,6 +23,7 @@ NEURAL_SINGLE = "neural_single_objective"
+ FULL_KERNEL = "kernel_dual_signed_full"
+ METHODS = (NEURAL_DUAL, KERNEL_DUAL, NEURAL_SINGLE, FULL_KERNEL)
+ JOINT_PROPOSAL = "neural_dual_joint_proposal"
++SINGLE_COARSE_PROPOSAL = "neural_single_coarse_joint_predictor"
+ KERNEL_PROPOSAL = "kernel_dual_joint_proposal_shared_coarse"
+ KERNEL_FULL_PROPOSAL = "kernel_dual_joint_proposal_full"
+ PROPOSAL_METHODS = (JOINT_PROPOSAL, NEURAL_DUAL, KERNEL_PROPOSAL, KERNEL_FULL_PROPOSAL)
+@@ -72,8 +73,11 @@ def main():
+     p.add_argument("--output", type=Path, required=True)
+     p.add_argument("--seed", type=int, action="append", required=True)
+     p.add_argument("--protocol-only", action="store_true")
+-    p.add_argument("--coarse-proposal-ablation", action="store_true",
+-                   help="Compare joint signed coarse proposals against inherited regional proposals.")
++    coarse_study = p.add_mutually_exclusive_group()
++    coarse_study.add_argument("--coarse-proposal-ablation", action="store_true",
++                              help="Compare joint signed coarse proposals against inherited regional proposals.")
++    coarse_study.add_argument("--coarse-target-ablation", action="store_true",
++                              help="Use the same signed predictor and downstream rule and change only the coarse target.")
+     args = p.parse_args()
+     torch.set_num_threads(1)
+     args.output.parent.mkdir(parents=True, exist_ok=True)
+@@ -86,17 +90,22 @@ def main():
+     gaps = (native_support_gaps(native9, x, fields[2], sizes), native_support_gaps(native8, x, second, sizes))
+     exclusions = collect_exclusions(args.data, args.output.with_suffix(".excluded.npz"))
+     methods = {}
+-    run_methods = PROPOSAL_METHODS if args.coarse_proposal_ablation else METHODS
+-    joint_proposal_methods = {JOINT_PROPOSAL, KERNEL_PROPOSAL, KERNEL_FULL_PROPOSAL}
++    if args.coarse_target_ablation:
++        run_methods = (JOINT_PROPOSAL, SINGLE_COARSE_PROPOSAL)
++    else:
++        run_methods = PROPOSAL_METHODS if args.coarse_proposal_ablation else METHODS
++    joint_proposal_methods = {JOINT_PROPOSAL, SINGLE_COARSE_PROPOSAL, KERNEL_PROPOSAL, KERNEL_FULL_PROPOSAL}
+     full_kernel_method = KERNEL_FULL_PROPOSAL if args.coarse_proposal_ablation else FULL_KERNEL
+     sources = tuple(Path(__file__).with_name(name) for name in (
+         "dual_grid_acquisition.py", "signed_conditioning.py", "signed_load_transfer.py", "dense_support.py",
+         "signed_transfer_screen.py", "equal_mass_regret_campaign.py",
+     ))
+-    if args.coarse_proposal_ablation:
++    if args.coarse_proposal_ablation or args.coarse_target_ablation:
+         sources += tuple(Path(__file__).with_name(name) for name in (
+             "dual_coarse_acquisition.py", "differentiable_dual_prediction.py",
+         ))
++    if args.coarse_target_ablation:
++        sources += (Path(__file__),)
+     inputs = {"8mm_archive_manifest": manifest,
+               **{f"9mm_dense_{f.name}": f for f in native9}}
+     study = {
+@@ -113,7 +122,8 @@ def main():
+         "training_dimensions": {"fine_and_verification_geometry_folds": 5, "minimum_holdout_buffer_mm": 9.},
+         "preregistered_comparisons": (
+             [[JOINT_PROPOSAL, m] for m in run_methods if m != JOINT_PROPOSAL]
+-            if args.coarse_proposal_ablation else [[NEURAL_DUAL, m] for m in METHODS if m != NEURAL_DUAL]),
++            if args.coarse_proposal_ablation or args.coarse_target_ablation
++            else [[NEURAL_DUAL, m] for m in METHODS if m != NEURAL_DUAL]),
+         "same_budget_accounting": "match IGA calls by mesh. Offline recovery and training are recorded as distinct costs.",
+     }
+     if args.coarse_proposal_ablation:
+@@ -124,26 +134,38 @@ def main():
+         }
+         study["coarse_reparameterized_draws"] = 32
+ 
++    if args.coarse_target_ablation:
++        study["coarse_proposal_objectives"] = {JOINT_PROPOSAL: DUAL_FORMULA, SINGLE_COARSE_PROPOSAL: SINGLE_FORMULA}
++        study["coarse_reparameterized_draws"] = 32
++        study["controlled_change"] = ("Only the objective in differentiable coarse search changes. Both arms "
++                                      "use the same signed predictor, draws, archiving and dual-grid fine promotion "
++                                      "and nomination. The common acceptance check is actual R9.")
++
+     def configure():
+         from .dual_grid_acquisition import make_dual_grid_acquisition
+ 
+         started = perf_counter()
+-        fit = {name: SignedConditioning.fit(x, *fields, secondary=second, method=name)
+-               for name in ("neural", "kernel")}
++        model_names = ("neural",) if args.coarse_target_ablation else ("neural", "kernel")
++        fit = {name: SignedConditioning.fit(x, *fields, secondary=second, method=name) for name in model_names}
+         train_input = fit["neural"].base.train_input
+-        if not np.allclose(train_input.numpy(), fit["kernel"].base.train_input.numpy(), rtol=0., atol=1.e-10):
++        if "kernel" in fit and not np.allclose(train_input.numpy(), fit["kernel"].base.train_input.numpy(),
++                                                rtol=0., atol=1.e-10):
+             raise ValueError("Both signed predictors must use the same coarse stress coordinates.")
+         gap9, gap8 = [DenseSupportCorrection(train_input, labels, fit_neural=False) for labels in gaps]
++        coarse_predictors = {}
+         for method in run_methods:
+             name = "neural" if method.startswith("neural") else "kernel"
+             if method in joint_proposal_methods:
+                 from .differentiable_dual_prediction import DifferentiableDualPrediction
+                 from .dual_coarse_acquisition import make_dual_coarse_acquisition
+ 
+-                proposal = DifferentiableDualPrediction(fit[name], gap9, gap8, sizes)
+-                methods[method] = make_dual_coarse_acquisition(fit[name], sizes, dual_grid=True,
+-                                                              support9=gap9, support8=gap8, draws=128,
+-                                                              coarse_with_joint_predictor=True, prediction=proposal)
++                if name not in coarse_predictors:
++                    coarse_predictors[name] = DifferentiableDualPrediction(fit[name], gap9, gap8, sizes)
++                methods[method] = make_dual_coarse_acquisition(
++                    fit[name], sizes, dual_grid=True, support9=gap9, support8=gap8, draws=128,
++                    coarse_with_joint_predictor=True, prediction=coarse_predictors[name],
++                    coarse_dual_grid=method != SINGLE_COARSE_PROPOSAL,
++                )
+             else:
+                 methods[method] = make_dual_grid_acquisition(fit[name], sizes, dual_grid=method != NEURAL_SINGLE,
+                                                             support9=gap9, support8=gap8, draws=128)
+@@ -168,7 +190,7 @@ def main():
+                    benchmark_factory=EqualMassBenchmark, pool_factory=design_pool, search=search,
+                    extra_exclusions=(exclusions,), methods=run_methods, protocol_only=args.protocol_only,
+                    extra_sources=sources, extra_inputs=inputs, study=study,
+-                   ranker_aliases={full_kernel_method: KERNEL_FULL})
++                   ranker_aliases={} if args.coarse_target_ablation else {full_kernel_method: KERNEL_FULL})
+ 
+ 
+ if __name__ == "__main__":

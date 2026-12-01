@@ -1,0 +1,86 @@
+{
+  "fine_excluded_shapes": 8,
+  "results": {
+    "1409": {
+      "coarse": {
+        "mae_mpa": 10.486548270422597,
+        "wrong_orders": 0,
+        "eligible_pairs": 66
+      },
+      "neural_fixed_prediction": {
+        "mae_mpa": 13.599893225413004,
+        "wrong_orders": 12,
+        "eligible_pairs": 66
+      },
+      "neural_interval_prediction": {
+        "mae_mpa": 14.526162622994837,
+        "wrong_orders": 12,
+        "eligible_pairs": 66
+      },
+      "neural_peak_interval_prediction": {
+        "mae_mpa": 16.62970610343413,
+        "wrong_orders": 12,
+        "eligible_pairs": 66
+      },
+      "kriging_interval_prediction": {
+        "mae_mpa": 9.395426510370994,
+        "wrong_orders": 9,
+        "eligible_pairs": 66
+      }
+    },
+    "1613": {
+      "coarse": {
+        "mae_mpa": 10.486548270422597,
+        "wrong_orders": 0,
+        "eligible_pairs": 66
+      },
+      "neural_fixed_prediction": {
+        "mae_mpa": 10.717053881994886,
+        "wrong_orders": 12,
+        "eligible_pairs": 66
+      },
+      "neural_interval_prediction": {
+        "mae_mpa": 11.328448131428141,
+        "wrong_orders": 12,
+        "eligible_pairs": 66
+      },
+      "neural_peak_interval_prediction": {
+        "mae_mpa": 14.081299955332875,
+        "wrong_orders": 12,
+        "eligible_pairs": 66
+      },
+      "kriging_interval_prediction": {
+        "mae_mpa": 9.395426510370994,
+        "wrong_orders": 9,
+        "eligible_pairs": 66
+      }
+    },
+    "1801": {
+      "coarse": {
+        "mae_mpa": 10.486548270422597,
+        "wrong_orders": 0,
+        "eligible_pairs": 66
+      },
+      "neural_fixed_prediction": {
+        "mae_mpa": 11.23513192634122,
+        "wrong_orders": 12,
+        "eligible_pairs": 66
+      },
+      "neural_interval_prediction": {
+        "mae_mpa": 11.815687033527714,
+        "wrong_orders": 12,
+        "eligible_pairs": 66
+      },
+      "neural_peak_interval_prediction": {
+        "mae_mpa": 10.396633571894467,
+        "wrong_orders": 9,
+        "eligible_pairs": 66
+      },
+      "kriging_interval_prediction": {
+        "mae_mpa": 9.395426510370994,
+        "wrong_orders": 9,
+        "eligible_pairs": 66
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+Detail and check grid,Comparator,Pairs,Lower,Higher,Tie,Median difference (MPa)
+Hatch corner 10 mm,Target Kriging,36,34,2,0,−0.57
+Hatch corner 10 mm,Conditioned Kriging,72,69,3,0,−0.57
+Transition bracket 8 mm,Target Kriging,36,20,16,0,−0.54
+Transition bracket 8 mm,Conditioned Kriging,72,51,21,0,−1.11
+Transition bracket 7 mm,Conditioned Kriging,72,50,22,0,−0.80

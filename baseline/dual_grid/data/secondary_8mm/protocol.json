@@ -1,0 +1,32 @@
+{
+  "grid_mm": 8.0,
+  "shape_count": 44,
+  "span_points": 33,
+  "static_load_basis_coefficients": [
+    [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    [
+      [
+        1.0,
+        0.5
+      ]
+    ]
+  ],
+  "input_sha256": {
+    "bracket_coarse_archive.npz": "c0a3f7068922dc4f3e7d2eaffbb454908ded8acd73784e662adce99e06078d8c",
+    "bracket_separated_regions.npz": "113ae98ac95926aa3915531c75084a2ac449aa9dcbbabe6578d3e5f4624ce104",
+    "bracket_mesh_pair.npz": "4eda3fdec229232220fd97e2c6141d9d7afc186e2bf501109ac46fb60c0b5c3e"
+  },
+  "source_sha256": {
+    "build_secondary_signed_archive.py": "431290c9e03195e16822fa4f4fe84c45bafd005aa349dc43a0fb2fc4b091e84b",
+    "bracket_iga.py": "8bbb0f31847b101abceb1b1262bf71379ed246c5f982ced661a96b54be505d1f",
+    "bracket_geometry.py": "517ab487d3ca846bb5f9e8b7a3163a1f80a184e99b7686e60706ac22107ced68",
+    "stress_regions.py": "b07ab701a080f8b143e108d76602f71e9202e9cb0522926f8b2365c26ad283b9",
+    "multifidelity_data.py": "a9fc8a10492a788ff72118f23d8215e603a97d0e4aacf05861f1f1ab002e50e5",
+    "target_data.py": "ff66ab7257fb2cd717b6f1dafdad3de279fcdea31aa7ff5d06a22eeaad88045b"
+  }
+}

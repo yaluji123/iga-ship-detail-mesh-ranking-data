@@ -1,0 +1,749 @@
+{
+  "summary": {
+    "coarse": {
+      "n": 8,
+      "oracle_7mm": 3,
+      "within_1_mpa_7mm": 3,
+      "median_7mm_regret_mpa": 1.976432508268232,
+      "mean_7mm_regret_mpa": 5.433430064128421,
+      "median_8mm_regret_mpa": 2.3981874644666163,
+      "within_1_mpa_both_independent": 3,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 4,
+          "within_1_mpa_7mm": 0,
+          "median_7mm_regret_mpa": 3.66761845341982
+        },
+        "[1.0, 1.0]": {
+          "n": 4,
+          "within_1_mpa_7mm": 3,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    },
+    "kernel_scalar": {
+      "n": 8,
+      "oracle_7mm": 7,
+      "within_1_mpa_7mm": 7,
+      "median_7mm_regret_mpa": 0.0,
+      "mean_7mm_regret_mpa": 0.5728175548553249,
+      "median_8mm_regret_mpa": 0.0,
+      "within_1_mpa_both_independent": 7,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 4,
+          "within_1_mpa_7mm": 3,
+          "median_7mm_regret_mpa": 0.0
+        },
+        "[1.0, 1.0]": {
+          "n": 4,
+          "within_1_mpa_7mm": 4,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    },
+    "kernel_regional": {
+      "n": 8,
+      "oracle_7mm": 8,
+      "within_1_mpa_7mm": 8,
+      "median_7mm_regret_mpa": 0.0,
+      "mean_7mm_regret_mpa": 0.0,
+      "median_8mm_regret_mpa": 0.0,
+      "within_1_mpa_both_independent": 8,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 4,
+          "within_1_mpa_7mm": 4,
+          "median_7mm_regret_mpa": 0.0
+        },
+        "[1.0, 1.0]": {
+          "n": 4,
+          "within_1_mpa_7mm": 4,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    },
+    "neural_scalar": {
+      "n": 24,
+      "oracle_7mm": 18,
+      "within_1_mpa_7mm": 18,
+      "median_7mm_regret_mpa": 0.0,
+      "mean_7mm_regret_mpa": 0.4244920950522075,
+      "median_8mm_regret_mpa": 0.0,
+      "within_1_mpa_both_independent": 18,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 12,
+          "within_1_mpa_7mm": 6,
+          "median_7mm_regret_mpa": 0.5011910491980274
+        },
+        "[1.0, 1.0]": {
+          "n": 12,
+          "within_1_mpa_7mm": 12,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    },
+    "neural_regional": {
+      "n": 24,
+      "oracle_7mm": 20,
+      "within_1_mpa_7mm": 20,
+      "median_7mm_regret_mpa": 0.0,
+      "mean_7mm_regret_mpa": 2.190795298745199,
+      "median_8mm_regret_mpa": 0.0,
+      "within_1_mpa_both_independent": 20,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 12,
+          "within_1_mpa_7mm": 11,
+          "median_7mm_regret_mpa": 0.0
+        },
+        "[1.0, 1.0]": {
+          "n": 12,
+          "within_1_mpa_7mm": 9,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    },
+    "measured_fine_audit": {
+      "n": 8,
+      "oracle_7mm": 6,
+      "within_1_mpa_7mm": 6,
+      "median_7mm_regret_mpa": 0.0,
+      "mean_7mm_regret_mpa": 0.916904613354955,
+      "median_8mm_regret_mpa": 0.0,
+      "within_1_mpa_both_independent": 6,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 4,
+          "within_1_mpa_7mm": 2,
+          "median_7mm_regret_mpa": 1.3763482339985202
+        },
+        "[1.0, 1.0]": {
+          "n": 4,
+          "within_1_mpa_7mm": 4,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    }
+  },
+  "historical_gap_ge_9mm_sensitivity": {
+    "coarse": {
+      "n": 6,
+      "oracle_7mm": 3,
+      "within_1_mpa_7mm": 3,
+      "median_7mm_regret_mpa": 3.709669210464533,
+      "mean_7mm_regret_mpa": 3.923955264852156,
+      "median_8mm_regret_mpa": 2.725008290995177,
+      "within_1_mpa_both_independent": 3,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 3,
+          "within_1_mpa_7mm": 1,
+          "median_7mm_regret_mpa": 7.419338420929066
+        },
+        "[1.0, 1.0]": {
+          "n": 3,
+          "within_1_mpa_7mm": 2,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    },
+    "kernel_scalar": {
+      "n": 6,
+      "oracle_7mm": 5,
+      "within_1_mpa_7mm": 5,
+      "median_7mm_regret_mpa": 0.0,
+      "mean_7mm_regret_mpa": 1.4453612032964667,
+      "median_8mm_regret_mpa": 0.0,
+      "within_1_mpa_both_independent": 5,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 3,
+          "within_1_mpa_7mm": 3,
+          "median_7mm_regret_mpa": 0.0
+        },
+        "[1.0, 1.0]": {
+          "n": 3,
+          "within_1_mpa_7mm": 2,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    },
+    "kernel_regional": {
+      "n": 6,
+      "oracle_7mm": 4,
+      "within_1_mpa_7mm": 4,
+      "median_7mm_regret_mpa": 0.0,
+      "mean_7mm_regret_mpa": 2.168060369928817,
+      "median_8mm_regret_mpa": 0.0,
+      "within_1_mpa_both_independent": 4,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 3,
+          "within_1_mpa_7mm": 2,
+          "median_7mm_regret_mpa": 0.0
+        },
+        "[1.0, 1.0]": {
+          "n": 3,
+          "within_1_mpa_7mm": 2,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    },
+    "neural_scalar": {
+      "n": 18,
+      "oracle_7mm": 12,
+      "within_1_mpa_7mm": 12,
+      "median_7mm_regret_mpa": 0.0,
+      "mean_7mm_regret_mpa": 2.168060369928817,
+      "median_8mm_regret_mpa": 0.0,
+      "within_1_mpa_both_independent": 12,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 9,
+          "within_1_mpa_7mm": 6,
+          "median_7mm_regret_mpa": 0.0
+        },
+        "[1.0, 1.0]": {
+          "n": 9,
+          "within_1_mpa_7mm": 6,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    },
+    "neural_regional": {
+      "n": 18,
+      "oracle_7mm": 12,
+      "within_1_mpa_7mm": 12,
+      "median_7mm_regret_mpa": 0.0,
+      "mean_7mm_regret_mpa": 2.168060369928817,
+      "median_8mm_regret_mpa": 0.0,
+      "within_1_mpa_both_independent": 12,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 9,
+          "within_1_mpa_7mm": 6,
+          "median_7mm_regret_mpa": 0.0
+        },
+        "[1.0, 1.0]": {
+          "n": 9,
+          "within_1_mpa_7mm": 6,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    },
+    "measured_fine_audit": {
+      "n": 6,
+      "oracle_7mm": 6,
+      "within_1_mpa_7mm": 6,
+      "median_7mm_regret_mpa": 0.0,
+      "mean_7mm_regret_mpa": 0.0,
+      "median_8mm_regret_mpa": 0.0,
+      "within_1_mpa_both_independent": 6,
+      "by_load": {
+        "[1.0, 0.5]": {
+          "n": 3,
+          "within_1_mpa_7mm": 3,
+          "median_7mm_regret_mpa": 0.0
+        },
+        "[1.0, 1.0]": {
+          "n": 3,
+          "within_1_mpa_7mm": 3,
+          "median_7mm_regret_mpa": 0.0
+        }
+      }
+    }
+  },
+  "sensitivity_pool_sizes": {
+    "1": 4,
+    "2": 4,
+    "4": 2
+  },
+  "head_to_head_7mm": {
+    "kernel_regional": {
+      "neural_regional_better": 0,
+      "control_better": 4,
+      "same": 20,
+      "median_neural_minus_control_mpa": 0.0
+    },
+    "neural_scalar": {
+      "neural_regional_better": 5,
+      "control_better": 3,
+      "same": 16,
+      "median_neural_minus_control_mpa": 0.0
+    },
+    "coarse": {
+      "neural_regional_better": 11,
+      "control_better": 0,
+      "same": 13,
+      "median_neural_minus_control_mpa": 0.0
+    },
+    "measured_fine_audit": {
+      "neural_regional_better": 5,
+      "control_better": 3,
+      "same": 16,
+      "median_neural_minus_control_mpa": 0.0
+    }
+  },
+  "pair_changes": [
+    {
+      "pool": 1,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "C",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 1,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "F",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 1,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "T",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 2,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "C",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 2,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 2
+    },
+    {
+      "pool": 2,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "F",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 2,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "T",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 3,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "C",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 3,
+      "both_gaps_at_least_1_mpa": 8,
+      "reversed_both_gaps_at_least_1_mpa": 3
+    },
+    {
+      "pool": 3,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "F",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 1,
+      "both_gaps_at_least_1_mpa": 9,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 3,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "T",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 9,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 4,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "C",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 2,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 2
+    },
+    {
+      "pool": 4,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "F",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 4,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "grids": [
+        "T",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 1,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "C",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 2,
+      "both_gaps_at_least_1_mpa": 9,
+      "reversed_both_gaps_at_least_1_mpa": 1
+    },
+    {
+      "pool": 1,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "F",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 1,
+      "both_gaps_at_least_1_mpa": 8,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 1,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "T",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 2,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "C",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 5,
+      "both_gaps_at_least_1_mpa": 9,
+      "reversed_both_gaps_at_least_1_mpa": 4
+    },
+    {
+      "pool": 2,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "F",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 9,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 2,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "T",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 3,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "C",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 4,
+      "both_gaps_at_least_1_mpa": 0,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 3,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "F",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 1,
+      "both_gaps_at_least_1_mpa": 0,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 3,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "T",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 1,
+      "both_gaps_at_least_1_mpa": 4,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 4,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "C",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 8,
+      "both_gaps_at_least_1_mpa": 8,
+      "reversed_both_gaps_at_least_1_mpa": 7
+    },
+    {
+      "pool": 4,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "F",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 6,
+      "both_gaps_at_least_1_mpa": 8,
+      "reversed_both_gaps_at_least_1_mpa": 5
+    },
+    {
+      "pool": 4,
+      "load": [
+        1.0,
+        0.5
+      ],
+      "grids": [
+        "T",
+        "V"
+      ],
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 1,
+      "loads": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "grids": [
+        "V",
+        "V"
+      ],
+      "governing_regions_changed": 0,
+      "reuse_first_design_regret_mpa": 0.0,
+      "reuse_second_design_regret_mpa": 0.0,
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 2,
+      "loads": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "grids": [
+        "V",
+        "V"
+      ],
+      "governing_regions_changed": 1,
+      "reuse_first_design_regret_mpa": 0.0,
+      "reuse_second_design_regret_mpa": 0.0,
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    },
+    {
+      "pool": 3,
+      "loads": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "grids": [
+        "V",
+        "V"
+      ],
+      "governing_regions_changed": 5,
+      "reuse_first_design_regret_mpa": 1.2603763832383095,
+      "reuse_second_design_regret_mpa": 15.0360732174168,
+      "pairs": 10,
+      "reversed": 8,
+      "both_gaps_at_least_1_mpa": 3,
+      "reversed_both_gaps_at_least_1_mpa": 2
+    },
+    {
+      "pool": 4,
+      "loads": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "grids": [
+        "V",
+        "V"
+      ],
+      "governing_regions_changed": 1,
+      "reuse_first_design_regret_mpa": 0.0,
+      "reuse_second_design_regret_mpa": 0.0,
+      "pairs": 10,
+      "reversed": 0,
+      "both_gaps_at_least_1_mpa": 10,
+      "reversed_both_gaps_at_least_1_mpa": 0
+    }
+  ],
+  "decisions_sha256": "5c05faa6cfe5bdee293f7650c4788940297eee0dbb0701094484d2b489041d05",
+  "sample": "four pre-fixed pools, two mixtures and repeated neural fits on these same candidates"
+}

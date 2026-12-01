@@ -1,0 +1,158 @@
+{
+  "tolerance_of_nominal_geometry": 1e-08,
+  "stress_tolerance_mpa": 1e-08,
+  "effects": {
+    "hatch_flex_T": {
+      "pairs": 72,
+      "stress_wins": 69,
+      "wins_with_no_geometry_penalty": 62,
+      "wins_with_geometry_penalty": 7,
+      "kriging_lower_stress_no_geometry_penalty": 3,
+      "median_stress_difference_mpa": -0.5671840894299294,
+      "stress_wins_median_quantity_AI_minus_K": 736.5076335101621,
+      "median_quantity_AI_minus_K": 715.4103008026723,
+      "stress_wins_no_adverse_change_sensitivity": {
+        "1e-08": 62,
+        "0.0001": 64,
+        "0.001": 69,
+        "0.01": 69
+      },
+      "by_limit": {
+        "1.0": {
+          "pairs": 36,
+          "stress_wins": 34,
+          "wins_with_no_geometry_penalty": 30,
+          "wins_with_geometry_penalty": 4,
+          "kriging_lower_stress_no_geometry_penalty": 2,
+          "median_stress_difference_mpa": -0.5671840894299294,
+          "stress_wins_median_quantity_AI_minus_K": 738.5348002037499,
+          "median_quantity_AI_minus_K": 719.7075474012527,
+          "stress_wins_no_adverse_change_sensitivity": {
+            "1e-08": 30,
+            "0.0001": 30,
+            "0.001": 34,
+            "0.01": 34
+          }
+        },
+        "1.003": {
+          "pairs": 36,
+          "stress_wins": 35,
+          "wins_with_no_geometry_penalty": 32,
+          "wins_with_geometry_penalty": 3,
+          "kriging_lower_stress_no_geometry_penalty": 1,
+          "median_stress_difference_mpa": -0.5475120147009562,
+          "stress_wins_median_quantity_AI_minus_K": 727.9131403130013,
+          "median_quantity_AI_minus_K": 715.3700008919113,
+          "stress_wins_no_adverse_change_sensitivity": {
+            "1e-08": 32,
+            "0.0001": 34,
+            "0.001": 35,
+            "0.01": 35
+          }
+        }
+      }
+    },
+    "bracket_T": {
+      "pairs": 72,
+      "stress_wins": 51,
+      "wins_with_no_geometry_penalty": 26,
+      "wins_with_geometry_penalty": 25,
+      "kriging_lower_stress_no_geometry_penalty": 12,
+      "median_stress_difference_mpa": -1.1102781341871975,
+      "stress_wins_median_quantity_AI_minus_K": 3.3915377173343586e-08,
+      "median_quantity_AI_minus_K": 2.309010938006395e-08,
+      "stress_wins_no_adverse_change_sensitivity": {
+        "1e-08": 26,
+        "0.0001": 26,
+        "0.001": 26,
+        "0.01": 40
+      },
+      "by_limit": {
+        "0.95": {
+          "pairs": 36,
+          "stress_wins": 25,
+          "wins_with_no_geometry_penalty": 16,
+          "wins_with_geometry_penalty": 9,
+          "kriging_lower_stress_no_geometry_penalty": 5,
+          "median_stress_difference_mpa": -2.617558216706584,
+          "stress_wins_median_quantity_AI_minus_K": 1.4448531260313757e-10,
+          "median_quantity_AI_minus_K": 1.0546230555519287e-11,
+          "stress_wins_no_adverse_change_sensitivity": {
+            "1e-08": 16,
+            "0.0001": 16,
+            "0.001": 16,
+            "0.01": 22
+          }
+        },
+        "1.05": {
+          "pairs": 36,
+          "stress_wins": 26,
+          "wins_with_no_geometry_penalty": 10,
+          "wins_with_geometry_penalty": 16,
+          "kriging_lower_stress_no_geometry_penalty": 7,
+          "median_stress_difference_mpa": -0.656121449723571,
+          "stress_wins_median_quantity_AI_minus_K": 0.15519510535544256,
+          "median_quantity_AI_minus_K": 0.021181604877615,
+          "stress_wins_no_adverse_change_sensitivity": {
+            "1e-08": 10,
+            "0.0001": 10,
+            "0.001": 10,
+            "0.01": 18
+          }
+        }
+      }
+    },
+    "bracket_V": {
+      "pairs": 72,
+      "stress_wins": 50,
+      "wins_with_no_geometry_penalty": 23,
+      "wins_with_geometry_penalty": 27,
+      "kriging_lower_stress_no_geometry_penalty": 10,
+      "median_stress_difference_mpa": -0.8011322574472644,
+      "stress_wins_median_quantity_AI_minus_K": 0.03409238386510083,
+      "median_quantity_AI_minus_K": 2.309010938006395e-08,
+      "stress_wins_no_adverse_change_sensitivity": {
+        "1e-08": 23,
+        "0.0001": 23,
+        "0.001": 25,
+        "0.01": 40
+      },
+      "by_limit": {
+        "0.95": {
+          "pairs": 36,
+          "stress_wins": 23,
+          "wins_with_no_geometry_penalty": 14,
+          "wins_with_geometry_penalty": 9,
+          "kriging_lower_stress_no_geometry_penalty": 5,
+          "median_stress_difference_mpa": -3.2998801164963254,
+          "stress_wins_median_quantity_AI_minus_K": 1.2952583006153873e-08,
+          "median_quantity_AI_minus_K": 1.0546230555519287e-11,
+          "stress_wins_no_adverse_change_sensitivity": {
+            "1e-08": 14,
+            "0.0001": 14,
+            "0.001": 16,
+            "0.01": 21
+          }
+        },
+        "1.05": {
+          "pairs": 36,
+          "stress_wins": 27,
+          "wins_with_no_geometry_penalty": 9,
+          "wins_with_geometry_penalty": 18,
+          "kriging_lower_stress_no_geometry_penalty": 5,
+          "median_stress_difference_mpa": -0.6221815494351404,
+          "stress_wins_median_quantity_AI_minus_K": 0.15519510535544256,
+          "median_quantity_AI_minus_K": 0.021181604877615,
+          "stress_wins_no_adverse_change_sensitivity": {
+            "1e-08": 9,
+            "0.0001": 9,
+            "0.001": 9,
+            "0.01": 19
+          }
+        }
+      }
+    }
+  },
+  "bracket_lower_both_grids_no_added_mass": 22,
+  "bracket_lower_by_1_mpa_both_no_added_mass": 16
+}

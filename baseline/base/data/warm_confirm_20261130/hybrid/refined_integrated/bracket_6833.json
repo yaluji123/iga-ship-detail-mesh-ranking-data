@@ -1,0 +1,198 @@
+{
+  "case": "bracket",
+  "seed": 6833,
+  "target_spacing_mm": 9.0,
+  "test_spacing_mm": 8.0,
+  "R_states": 8,
+  "T_states": 8,
+  "target_rank_fit": {},
+  "target_rank_fit_seconds": 0.06336639999062754,
+  "tasks": [
+    {
+      "name": "light_mass_0.95",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.30742123003028693,
+            0.9662037881716834,
+            0.6166179124802655
+          ],
+          "frozen": [
+            -1.0,
+            -0.30742123003028693,
+            0.9662037881716834,
+            0.6166179124802655
+          ],
+          "start_R": 199.97514822518588,
+          "start_T": 205.12914900413486,
+          "F": 156.04153647711308,
+          "R": 161.9251439375496,
+          "T": 163.84331525975898,
+          "frozen_T": 163.84331525975898,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 12.138172800012399,
+          "C_F_iga_seconds": 5.0210598999401554,
+          "R_finalist_seconds": 5.376117500010878,
+          "R_shared_start_seconds": 5.247179199999664
+        }
+      }
+    },
+    {
+      "name": "light_mass_1.05",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9999999999999999,
+            -0.0588233684689921,
+            -0.8422472360958967,
+            0.9476010525654069
+          ],
+          "frozen": [
+            -0.9999999999999999,
+            -0.0588233684689921,
+            -0.8422472360958967,
+            0.9476010525654069
+          ],
+          "start_R": 192.33116279919497,
+          "start_T": 197.04810116917582,
+          "F": 157.23718688534356,
+          "R": 152.64052053545805,
+          "T": 152.33318634464635,
+          "frozen_T": 152.33318634464635,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 13.570536300016101,
+          "C_F_iga_seconds": 5.338770199974533,
+          "R_finalist_seconds": 5.599738400022034,
+          "R_shared_start_seconds": 5.436090200004401
+        }
+      }
+    },
+    {
+      "name": "nominal_mass_0.95",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9999999973545745,
+            -0.2807444517664047,
+            0.9999997020150412,
+            0.8566157161110447
+          ],
+          "frozen": [
+            -0.9999999973545745,
+            -0.2807444517664047,
+            0.9999997020150412,
+            0.8566157161110447
+          ],
+          "start_R": 210.50015602651146,
+          "start_T": 215.92523702523516,
+          "F": 164.65363641314323,
+          "R": 167.54314963066037,
+          "T": 171.07348974140135,
+          "frozen_T": 171.07348974140135,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.780747999990126,
+          "C_F_iga_seconds": 5.040355100005399,
+          "R_finalist_seconds": 5.265348900022218,
+          "R_shared_start_seconds": 5.247179199999664
+        }
+      }
+    },
+    {
+      "name": "nominal_mass_1.05",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9999999999853437,
+            -0.032290712661653447,
+            -0.49026290483592827,
+            0.9999999976650118
+          ],
+          "frozen": [
+            -0.9999999999853437,
+            -0.032290712661653447,
+            -0.49026290483592827,
+            0.9999999976650118
+          ],
+          "start_R": 202.4538555781,
+          "start_T": 207.41905386229035,
+          "F": 159.50114998682278,
+          "R": 160.04940104692596,
+          "T": 160.270794871581,
+          "frozen_T": 160.270794871581,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 7.902459400007501,
+          "C_F_iga_seconds": 5.349333900026977,
+          "R_finalist_seconds": 5.583351999986917,
+          "R_shared_start_seconds": 5.436090200004401
+        }
+      }
+    },
+    {
+      "name": "high_mass_0.95",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.30744564608369807,
+            0.9656775417014464,
+            0.6166179124802742
+          ],
+          "frozen": [
+            -1.0,
+            -0.30744564608369807,
+            0.9656775417014464,
+            0.6166179124802742
+          ],
+          "start_R": 263.1252153385721,
+          "start_T": 269.90661526176393,
+          "F": 205.42696399884247,
+          "R": 213.0555562374419,
+          "T": 215.59839168268195,
+          "frozen_T": 215.59839168268195,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.805997799994657,
+          "C_F_iga_seconds": 5.033473699964816,
+          "R_finalist_seconds": 5.344949899998028,
+          "R_shared_start_seconds": 5.247179199999664
+        }
+      }
+    },
+    {
+      "name": "high_mass_1.05",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9999999999999999,
+            -0.029788706006015277,
+            -0.0010532359182700982,
+            0.749903174764773
+          ],
+          "frozen": [
+            -0.9999999999999999,
+            -0.029788706006015277,
+            -0.0010532359182700982,
+            0.749903174764773
+          ],
+          "start_R": 253.06735304917134,
+          "start_T": 259.2738295179705,
+          "F": 199.94343380757587,
+          "R": 200.3672612331419,
+          "T": 200.53459917609737,
+          "frozen_T": 200.53459917609737,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 8.047939199983375,
+          "C_F_iga_seconds": 5.387062099995092,
+          "R_finalist_seconds": 5.647487400012324,
+          "R_shared_start_seconds": 5.436090200004401
+        }
+      }
+    }
+  ]
+}

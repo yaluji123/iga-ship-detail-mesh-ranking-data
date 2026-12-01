@@ -1,0 +1,1104 @@
+archive,array,numpy_dtype,shape
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,x,<f8,120 × 4
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,stress,<f8,120 × 2 × 1008
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,jacobian,<f8,120 × 2 × 1008 × 4
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,train_size,<i4,scalar
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,spacing,<f8,scalar
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,seed,<i4,scalar
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,solve_seconds,<f8,120
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,force_errors,<f8,120
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,sparse_source_hash,<U64,scalar
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,probe_count,<i4,scalar
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,derivative_step,<f8,scalar
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,span_loads,<f8,3 × 4 × 2
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,span_points,<i4,scalar
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,span_peak,<f8,120 × 3
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,span_solve_seconds,<f8,120
+data/bracket_span_20261129/archives/bracket_coarse_archive.npz,pre_span_source_hash,<U64,scalar
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,case,<U7,scalar
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,source_hash,<U64,scalar
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,coarse_spacing,<f8,scalar
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,fine_spacing,<f8,scalar
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,rows,<i4,28
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,train_size,<i4,scalar
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,x,<f8,28 × 4
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,coarse,<f8,28 × 2 × 1008
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,placement,<U19,scalar
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,fine,<f8,28 × 2 × 1008
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,per_shape_seconds,<f8,28
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,balance,<f8,28
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,sparse_source_hash,<U64,scalar
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,span_loads,<f8,3 × 4 × 2
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,span_points,<i4,scalar
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,coarse_span_peak,<f8,28 × 3
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,fine_span_peak,<f8,28 × 3
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,span_solve_seconds,<f8,28
+data/bracket_span_20261129/archives/bracket_fine_archive.npz,pre_span_source_hash,<U64,scalar
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,x,<f8,120 × 3
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,stress,<f8,120 × 2 × 659
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,jacobian,<f8,120 × 2 × 659 × 3
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,train_size,<i4,scalar
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,spacing,<f8,scalar
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,seed,<i4,scalar
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,solve_seconds,<f8,120
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,force_errors,<f8,120
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,sparse_source_hash,<U64,scalar
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,corner_count,<i4,scalar
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,straight_count,<i4,scalar
+data/dense_goal_20261129/archives/hatch_coarse_archive.npz,probe_version,<i4,scalar
+data/design_value_review_20261130/vertices/fields/row_00.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_00.npz,region_id,|u1,19377
+data/design_value_review_20261130/vertices/fields/row_00.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_00.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_00.npz,signed_probe_mpa,<f8,2 × 58131
+data/design_value_review_20261130/vertices/fields/row_01.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_01.npz,region_id,|u1,18189
+data/design_value_review_20261130/vertices/fields/row_01.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_01.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_01.npz,signed_probe_mpa,<f8,2 × 54567
+data/design_value_review_20261130/vertices/fields/row_02.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_02.npz,region_id,|u1,19608
+data/design_value_review_20261130/vertices/fields/row_02.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_02.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_02.npz,signed_probe_mpa,<f8,2 × 58824
+data/design_value_review_20261130/vertices/fields/row_03.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_03.npz,region_id,|u1,18783
+data/design_value_review_20261130/vertices/fields/row_03.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_03.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_03.npz,signed_probe_mpa,<f8,2 × 56349
+data/design_value_review_20261130/vertices/fields/row_04.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_04.npz,region_id,|u1,19047
+data/design_value_review_20261130/vertices/fields/row_04.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_04.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_04.npz,signed_probe_mpa,<f8,2 × 57141
+data/design_value_review_20261130/vertices/fields/row_05.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_05.npz,region_id,|u1,19608
+data/design_value_review_20261130/vertices/fields/row_05.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_05.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_05.npz,signed_probe_mpa,<f8,2 × 58824
+data/design_value_review_20261130/vertices/fields/row_06.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_06.npz,region_id,|u1,18981
+data/design_value_review_20261130/vertices/fields/row_06.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_06.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_06.npz,signed_probe_mpa,<f8,2 × 56943
+data/design_value_review_20261130/vertices/fields/row_07.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_07.npz,region_id,|u1,18189
+data/design_value_review_20261130/vertices/fields/row_07.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_07.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_07.npz,signed_probe_mpa,<f8,2 × 54567
+data/design_value_review_20261130/vertices/fields/row_08.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_08.npz,region_id,|u1,20334
+data/design_value_review_20261130/vertices/fields/row_08.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_08.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_08.npz,signed_probe_mpa,<f8,2 × 61002
+data/design_value_review_20261130/vertices/fields/row_09.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_09.npz,region_id,|u1,20202
+data/design_value_review_20261130/vertices/fields/row_09.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_09.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_09.npz,signed_probe_mpa,<f8,2 × 60606
+data/design_value_review_20261130/vertices/fields/row_10.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_10.npz,region_id,|u1,20202
+data/design_value_review_20261130/vertices/fields/row_10.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_10.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_10.npz,signed_probe_mpa,<f8,2 × 60606
+data/design_value_review_20261130/vertices/fields/row_11.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_11.npz,region_id,|u1,20235
+data/design_value_review_20261130/vertices/fields/row_11.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_11.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_11.npz,signed_probe_mpa,<f8,2 × 60705
+data/design_value_review_20261130/vertices/fields/row_12.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_12.npz,region_id,|u1,19905
+data/design_value_review_20261130/vertices/fields/row_12.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_12.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_12.npz,signed_probe_mpa,<f8,2 × 59715
+data/design_value_review_20261130/vertices/fields/row_13.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_13.npz,region_id,|u1,20103
+data/design_value_review_20261130/vertices/fields/row_13.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_13.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_13.npz,signed_probe_mpa,<f8,2 × 60309
+data/design_value_review_20261130/vertices/fields/row_14.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_14.npz,region_id,|u1,24591
+data/design_value_review_20261130/vertices/fields/row_14.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_14.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_14.npz,signed_probe_mpa,<f8,2 × 73773
+data/design_value_review_20261130/vertices/fields/row_15.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_15.npz,region_id,|u1,23304
+data/design_value_review_20261130/vertices/fields/row_15.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_15.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_15.npz,signed_probe_mpa,<f8,2 × 69912
+data/design_value_review_20261130/vertices/fields/row_16.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_16.npz,region_id,|u1,20895
+data/design_value_review_20261130/vertices/fields/row_16.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_16.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_16.npz,signed_probe_mpa,<f8,2 × 62685
+data/design_value_review_20261130/vertices/fields/row_17.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_17.npz,region_id,|u1,22248
+data/design_value_review_20261130/vertices/fields/row_17.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_17.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_17.npz,signed_probe_mpa,<f8,2 × 66744
+data/design_value_review_20261130/vertices/fields/row_18.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_18.npz,region_id,|u1,26538
+data/design_value_review_20261130/vertices/fields/row_18.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_18.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_18.npz,signed_probe_mpa,<f8,2 × 79614
+data/design_value_review_20261130/vertices/fields/row_19.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_19.npz,region_id,|u1,28683
+data/design_value_review_20261130/vertices/fields/row_19.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_19.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_19.npz,signed_probe_mpa,<f8,2 × 86049
+data/design_value_review_20261130/vertices/fields/row_20.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_20.npz,region_id,|u1,19740
+data/design_value_review_20261130/vertices/fields/row_20.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_20.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_20.npz,signed_probe_mpa,<f8,2 × 59220
+data/design_value_review_20261130/vertices/fields/row_21.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_21.npz,region_id,|u1,20400
+data/design_value_review_20261130/vertices/fields/row_21.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_21.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_21.npz,signed_probe_mpa,<f8,2 × 61200
+data/design_value_review_20261130/vertices/fields/row_22.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_22.npz,region_id,|u1,18651
+data/design_value_review_20261130/vertices/fields/row_22.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_22.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_22.npz,signed_probe_mpa,<f8,2 × 55953
+data/design_value_review_20261130/vertices/fields/row_23.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_23.npz,region_id,|u1,20466
+data/design_value_review_20261130/vertices/fields/row_23.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_23.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_23.npz,signed_probe_mpa,<f8,2 × 61398
+data/design_value_review_20261130/vertices/fields/row_24.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_24.npz,region_id,|u1,19509
+data/design_value_review_20261130/vertices/fields/row_24.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_24.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_24.npz,signed_probe_mpa,<f8,2 × 58527
+data/design_value_review_20261130/vertices/fields/row_25.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_25.npz,region_id,|u1,20631
+data/design_value_review_20261130/vertices/fields/row_25.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_25.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_25.npz,signed_probe_mpa,<f8,2 × 61893
+data/design_value_review_20261130/vertices/fields/row_26.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_26.npz,region_id,|u1,18618
+data/design_value_review_20261130/vertices/fields/row_26.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_26.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_26.npz,signed_probe_mpa,<f8,2 × 55854
+data/design_value_review_20261130/vertices/fields/row_27.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_27.npz,region_id,|u1,20862
+data/design_value_review_20261130/vertices/fields/row_27.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_27.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_27.npz,signed_probe_mpa,<f8,2 × 62586
+data/design_value_review_20261130/vertices/fields/row_28.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_28.npz,region_id,|u1,19410
+data/design_value_review_20261130/vertices/fields/row_28.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_28.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_28.npz,signed_probe_mpa,<f8,2 × 58230
+data/design_value_review_20261130/vertices/fields/row_29.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_29.npz,region_id,|u1,20664
+data/design_value_review_20261130/vertices/fields/row_29.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_29.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_29.npz,signed_probe_mpa,<f8,2 × 61992
+data/design_value_review_20261130/vertices/fields/row_30.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_30.npz,region_id,|u1,19509
+data/design_value_review_20261130/vertices/fields/row_30.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_30.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_30.npz,signed_probe_mpa,<f8,2 × 58527
+data/design_value_review_20261130/vertices/fields/row_31.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_31.npz,region_id,|u1,20202
+data/design_value_review_20261130/vertices/fields/row_31.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_31.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_31.npz,signed_probe_mpa,<f8,2 × 60606
+data/design_value_review_20261130/vertices/fields/row_32.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_32.npz,region_id,|u1,19971
+data/design_value_review_20261130/vertices/fields/row_32.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_32.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_32.npz,signed_probe_mpa,<f8,2 × 59913
+data/design_value_review_20261130/vertices/fields/row_33.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_33.npz,region_id,|u1,20862
+data/design_value_review_20261130/vertices/fields/row_33.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_33.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_33.npz,signed_probe_mpa,<f8,2 × 62586
+data/design_value_review_20261130/vertices/fields/row_34.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_34.npz,region_id,|u1,19113
+data/design_value_review_20261130/vertices/fields/row_34.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_34.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_34.npz,signed_probe_mpa,<f8,2 × 57339
+data/design_value_review_20261130/vertices/fields/row_35.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_35.npz,region_id,|u1,20598
+data/design_value_review_20261130/vertices/fields/row_35.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_35.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_35.npz,signed_probe_mpa,<f8,2 × 61794
+data/design_value_review_20261130/vertices/fields/row_36.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_36.npz,region_id,|u1,19410
+data/design_value_review_20261130/vertices/fields/row_36.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_36.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_36.npz,signed_probe_mpa,<f8,2 × 58230
+data/design_value_review_20261130/vertices/fields/row_37.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_37.npz,region_id,|u1,20697
+data/design_value_review_20261130/vertices/fields/row_37.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_37.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_37.npz,signed_probe_mpa,<f8,2 × 62091
+data/design_value_review_20261130/vertices/fields/row_38.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_38.npz,region_id,|u1,19212
+data/design_value_review_20261130/vertices/fields/row_38.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_38.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_38.npz,signed_probe_mpa,<f8,2 × 57636
+data/design_value_review_20261130/vertices/fields/row_39.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_39.npz,region_id,|u1,20400
+data/design_value_review_20261130/vertices/fields/row_39.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_39.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_39.npz,signed_probe_mpa,<f8,2 × 61200
+data/design_value_review_20261130/vertices/fields/row_40.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_40.npz,region_id,|u1,19212
+data/design_value_review_20261130/vertices/fields/row_40.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_40.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_40.npz,signed_probe_mpa,<f8,2 × 57636
+data/design_value_review_20261130/vertices/fields/row_41.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_41.npz,region_id,|u1,19740
+data/design_value_review_20261130/vertices/fields/row_41.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_41.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_41.npz,signed_probe_mpa,<f8,2 × 59220
+data/design_value_review_20261130/vertices/fields/row_42.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_42.npz,region_id,|u1,19707
+data/design_value_review_20261130/vertices/fields/row_42.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_42.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_42.npz,signed_probe_mpa,<f8,2 × 59121
+data/design_value_review_20261130/vertices/fields/row_43.npz,x,<f8,4
+data/design_value_review_20261130/vertices/fields/row_43.npz,region_id,|u1,20433
+data/design_value_review_20261130/vertices/fields/row_43.npz,n_regular,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_43.npz,row,<i8,scalar
+data/design_value_review_20261130/vertices/fields/row_43.npz,signed_probe_mpa,<f8,2 × 61299
+data/equal_mass_followup_20261130/matched_live/C_1_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_1_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_1_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_1_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_1_2.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_1_2.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_1_2.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_1_2.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_2.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_2.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_2.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_1_3.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_1_3.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_1_3.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_1_3.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_3.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_3.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_3.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_1_4.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_1_4.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_1_4.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_1_4.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_4.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_4.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_1_4.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_2_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_2_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_2_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_2_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_2_2.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_2_2.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_2_2.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_2_2.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_2.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_2.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_2.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_2_3.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_2_3.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_2_3.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_2_3.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_3.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_3.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_3.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_2_4.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_2_4.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_2_4.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_2_4.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_4.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_4.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_2_4.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_3_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_3_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_3_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_3_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_3_2.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_3_2.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_3_2.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_3_2.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_2.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_2.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_2.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_3_3.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_3_3.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_3_3.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_3_3.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_3.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_3.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_3.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_3_4.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_3_4.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_3_4.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_3_4.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_4.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_4.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_3_4.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_4_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_4_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_4_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_4_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_4_2.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_4_2.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_4_2.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_4_2.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_2.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_2.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_2.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_4_3.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_4_3.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_4_3.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_4_3.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_3.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_3.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_3.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_4_4.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_4_4.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_4_4.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_4_4.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_4.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_4.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_4_4.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/C_start.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/C_start.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/C_start.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/C_start.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_start.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_start.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/C_start.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/F_1_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/F_1_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/F_1_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/F_1_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_1_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_1_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_1_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/F_1_2.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/F_1_2.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/F_1_2.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/F_1_2.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_1_2.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_1_2.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_1_2.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/F_2_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/F_2_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/F_2_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/F_2_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_2_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_2_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_2_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/F_2_2.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/F_2_2.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/F_2_2.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/F_2_2.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_2_2.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_2_2.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_2_2.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/F_3_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/F_3_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/F_3_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/F_3_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_3_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_3_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_3_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/F_3_3.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/F_3_3.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/F_3_3.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/F_3_3.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_3_3.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_3_3.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_3_3.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/F_4_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/F_4_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/F_4_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/F_4_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_4_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_4_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_4_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/F_start.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/F_start.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/F_start.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/F_start.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_start.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_start.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/F_start.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/R_1_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/R_1_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/R_1_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/R_1_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_1_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_1_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_1_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/R_1_2.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/R_1_2.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/R_1_2.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/R_1_2.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_1_2.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_1_2.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_1_2.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/R_2_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/R_2_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/R_2_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/R_2_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_2_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_2_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_2_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/R_2_2.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/R_2_2.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/R_2_2.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/R_2_2.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_2_2.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_2_2.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_2_2.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/R_3_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/R_3_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/R_3_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/R_3_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_3_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_3_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_3_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/R_3_3.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/R_3_3.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/R_3_3.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/R_3_3.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_3_3.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_3_3.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_3_3.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/R_4_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/R_4_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/R_4_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/R_4_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_4_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_4_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_4_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/R_start.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/R_start.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/R_start.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/R_start.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_start.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_start.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/R_start.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/V_1_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/V_1_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/V_1_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/V_1_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_1_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_1_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_1_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/V_1_2.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/V_1_2.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/V_1_2.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/V_1_2.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_1_2.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_1_2.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_1_2.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/V_2_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/V_2_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/V_2_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/V_2_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_2_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_2_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_2_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/V_2_2.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/V_2_2.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/V_2_2.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/V_2_2.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_2_2.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_2_2.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_2_2.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/V_3_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/V_3_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/V_3_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/V_3_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_3_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_3_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_3_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/V_3_3.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/V_3_3.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/V_3_3.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/V_3_3.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_3_3.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_3_3.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_3_3.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/V_4_1.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/V_4_1.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/V_4_1.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/V_4_1.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_4_1.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_4_1.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_4_1.npz,load,<f8,1 × 2
+data/equal_mass_followup_20261130/matched_live/V_start.npz,x,<f8,4
+data/equal_mass_followup_20261130/matched_live/V_start.npz,signed,<f8,2 × 1008
+data/equal_mass_followup_20261130/matched_live/V_start.npz,regions,<f8,8
+data/equal_mass_followup_20261130/matched_live/V_start.npz,equilibrium,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_start.npz,residual,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_start.npz,grid,<f8,scalar
+data/equal_mass_followup_20261130/matched_live/V_start.npz,load,<f8,1 × 2
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,x,<f8,120 × 7
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,train_size,<i4,scalar
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,seed,<i4,scalar
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,stress,<f8,120 × 2 × 659
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,jacobian,<f8,120 × 2 × 659 × 7
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,force_errors,<f8,120
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,spacing,<f8,scalar
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,corner_count,<i4,scalar
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,straight_count,<i4,scalar
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,solve_seconds,<f8,120
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,nested_source_hash,<U64,scalar
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,geometry_degree,<i4,scalar
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,span_loads,<f8,3 × 2 × 2
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,span_points,<i4,scalar
+data/flex_hatch_20261129/archives/hatch_flex_coarse_archive.npz,span_peak,<f8,120 × 3
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,case,<U10,scalar
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,source_hash,<U64,scalar
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,coarse_spacing,<f8,scalar
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,fine_spacing,<f8,scalar
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,rows,<i4,28
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,train_size,<i4,scalar
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,x,<f8,28 × 7
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,coarse,<f8,28 × 2 × 659
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,placement,<U19,scalar
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,fine,<f8,28 × 2 × 659
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,per_shape_seconds,<f8,28
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,balance,<f8,28
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,generation_seconds,<f8,scalar
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,span_points,<i4,scalar
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,span_loads,<f8,3 × 2 × 2
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,coarse_span_peak,<f8,28 × 3
+data/flex_hatch_20261129/archives/hatch_flex_fine_archive.npz,fine_span_peak,<f8,28 × 3
+data/paired_verification_20261130/bracket_mesh_pair.npz,x,<f8,44 × 4
+data/paired_verification_20261130/bracket_mesh_pair.npz,names,<U18,8
+data/paired_verification_20261130/bracket_mesh_pair.npz,loads,<f8,3 × 4 × 2
+data/paired_verification_20261130/bracket_mesh_pair.npz,regional_sha256,<U64,scalar
+data/paired_verification_20261130/bracket_mesh_pair.npz,grids_mm,<f8,2
+data/paired_verification_20261130/bracket_mesh_pair.npz,secondary_region_MPa,<f8,44 × 3 × 8
+data/paired_verification_20261130/bracket_mesh_pair.npz,starts,<f8,2 × 4
+data/paired_verification_20261130/bracket_mesh_pair.npz,primary_start_region_MPa,<f8,2 × 3 × 8
+data/paired_verification_20261130/bracket_mesh_pair.npz,secondary_start_region_MPa,<f8,2 × 3 × 8
+data/paired_verification_20261130/bracket_mesh_pair.npz,secondary_iga_seconds,<f8,46
+data/paired_verification_20261130/bracket_mesh_pair.npz,secondary_balance,<f8,46
+data/paired_verification_20261130/hatch_flex_mesh_pair.npz,x,<f8,44 × 7
+data/paired_verification_20261130/hatch_flex_mesh_pair.npz,names,<U15,5
+data/paired_verification_20261130/hatch_flex_mesh_pair.npz,loads,<f8,3 × 2 × 2
+data/paired_verification_20261130/hatch_flex_mesh_pair.npz,regional_sha256,<U64,scalar
+data/paired_verification_20261130/hatch_flex_mesh_pair.npz,grids_mm,<f8,2
+data/paired_verification_20261130/hatch_flex_mesh_pair.npz,secondary_region_MPa,<f8,44 × 3 × 5
+data/paired_verification_20261130/hatch_flex_mesh_pair.npz,starts,<f8,2 × 7
+data/paired_verification_20261130/hatch_flex_mesh_pair.npz,primary_start_region_MPa,<f8,2 × 3 × 5
+data/paired_verification_20261130/hatch_flex_mesh_pair.npz,secondary_start_region_MPa,<f8,2 × 3 × 5
+data/paired_verification_20261130/hatch_flex_mesh_pair.npz,secondary_iga_seconds,<f8,46
+data/paired_verification_20261130/hatch_flex_mesh_pair.npz,secondary_balance,<f8,46
+data/profile_transfer_20261130/bracket_profiles.npz,x,<f8,44 × 4
+data/profile_transfer_20261130/bracket_profiles.npz,loads,<f8,3 × 4 × 2
+data/profile_transfer_20261130/bracket_profiles.npz,region,<U18,scalar
+data/profile_transfer_20261130/bracket_profiles.npz,grids_mm,<f8,3
+data/profile_transfer_20261130/bracket_profiles.npz,regional_sha256,<U64,scalar
+data/profile_transfer_20261130/bracket_profiles.npz,stations,<f8,17
+data/profile_transfer_20261130/bracket_profiles.npz,stress_profile_MPa,<f8,44 × 3 × 17
+data/profile_transfer_20261130/bracket_profiles.npz,starts,<f8,2 × 4
+data/profile_transfer_20261130/bracket_profiles.npz,start_profile_MPa,<f8,2 × 3 × 17
+data/profile_transfer_20261130/bracket_profiles.npz,start_region_MPa,<f8,2 × 3 × 8
+data/profile_transfer_20261130/bracket_profiles.npz,archive_recovery_seconds,<f8,46
+data/profile_transfer_20261130/bracket_profiles.npz,force_error,<f8,46
+data/profile_transfer_20261130/hatch_flex_profiles.npz,x,<f8,44 × 7
+data/profile_transfer_20261130/hatch_flex_profiles.npz,loads,<f8,3 × 2 × 2
+data/profile_transfer_20261130/hatch_flex_profiles.npz,region,<U15,scalar
+data/profile_transfer_20261130/hatch_flex_profiles.npz,grids_mm,<f8,3
+data/profile_transfer_20261130/hatch_flex_profiles.npz,regional_sha256,<U64,scalar
+data/profile_transfer_20261130/hatch_flex_profiles.npz,stations,<f8,121
+data/profile_transfer_20261130/hatch_flex_profiles.npz,stress_profile_MPa,<f8,44 × 3 × 121
+data/profile_transfer_20261130/hatch_flex_profiles.npz,starts,<f8,2 × 7
+data/profile_transfer_20261130/hatch_flex_profiles.npz,start_profile_MPa,<f8,2 × 3 × 121
+data/profile_transfer_20261130/hatch_flex_profiles.npz,start_region_MPa,<f8,2 × 3 × 5
+data/profile_transfer_20261130/hatch_flex_profiles.npz,archive_recovery_seconds,<f8,46
+data/profile_transfer_20261130/hatch_flex_profiles.npz,force_error,<f8,46
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,x,<f8,44 × 7
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,loads,<f8,3 × 2 × 2
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,region,<U15,scalar
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,grids_mm,<f8,3
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,regional_sha256,<U64,scalar
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,stations,<f8,121
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,stress_profile_MPa,<f8,44 × 3 × 121
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,starts,<f8,2 × 7
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,start_profile_MPa,<f8,2 × 3 × 121
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,start_region_MPa,<f8,2 × 3 × 5
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,archive_recovery_seconds,<f8,46
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,force_error,<f8,46
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,seam_mm,<f8,scalar
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,alignment,<U39,scalar
+data/profile_transfer_20261130/hatch_flex_registered_profiles.npz,segment_sizes,<i4,2
+data/promotion_followup_20261130/C_1_1.npz,x,<f8,4
+data/promotion_followup_20261130/C_1_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_1_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_1_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_1_2.npz,x,<f8,4
+data/promotion_followup_20261130/C_1_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_1_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_1_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_1_3.npz,x,<f8,4
+data/promotion_followup_20261130/C_1_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_1_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_1_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_1_4.npz,x,<f8,4
+data/promotion_followup_20261130/C_1_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_1_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_1_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_1_5.npz,x,<f8,4
+data/promotion_followup_20261130/C_1_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_1_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_1_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_2_1.npz,x,<f8,4
+data/promotion_followup_20261130/C_2_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_2_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_2_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_2_2.npz,x,<f8,4
+data/promotion_followup_20261130/C_2_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_2_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_2_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_2_3.npz,x,<f8,4
+data/promotion_followup_20261130/C_2_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_2_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_2_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_2_4.npz,x,<f8,4
+data/promotion_followup_20261130/C_2_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_2_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_2_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_2_5.npz,x,<f8,4
+data/promotion_followup_20261130/C_2_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_2_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_2_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_3_1.npz,x,<f8,4
+data/promotion_followup_20261130/C_3_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_3_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_3_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_3_2.npz,x,<f8,4
+data/promotion_followup_20261130/C_3_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_3_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_3_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_3_3.npz,x,<f8,4
+data/promotion_followup_20261130/C_3_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_3_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_3_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_3_4.npz,x,<f8,4
+data/promotion_followup_20261130/C_3_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_3_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_3_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_3_5.npz,x,<f8,4
+data/promotion_followup_20261130/C_3_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_3_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_3_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_4_1.npz,x,<f8,4
+data/promotion_followup_20261130/C_4_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_4_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_4_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_4_2.npz,x,<f8,4
+data/promotion_followup_20261130/C_4_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_4_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_4_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_4_3.npz,x,<f8,4
+data/promotion_followup_20261130/C_4_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_4_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_4_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_4_4.npz,x,<f8,4
+data/promotion_followup_20261130/C_4_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_4_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_4_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_4_5.npz,x,<f8,4
+data/promotion_followup_20261130/C_4_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_4_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_4_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/C_start.npz,x,<f8,4
+data/promotion_followup_20261130/C_start.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/C_start.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/C_start.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_1_1.npz,x,<f8,4
+data/promotion_followup_20261130/F_1_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_1_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_1_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_1_2.npz,x,<f8,4
+data/promotion_followup_20261130/F_1_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_1_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_1_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_1_3.npz,x,<f8,4
+data/promotion_followup_20261130/F_1_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_1_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_1_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_1_4.npz,x,<f8,4
+data/promotion_followup_20261130/F_1_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_1_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_1_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_1_5.npz,x,<f8,4
+data/promotion_followup_20261130/F_1_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_1_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_1_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_2_1.npz,x,<f8,4
+data/promotion_followup_20261130/F_2_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_2_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_2_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_2_2.npz,x,<f8,4
+data/promotion_followup_20261130/F_2_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_2_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_2_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_2_3.npz,x,<f8,4
+data/promotion_followup_20261130/F_2_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_2_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_2_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_2_4.npz,x,<f8,4
+data/promotion_followup_20261130/F_2_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_2_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_2_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_2_5.npz,x,<f8,4
+data/promotion_followup_20261130/F_2_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_2_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_2_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_3_1.npz,x,<f8,4
+data/promotion_followup_20261130/F_3_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_3_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_3_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_3_2.npz,x,<f8,4
+data/promotion_followup_20261130/F_3_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_3_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_3_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_3_3.npz,x,<f8,4
+data/promotion_followup_20261130/F_3_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_3_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_3_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_3_4.npz,x,<f8,4
+data/promotion_followup_20261130/F_3_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_3_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_3_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_3_5.npz,x,<f8,4
+data/promotion_followup_20261130/F_3_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_3_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_3_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_4_1.npz,x,<f8,4
+data/promotion_followup_20261130/F_4_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_4_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_4_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_4_2.npz,x,<f8,4
+data/promotion_followup_20261130/F_4_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_4_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_4_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_4_3.npz,x,<f8,4
+data/promotion_followup_20261130/F_4_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_4_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_4_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_4_4.npz,x,<f8,4
+data/promotion_followup_20261130/F_4_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_4_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_4_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_4_5.npz,x,<f8,4
+data/promotion_followup_20261130/F_4_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_4_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_4_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/F_start.npz,x,<f8,4
+data/promotion_followup_20261130/F_start.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/F_start.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/F_start.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/R_start.npz,x,<f8,4
+data/promotion_followup_20261130/R_start.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/R_start.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/R_start.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_1_1.npz,x,<f8,4
+data/promotion_followup_20261130/T_1_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_1_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_1_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_1_2.npz,x,<f8,4
+data/promotion_followup_20261130/T_1_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_1_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_1_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_1_3.npz,x,<f8,4
+data/promotion_followup_20261130/T_1_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_1_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_1_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_1_4.npz,x,<f8,4
+data/promotion_followup_20261130/T_1_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_1_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_1_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_1_5.npz,x,<f8,4
+data/promotion_followup_20261130/T_1_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_1_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_1_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_2_1.npz,x,<f8,4
+data/promotion_followup_20261130/T_2_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_2_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_2_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_2_2.npz,x,<f8,4
+data/promotion_followup_20261130/T_2_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_2_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_2_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_2_3.npz,x,<f8,4
+data/promotion_followup_20261130/T_2_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_2_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_2_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_2_4.npz,x,<f8,4
+data/promotion_followup_20261130/T_2_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_2_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_2_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_2_5.npz,x,<f8,4
+data/promotion_followup_20261130/T_2_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_2_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_2_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_3_1.npz,x,<f8,4
+data/promotion_followup_20261130/T_3_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_3_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_3_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_3_2.npz,x,<f8,4
+data/promotion_followup_20261130/T_3_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_3_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_3_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_3_3.npz,x,<f8,4
+data/promotion_followup_20261130/T_3_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_3_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_3_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_3_4.npz,x,<f8,4
+data/promotion_followup_20261130/T_3_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_3_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_3_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_3_5.npz,x,<f8,4
+data/promotion_followup_20261130/T_3_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_3_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_3_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_4_1.npz,x,<f8,4
+data/promotion_followup_20261130/T_4_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_4_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_4_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_4_2.npz,x,<f8,4
+data/promotion_followup_20261130/T_4_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_4_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_4_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_4_3.npz,x,<f8,4
+data/promotion_followup_20261130/T_4_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_4_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_4_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_4_4.npz,x,<f8,4
+data/promotion_followup_20261130/T_4_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_4_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_4_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/T_4_5.npz,x,<f8,4
+data/promotion_followup_20261130/T_4_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/T_4_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/T_4_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_1_1.npz,x,<f8,4
+data/promotion_followup_20261130/V_1_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_1_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_1_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_1_2.npz,x,<f8,4
+data/promotion_followup_20261130/V_1_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_1_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_1_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_1_3.npz,x,<f8,4
+data/promotion_followup_20261130/V_1_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_1_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_1_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_1_4.npz,x,<f8,4
+data/promotion_followup_20261130/V_1_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_1_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_1_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_1_5.npz,x,<f8,4
+data/promotion_followup_20261130/V_1_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_1_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_1_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_2_1.npz,x,<f8,4
+data/promotion_followup_20261130/V_2_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_2_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_2_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_2_2.npz,x,<f8,4
+data/promotion_followup_20261130/V_2_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_2_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_2_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_2_3.npz,x,<f8,4
+data/promotion_followup_20261130/V_2_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_2_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_2_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_2_4.npz,x,<f8,4
+data/promotion_followup_20261130/V_2_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_2_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_2_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_2_5.npz,x,<f8,4
+data/promotion_followup_20261130/V_2_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_2_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_2_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_3_1.npz,x,<f8,4
+data/promotion_followup_20261130/V_3_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_3_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_3_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_3_2.npz,x,<f8,4
+data/promotion_followup_20261130/V_3_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_3_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_3_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_3_3.npz,x,<f8,4
+data/promotion_followup_20261130/V_3_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_3_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_3_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_3_4.npz,x,<f8,4
+data/promotion_followup_20261130/V_3_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_3_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_3_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_3_5.npz,x,<f8,4
+data/promotion_followup_20261130/V_3_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_3_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_3_5.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_4_1.npz,x,<f8,4
+data/promotion_followup_20261130/V_4_1.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_4_1.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_4_1.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_4_2.npz,x,<f8,4
+data/promotion_followup_20261130/V_4_2.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_4_2.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_4_2.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_4_3.npz,x,<f8,4
+data/promotion_followup_20261130/V_4_3.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_4_3.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_4_3.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_4_4.npz,x,<f8,4
+data/promotion_followup_20261130/V_4_4.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_4_4.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_4_4.npz,equilibrium,<f8,scalar
+data/promotion_followup_20261130/V_4_5.npz,x,<f8,4
+data/promotion_followup_20261130/V_4_5.npz,signed,<f8,2 × 1008
+data/promotion_followup_20261130/V_4_5.npz,regions,<f8,2 × 8
+data/promotion_followup_20261130/V_4_5.npz,equilibrium,<f8,scalar
+data/regional_search_20261130/bracket_eight_mm_training_regions.npz,x,<f8,44 × 4
+data/regional_search_20261130/bracket_eight_mm_training_regions.npz,loads,<f8,3 × 4 × 2
+data/regional_search_20261130/bracket_eight_mm_training_regions.npz,names,<U18,8
+data/regional_search_20261130/bracket_eight_mm_training_regions.npz,original_archive_sha256,<U64,scalar
+data/regional_search_20261130/bracket_eight_mm_training_regions.npz,source_sha256,<U64,scalar
+data/regional_search_20261130/bracket_eight_mm_training_regions.npz,eight_mm_MPa,<f8,44 × 3 × 8
+data/regional_search_20261130/bracket_eight_mm_training_regions.npz,spacing_mm,<f8,scalar
+data/regional_search_20261130/bracket_eight_mm_training_regions.npz,equilibrium_error,<f8,44
+data/regional_search_20261130/bracket_eight_mm_training_regions.npz,iga_seconds,<f8,44
+data/regional_search_20261130/bracket_eight_mm_training_regions.npz,tested_unseen_query_count,<i4,scalar
+data/regional_search_20261130/bracket_separated_regions.npz,x,<f8,44 × 4
+data/regional_search_20261130/bracket_separated_regions.npz,names,<U18,8
+data/regional_search_20261130/bracket_separated_regions.npz,grids_mm,<f8,3
+data/regional_search_20261130/bracket_separated_regions.npz,loads,<f8,3 × 4 × 2
+data/regional_search_20261130/bracket_separated_regions.npz,source_sha256,<U64,scalar
+data/regional_search_20261130/bracket_separated_regions.npz,paired_sha256,<U64,scalar
+data/regional_search_20261130/bracket_separated_regions.npz,verification_sha256,<U64,scalar
+data/regional_search_20261130/bracket_separated_regions.npz,coarse_region_MPa,<f8,44 × 3 × 8
+data/regional_search_20261130/bracket_separated_regions.npz,coarse_signed_standard_MPa,<f8,44 × 2 × 1008
+data/regional_search_20261130/bracket_separated_regions.npz,coarse_replay_seconds,<f8,44
+data/regional_search_20261130/bracket_separated_regions.npz,fine_region_MPa,<f8,44 × 3 × 8
+data/regional_search_20261130/bracket_separated_regions.npz,fine_signed_standard_MPa,<f8,44 × 2 × 1008
+data/regional_search_20261130/bracket_separated_regions.npz,fine_replay_seconds,<f8,44
+data/regional_search_20261130/bracket_separated_regions.npz,target_region_MPa,<f8,44 × 3 × 8
+data/regional_search_20261130/bracket_separated_regions.npz,target_signed_standard_MPa,<f8,44 × 2 × 1008
+data/regional_search_20261130/bracket_separated_regions.npz,target_replay_seconds,<f8,44
+data/regional_search_20261130/bracket_separated_regions.npz,reused_shape_count,<i4,scalar
+data/regional_search_20261130/hatch_flex_separated_regions.npz,x,<f8,44 × 7
+data/regional_search_20261130/hatch_flex_separated_regions.npz,names,<U15,5
+data/regional_search_20261130/hatch_flex_separated_regions.npz,grids_mm,<f8,3
+data/regional_search_20261130/hatch_flex_separated_regions.npz,loads,<f8,3 × 2 × 2
+data/regional_search_20261130/hatch_flex_separated_regions.npz,source_sha256,<U64,scalar
+data/regional_search_20261130/hatch_flex_separated_regions.npz,paired_sha256,<U64,scalar
+data/regional_search_20261130/hatch_flex_separated_regions.npz,verification_sha256,<U64,scalar
+data/regional_search_20261130/hatch_flex_separated_regions.npz,coarse_region_MPa,<f8,44 × 3 × 5
+data/regional_search_20261130/hatch_flex_separated_regions.npz,coarse_signed_standard_MPa,<f8,44 × 2 × 659
+data/regional_search_20261130/hatch_flex_separated_regions.npz,coarse_replay_seconds,<f8,44
+data/regional_search_20261130/hatch_flex_separated_regions.npz,fine_region_MPa,<f8,44 × 3 × 5
+data/regional_search_20261130/hatch_flex_separated_regions.npz,fine_signed_standard_MPa,<f8,44 × 2 × 659
+data/regional_search_20261130/hatch_flex_separated_regions.npz,fine_replay_seconds,<f8,44
+data/regional_search_20261130/hatch_flex_separated_regions.npz,target_region_MPa,<f8,44 × 3 × 5
+data/regional_search_20261130/hatch_flex_separated_regions.npz,target_signed_standard_MPa,<f8,44 × 2 × 659
+data/regional_search_20261130/hatch_flex_separated_regions.npz,target_replay_seconds,<f8,44
+data/regional_search_20261130/hatch_flex_separated_regions.npz,reused_shape_count,<i4,scalar
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,case,<U7,scalar
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,x,<f8,44 × 4
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,train_size,<i4,scalar
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,target_spacing,<f8,scalar
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,target_points,<i4,scalar
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,span_loads,<f8,3 × 4 × 2
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,source_sha256,<U64,scalar
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,paired_sha256,<U64,scalar
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,target_peak,<f8,44 × 3
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,per_shape_seconds,<f8,44
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,coarse_peak,<f8,44 × 3
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,fine_peak,<f8,44 × 3
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,paired_train_size,<i4,scalar
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,selection_sha256,<U64,scalar
+data/support_search_20261130/diverse_labels/bracket_decision_target.npz,additional_coarse_fine_seconds,<f8,2
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,case,<U10,scalar
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,x,<f8,44 × 7
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,train_size,<i4,scalar
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,target_spacing,<f8,scalar
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,target_points,<i4,scalar
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,span_loads,<f8,3 × 2 × 2
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,source_sha256,<U64,scalar
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,paired_sha256,<U64,scalar
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,target_peak,<f8,44 × 3
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,per_shape_seconds,<f8,44
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,coarse_peak,<f8,44 × 3
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,fine_peak,<f8,44 × 3
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,paired_train_size,<i4,scalar
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,selection_sha256,<U64,scalar
+data/support_search_20261130/diverse_labels/hatch_flex_decision_target.npz,additional_coarse_fine_seconds,<f8,2
+data/target_ranking_20261129/archives/bracket_decision_target.npz,case,<U7,scalar
+data/target_ranking_20261129/archives/bracket_decision_target.npz,x,<f8,44 × 4
+data/target_ranking_20261129/archives/bracket_decision_target.npz,train_size,<i4,scalar
+data/target_ranking_20261129/archives/bracket_decision_target.npz,target_spacing,<f8,scalar
+data/target_ranking_20261129/archives/bracket_decision_target.npz,target_points,<i4,scalar
+data/target_ranking_20261129/archives/bracket_decision_target.npz,span_loads,<f8,3 × 4 × 2
+data/target_ranking_20261129/archives/bracket_decision_target.npz,source_sha256,<U64,scalar
+data/target_ranking_20261129/archives/bracket_decision_target.npz,paired_sha256,<U64,scalar
+data/target_ranking_20261129/archives/bracket_decision_target.npz,target_peak,<f8,44 × 3
+data/target_ranking_20261129/archives/bracket_decision_target.npz,per_shape_seconds,<f8,44
+data/target_ranking_20261129/archives/bracket_decision_target.npz,coarse_peak,<f8,44 × 3
+data/target_ranking_20261129/archives/bracket_decision_target.npz,fine_peak,<f8,44 × 3
+data/target_ranking_20261129/archives/bracket_decision_target.npz,paired_train_size,<i4,scalar
+data/target_ranking_20261129/archives/bracket_decision_target.npz,additional_coarse_fine_seconds,<f8,2
+data/target_ranking_20261129/archives/bracket_decision_target.npz,selection_sha256,<U64,scalar
+data/target_ranking_20261129/archives/bracket_target.npz,case,<U7,scalar
+data/target_ranking_20261129/archives/bracket_target.npz,x,<f8,20 × 4
+data/target_ranking_20261129/archives/bracket_target.npz,train_size,<i4,scalar
+data/target_ranking_20261129/archives/bracket_target.npz,target_spacing,<f8,scalar
+data/target_ranking_20261129/archives/bracket_target.npz,target_points,<i4,scalar
+data/target_ranking_20261129/archives/bracket_target.npz,span_loads,<f8,3 × 4 × 2
+data/target_ranking_20261129/archives/bracket_target.npz,source_sha256,<U64,scalar
+data/target_ranking_20261129/archives/bracket_target.npz,paired_sha256,<U64,scalar
+data/target_ranking_20261129/archives/bracket_target.npz,target_peak,<f8,20 × 3
+data/target_ranking_20261129/archives/bracket_target.npz,per_shape_seconds,<f8,20
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,case,<U10,scalar
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,x,<f8,44 × 7
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,train_size,<i4,scalar
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,target_spacing,<f8,scalar
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,target_points,<i4,scalar
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,span_loads,<f8,3 × 2 × 2
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,source_sha256,<U64,scalar
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,paired_sha256,<U64,scalar
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,target_peak,<f8,44 × 3
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,per_shape_seconds,<f8,44
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,coarse_peak,<f8,44 × 3
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,fine_peak,<f8,44 × 3
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,paired_train_size,<i4,scalar
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,additional_coarse_fine_seconds,<f8,2
+data/target_ranking_20261129/archives/hatch_flex_decision_target.npz,selection_sha256,<U64,scalar
+data/target_ranking_20261129/archives/hatch_flex_target.npz,case,<U10,scalar
+data/target_ranking_20261129/archives/hatch_flex_target.npz,x,<f8,20 × 7
+data/target_ranking_20261129/archives/hatch_flex_target.npz,train_size,<i4,scalar
+data/target_ranking_20261129/archives/hatch_flex_target.npz,target_spacing,<f8,scalar
+data/target_ranking_20261129/archives/hatch_flex_target.npz,target_points,<i4,scalar
+data/target_ranking_20261129/archives/hatch_flex_target.npz,span_loads,<f8,3 × 2 × 2
+data/target_ranking_20261129/archives/hatch_flex_target.npz,source_sha256,<U64,scalar
+data/target_ranking_20261129/archives/hatch_flex_target.npz,paired_sha256,<U64,scalar
+data/target_ranking_20261129/archives/hatch_flex_target.npz,target_peak,<f8,20 × 3
+data/target_ranking_20261129/archives/hatch_flex_target.npz,per_shape_seconds,<f8,20

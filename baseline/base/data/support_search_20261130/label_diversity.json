@@ -1,0 +1,97 @@
+{
+  "bracket": {
+    "label_archive_sha256": "eb1b9cd364291b31c9fc5c43e49c91971026d162485137ef84066ca5fa88452d",
+    "distance_mm": 9.0,
+    "total_shapes": 44,
+    "competitive_shapes": 24,
+    "all": {
+      "components": 30,
+      "sizes": [
+        8,
+        5,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "competitive": {
+      "components": 10,
+      "sizes": [
+        8,
+        5,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "competitive_shapes_with_a_competitive_neighbor": 18
+  },
+  "hatch_flex": {
+    "label_archive_sha256": "b800296e4b135c609d97c19d23e9a6589d4b904d6569eeb6a3be26ae7cf4f73c",
+    "distance_mm": 12.0,
+    "total_shapes": 44,
+    "competitive_shapes": 24,
+    "all": {
+      "components": 19,
+      "sizes": [
+        23,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "competitive": {
+      "components": 2,
+      "sizes": [
+        23,
+        1
+      ]
+    },
+    "competitive_shapes_with_a_competitive_neighbor": 23
+  }
+}

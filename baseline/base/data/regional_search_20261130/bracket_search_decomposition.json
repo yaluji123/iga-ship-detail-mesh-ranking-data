@@ -1,0 +1,239 @@
+{
+  "scope": 2,
+  "unique_new_states": 18,
+  "check_grid_mm": 8.0,
+  "cases": [
+    {
+      "case": "bracket",
+      "seed": 6451,
+      "condition": "nominal_mass_0.95",
+      "reason": "largest reversal from target to independent grid against aggregate",
+      "comparison": "separated_neural_aggregate_promotion_pool",
+      "R_difference_MPa": -0.6718524108073325,
+      "T_difference_MPa": 3.0685609124905113,
+      "decomposition": {
+        "discovery_MPa": 2.9205918120462684,
+        "promotion_MPa": 0.084771992950607,
+        "final_selection_MPa": 0.06319710749363594
+      },
+      "arms": {
+        "separated_neural_regional_promotion_pool": {
+          "minimum_coarse_trial_T_MPa": 174.49799390052658,
+          "minimum_promoted_T_MPa": 174.5827669936409,
+          "promotion_regret_MPa": 0.08477309311430758,
+          "finalist_regret_MPa": 0.06319710749363594,
+          "regional_peaks_at_delivery": {
+            "R": {
+              "active_region": "upper_platform_toe",
+              "regional_mpa": [
+                106.2135712049911,
+                85.1132610814645,
+                129.10024347073477,
+                18.854495434325187,
+                146.37951859743373,
+                108.7678975760853,
+                163.14638906726535,
+                170.30107123055674
+              ]
+            },
+            "T": {
+              "active_region": "upper_platform_toe",
+              "regional_mpa": [
+                106.62086873745464,
+                84.97922770731353,
+                129.18559147640644,
+                18.959346869724854,
+                147.14066959464475,
+                109.01073055406621,
+                163.22508468901208,
+                174.64596410113452
+              ]
+            }
+          },
+          "all_trial_peaks_T_MPa": {
+            "C": [
+              215.92523702523516,
+              191.8695616879434,
+              174.64596410113452,
+              174.5827669936409,
+              174.49799390052658,
+              175.16569644668553
+            ],
+            "F": [
+              215.92523702523516,
+              174.64596410113452,
+              174.5827669936409,
+              175.16569644668553
+            ]
+          }
+        },
+        "separated_neural_aggregate_promotion_pool": {
+          "minimum_coarse_trial_T_MPa": 171.5774020884803,
+          "minimum_promoted_T_MPa": 171.577403188644,
+          "promotion_regret_MPa": 1.1001637005847442e-06,
+          "finalist_regret_MPa": 0.0,
+          "regional_peaks_at_delivery": {
+            "R": {
+              "active_region": "upper_platform_toe",
+              "regional_mpa": [
+                106.21359791776928,
+                85.11328187093407,
+                129.10027447079892,
+                18.854500437926802,
+                145.730519088888,
+                109.45536747139799,
+                162.90056078579005,
+                170.97292364136408
+              ]
+            },
+            "T": {
+              "active_region": "upper_platform_toe",
+              "regional_mpa": [
+                106.62082289878035,
+                84.97919233592184,
+                129.18553823203746,
+                18.95933838391442,
+                146.72518414758935,
+                108.87887949073216,
+                162.98483917887887,
+                171.577403188644
+              ]
+            }
+          },
+          "all_trial_peaks_T_MPa": {
+            "C": [
+              215.92523702523516,
+              196.7679496687819,
+              171.577403188644,
+              182.09114594533165,
+              175.23656730613402,
+              171.5774020884803
+            ],
+            "F": [
+              215.92523702523516,
+              171.577403188644,
+              196.7679496687819,
+              175.23656730613402
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "bracket",
+      "seed": 6451,
+      "condition": "nominal_mass_0.95",
+      "reason": "largest independent deficit against target Kriging",
+      "comparison": "separated_kriging_target",
+      "R_difference_MPa": 3.814733856849614,
+      "T_difference_MPa": 7.17652883064514,
+      "decomposition": {
+        "discovery_MPa": 7.028558630037196,
+        "promotion_MPa": 0.08477309311430758,
+        "final_selection_MPa": 0.06319710749363594
+      },
+      "arms": {
+        "separated_neural_regional_promotion_pool": {
+          "minimum_coarse_trial_T_MPa": 174.49799390052658,
+          "minimum_promoted_T_MPa": 174.5827669936409,
+          "promotion_regret_MPa": 0.08477309311430758,
+          "finalist_regret_MPa": 0.06319710749363594,
+          "regional_peaks_at_delivery": {
+            "R": {
+              "active_region": "upper_platform_toe",
+              "regional_mpa": [
+                106.2135712049911,
+                85.1132610814645,
+                129.10024347073477,
+                18.854495434325187,
+                146.37951859743373,
+                108.7678975760853,
+                163.14638906726535,
+                170.30107123055674
+              ]
+            },
+            "T": {
+              "active_region": "upper_platform_toe",
+              "regional_mpa": [
+                106.62086873745464,
+                84.97922770731353,
+                129.18559147640644,
+                18.959346869724854,
+                147.14066959464475,
+                109.01073055406621,
+                163.22508468901208,
+                174.64596410113452
+              ]
+            }
+          },
+          "all_trial_peaks_T_MPa": {
+            "C": [
+              215.92523702523516,
+              191.8695616879434,
+              174.64596410113452,
+              174.5827669936409,
+              174.49799390052658,
+              175.16569644668553
+            ],
+            "F": [
+              215.92523702523516,
+              174.64596410113452,
+              174.5827669936409,
+              175.16569644668553
+            ]
+          }
+        },
+        "separated_kriging_target": {
+          "minimum_coarse_trial_T_MPa": 167.46943527048938,
+          "minimum_promoted_T_MPa": 167.46943527048938,
+          "promotion_regret_MPa": 0.0,
+          "finalist_regret_MPa": 0.0,
+          "regional_peaks_at_delivery": {
+            "R": {
+              "active_region": "upper_platform_toe",
+              "regional_mpa": [
+                106.02342254499366,
+                85.38272061178303,
+                129.04839519732204,
+                18.514199327439343,
+                144.86636953707287,
+                108.94997550583221,
+                162.77974671612563,
+                166.48633737370713
+              ]
+            },
+            "T": {
+              "active_region": "upper_platform_toe",
+              "regional_mpa": [
+                106.56237226646343,
+                85.25237236192847,
+                129.11931190951955,
+                18.61684997972372,
+                143.19501578888375,
+                109.41930868436154,
+                162.4111562908028,
+                167.46943527048938
+              ]
+            }
+          },
+          "all_trial_peaks_T_MPa": {
+            "C": [
+              215.92523702523516,
+              170.7467528922393,
+              191.4489943714301,
+              171.87005516588002,
+              168.6984440618046,
+              167.46943527048938
+            ],
+            "F": [
+              215.92523702523516,
+              170.7467528922393,
+              171.87005516588002,
+              167.46943527048938
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

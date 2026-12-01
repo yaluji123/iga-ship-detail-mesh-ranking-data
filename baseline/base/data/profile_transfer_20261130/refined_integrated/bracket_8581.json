@@ -1,0 +1,622 @@
+{
+  "case": "bracket",
+  "seed": 8581,
+  "tasks": [
+    {
+      "name": "light_mass_0.95",
+      "methods": {
+        "base_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.37434312090035526,
+            -0.2363363055105322,
+            0.9526016176492905
+          ],
+          "frozen": [
+            -1.0,
+            -0.37434312090035526,
+            -0.2363363055105322,
+            0.9526016176492905
+          ],
+          "start_R": 199.97514822518588,
+          "start_T": 205.12914900413486,
+          "F": 161.8621961789716,
+          "R": 169.63558103511818,
+          "T": 171.51147378984552,
+          "frozen_T": 171.51147378984552,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 12.19571889998042,
+          "C_F_iga_seconds": 4.989031000004616,
+          "R_finalist_seconds": 5.273323699977482,
+          "R_shared_start_seconds": 5.232798399985768
+        },
+        "base_kriging_target": {
+          "normalized": [
+            -0.9999999999999836,
+            -0.36584523803938934,
+            -0.7843383403512856,
+            0.9999999999999728
+          ],
+          "frozen": [
+            -0.9999999999999836,
+            -0.36584523803938934,
+            -0.7843383403512856,
+            0.9999999999999728
+          ],
+          "start_R": 199.97514822518588,
+          "start_T": 205.12914900413486,
+          "F": 161.0748864003235,
+          "R": 169.79656638059146,
+          "T": 168.5379280950243,
+          "frozen_T": 168.5379280950243,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 8.735244400013471,
+          "C_F_iga_seconds": 5.033874200016726,
+          "R_finalist_seconds": 5.266067000018666,
+          "R_shared_start_seconds": 5.232798399985768
+        },
+        "profile_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.37434312090035526,
+            -0.2363363055105322,
+            0.9526016176492905
+          ],
+          "frozen": [
+            -1.0,
+            -0.37434312090035526,
+            -0.2363363055105322,
+            0.9526016176492905
+          ],
+          "start_R": 199.97514822518588,
+          "start_T": 205.12914900413486,
+          "F": 161.8621961789716,
+          "R": 169.63558103511818,
+          "T": 171.51147378984552,
+          "frozen_T": 171.51147378984552,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 12.644896300014807,
+          "C_F_iga_seconds": 5.021475399960764,
+          "R_finalist_seconds": 5.229599000012968,
+          "R_shared_start_seconds": 5.248740600014571
+        }
+      },
+      "trajectory_changes": {
+        "profile": {
+          "coarse_changed": true,
+          "fine_changed": false,
+          "finalist_changed": false,
+          "first_change": "C"
+        }
+      }
+    },
+    {
+      "name": "light_mass_1.05",
+      "methods": {
+        "base_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.051226829036836175,
+            0.49149355687201024,
+            0.30597260758280753
+          ],
+          "frozen": [
+            -1.0,
+            -0.051226829036836175,
+            0.49149355687201024,
+            0.30597260758280753
+          ],
+          "start_R": 192.33116279919497,
+          "start_T": 197.04810116917582,
+          "F": 156.74252413570815,
+          "R": 153.05717917624438,
+          "T": 152.35594005120757,
+          "frozen_T": 152.35594005120757,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 14.205306399991969,
+          "C_F_iga_seconds": 5.384484700043686,
+          "R_finalist_seconds": 5.653788800002076,
+          "R_shared_start_seconds": 5.45992659998592
+        },
+        "base_kriging_target": {
+          "normalized": [
+            -1.0,
+            -0.17192799225449562,
+            -0.4191279672086239,
+            0.5682940632104874
+          ],
+          "frozen": [
+            -1.0,
+            -0.17192799225449562,
+            -0.4191279672086239,
+            0.5682940632104874
+          ],
+          "start_R": 192.33116279919497,
+          "start_T": 197.04810116917582,
+          "F": 159.28166168846056,
+          "R": 153.67159938364648,
+          "T": 154.02483204982937,
+          "frozen_T": 154.02483204982937,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 10.630843599996297,
+          "C_F_iga_seconds": 5.376487099973019,
+          "R_finalist_seconds": 5.478660500026308,
+          "R_shared_start_seconds": 5.45992659998592
+        },
+        "profile_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.041827437644917434,
+            0.678478906732057,
+            0.6488061908092306
+          ],
+          "frozen": [
+            -1.0,
+            -0.041827437644917434,
+            0.678478906732057,
+            0.6488061908092306
+          ],
+          "start_R": 192.33116279919497,
+          "start_T": 197.04810116917582,
+          "F": 152.4946181733913,
+          "R": 152.16361080060102,
+          "T": 152.21815323395924,
+          "frozen_T": 152.21815323395924,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 15.097901000001002,
+          "C_F_iga_seconds": 5.366443500010064,
+          "R_finalist_seconds": 5.554404299997259,
+          "R_shared_start_seconds": 5.468186100013554
+        }
+      },
+      "trajectory_changes": {
+        "profile": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        }
+      }
+    },
+    {
+      "name": "nominal_mass_0.95",
+      "methods": {
+        "base_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.3398285826754521,
+            -0.3822012702249922,
+            0.9999999999989905
+          ],
+          "frozen": [
+            -1.0,
+            -0.3398285826754521,
+            -0.3822012702249922,
+            0.9999999999989905
+          ],
+          "start_R": 210.50015602651146,
+          "start_T": 215.92523702523516,
+          "F": 164.76384973222693,
+          "R": 174.52953597375452,
+          "T": 175.85544963021738,
+          "frozen_T": 175.85544963021738,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.668096100009279,
+          "C_F_iga_seconds": 5.041182400018442,
+          "R_finalist_seconds": 5.277072500000941,
+          "R_shared_start_seconds": 5.232798399985768
+        },
+        "base_kriging_target": {
+          "normalized": [
+            -1.0,
+            -0.3658423223327367,
+            -0.7842957023096024,
+            1.0
+          ],
+          "frozen": [
+            -1.0,
+            -0.3658423223327367,
+            -0.7842957023096024,
+            1.0
+          ],
+          "start_R": 210.50015602651146,
+          "start_T": 215.92523702523516,
+          "F": 169.55209704361224,
+          "R": 178.73293453684175,
+          "T": 177.4082000599429,
+          "frozen_T": 177.4082000599429,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 8.660133600002155,
+          "C_F_iga_seconds": 5.047029700013809,
+          "R_finalist_seconds": 5.303444099990884,
+          "R_shared_start_seconds": 5.232798399985768
+        },
+        "profile_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.30112497529288496,
+            0.309959130111911,
+            1.0
+          ],
+          "frozen": [
+            -1.0,
+            -0.30112497529288496,
+            0.309959130111911,
+            1.0
+          ],
+          "start_R": 210.50015602651146,
+          "start_T": 215.92523702523516,
+          "F": 164.90771390594907,
+          "R": 170.95845540962878,
+          "T": 170.5618366615817,
+          "frozen_T": 170.5618366615817,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 7.243641700013541,
+          "C_F_iga_seconds": 5.130906500009587,
+          "R_finalist_seconds": 5.347459400014486,
+          "R_shared_start_seconds": 5.248740600014571
+        }
+      },
+      "trajectory_changes": {
+        "profile": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        }
+      }
+    },
+    {
+      "name": "nominal_mass_1.05",
+      "methods": {
+        "base_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.05122682903683779,
+            0.49149355687201024,
+            0.30597260758280753
+          ],
+          "frozen": [
+            -1.0,
+            -0.05122682903683779,
+            0.49149355687201024,
+            0.30597260758280753
+          ],
+          "start_R": 202.4538555781,
+          "start_T": 207.41905386229035,
+          "F": 164.99213067763532,
+          "R": 161.1128201885206,
+          "T": 160.3746737391691,
+          "frozen_T": 160.3746737391691,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 7.541749500000151,
+          "C_F_iga_seconds": 5.463126500049839,
+          "R_finalist_seconds": 5.680004199995892,
+          "R_shared_start_seconds": 5.45992659998592
+        },
+        "base_kriging_target": {
+          "normalized": [
+            -1.0,
+            -0.17192799225449562,
+            -0.4191279672086239,
+            0.5682940632104874
+          ],
+          "frozen": [
+            -1.0,
+            -0.17192799225449562,
+            -0.4191279672086239,
+            0.5682940632104874
+          ],
+          "start_R": 202.4538555781,
+          "start_T": 207.41905386229035,
+          "F": 167.66490704048482,
+          "R": 161.75957829857524,
+          "T": 162.13140215771514,
+          "frozen_T": 162.13140215771514,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 9.810839600017061,
+          "C_F_iga_seconds": 5.343302199995378,
+          "R_finalist_seconds": 5.478660500026308,
+          "R_shared_start_seconds": 5.45992659998592
+        },
+        "profile_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.04182743763509928,
+            0.678478906732057,
+            0.64880619080923
+          ],
+          "frozen": [
+            -1.0,
+            -0.04182743763509928,
+            0.678478906732057,
+            0.64880619080923
+          ],
+          "start_R": 202.4538555781,
+          "start_T": 207.41905386229035,
+          "F": 160.5206507070277,
+          "R": 160.17222187892025,
+          "T": 160.22963503445712,
+          "frozen_T": 160.22963503445712,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 8.704658200003905,
+          "C_F_iga_seconds": 5.363695400039433,
+          "R_finalist_seconds": 5.604994199995417,
+          "R_shared_start_seconds": 5.468186100013554
+        }
+      },
+      "trajectory_changes": {
+        "profile": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        }
+      }
+    },
+    {
+      "name": "high_mass_0.95",
+      "methods": {
+        "base_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.37434312090035526,
+            -0.2363363055105322,
+            0.9526016176492905
+          ],
+          "frozen": [
+            -1.0,
+            -0.37434312090035526,
+            -0.2363363055105322,
+            0.9526016176492905
+          ],
+          "start_R": 263.1252153385721,
+          "start_T": 269.90661526176393,
+          "F": 212.97660156316172,
+          "R": 223.2046906931136,
+          "T": 225.67291597197203,
+          "frozen_T": 225.67291597197203,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.797852100018645,
+          "C_F_iga_seconds": 5.044740200013621,
+          "R_finalist_seconds": 5.273323699977482,
+          "R_shared_start_seconds": 5.232798399985768
+        },
+        "base_kriging_target": {
+          "normalized": [
+            -1.0,
+            -0.43630456551909447,
+            -0.5929834879934788,
+            0.128682192414999
+          ],
+          "frozen": [
+            -1.0,
+            -0.43630456551909447,
+            -0.5929834879934788,
+            0.128682192414999
+          ],
+          "start_R": 263.1252153385721,
+          "start_T": 269.90661526176393,
+          "F": 221.68479653911405,
+          "R": 233.88974729214164,
+          "T": 234.10202718381854,
+          "frozen_T": 234.10202718381854,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 7.797022000013385,
+          "C_F_iga_seconds": 5.043867200060049,
+          "R_finalist_seconds": 5.238268200017046,
+          "R_shared_start_seconds": 5.232798399985768
+        },
+        "profile_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.37434312090035526,
+            -0.2363363055105322,
+            0.9526016176492905
+          ],
+          "frozen": [
+            -1.0,
+            -0.37434312090035526,
+            -0.2363363055105322,
+            0.9526016176492905
+          ],
+          "start_R": 263.1252153385721,
+          "start_T": 269.90661526176393,
+          "F": 212.97660156316172,
+          "R": 223.2046906931136,
+          "T": 225.67291597197203,
+          "frozen_T": 225.67291597197203,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.8154536000220105,
+          "C_F_iga_seconds": 5.017533999984153,
+          "R_finalist_seconds": 5.229599000012968,
+          "R_shared_start_seconds": 5.248740600014571
+        }
+      },
+      "trajectory_changes": {
+        "profile": {
+          "coarse_changed": true,
+          "fine_changed": false,
+          "finalist_changed": false,
+          "first_change": "C"
+        }
+      }
+    },
+    {
+      "name": "high_mass_1.05",
+      "methods": {
+        "base_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.05122682903728373,
+            0.49149355687201185,
+            0.30597260758280753
+          ],
+          "frozen": [
+            -1.0,
+            -0.05122682903728373,
+            0.49149355687201185,
+            0.30597260758280753
+          ],
+          "start_R": 253.06735304917134,
+          "start_T": 259.2738295179705,
+          "F": 206.3552298778833,
+          "R": 201.521854093035,
+          "T": 200.61130114087933,
+          "frozen_T": 200.61130114087933,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 7.3634538000042085,
+          "C_F_iga_seconds": 5.39291670001694,
+          "R_finalist_seconds": 5.668144499999471,
+          "R_shared_start_seconds": 5.45992659998592
+        },
+        "base_kriging_target": {
+          "normalized": [
+            -1.0,
+            -0.17192799225449562,
+            -0.4191279672086239,
+            0.5682940632104874
+          ],
+          "frozen": [
+            -1.0,
+            -0.17192799225449562,
+            -0.4191279672086239,
+            0.5682940632104874
+          ],
+          "start_R": 253.06735304917134,
+          "start_T": 259.2738295179705,
+          "F": 209.71238329269607,
+          "R": 202.3198080548068,
+          "T": 202.78510790555137,
+          "frozen_T": 202.78510790555137,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 9.0355120000022,
+          "C_F_iga_seconds": 5.306228700035717,
+          "R_finalist_seconds": 5.478660500026308,
+          "R_shared_start_seconds": 5.45992659998592
+        },
+        "profile_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            0.018864874089691484,
+            0.7157854950702458,
+            0.9051436285481553
+          ],
+          "frozen": [
+            -1.0,
+            0.018864874089691484,
+            0.7157854950702458,
+            0.9051436285481553
+          ],
+          "start_R": 253.06735304917134,
+          "start_T": 259.2738295179705,
+          "F": 199.09359225430256,
+          "R": 199.78859558058605,
+          "T": 199.70256936637014,
+          "frozen_T": 199.70256936637014,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 8.894173199980287,
+          "C_F_iga_seconds": 5.309235600056127,
+          "R_finalist_seconds": 5.6239638999977615,
+          "R_shared_start_seconds": 5.468186100013554
+        }
+      },
+      "trajectory_changes": {
+        "profile": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        }
+      }
+    }
+  ],
+  "target_rank_fit": {
+    "base": [
+      {
+        "load_envelope": 0,
+        "verification_outputs": 8,
+        "held_region_max_rmse_mpa": 6.395196570130419,
+        "held_peak_order_errors": 72,
+        "held_peak_order_pairs": 915,
+        "median_omitted_geometry_count": 1.0
+      },
+      {
+        "load_envelope": 1,
+        "verification_outputs": 8,
+        "held_region_max_rmse_mpa": 6.731702671849266,
+        "held_peak_order_errors": 72,
+        "held_peak_order_pairs": 915,
+        "median_omitted_geometry_count": 1.0
+      },
+      {
+        "load_envelope": 2,
+        "verification_outputs": 8,
+        "held_region_max_rmse_mpa": 8.43244441410603,
+        "held_peak_order_errors": 74,
+        "held_peak_order_pairs": 923,
+        "median_omitted_geometry_count": 1.0
+      }
+    ],
+    "profile": [
+      {
+        "load_envelope": 0,
+        "verification_outputs": 8,
+        "profile_modes": 3,
+        "profile_observations": 17,
+        "profile_latent_outputs": 12,
+        "median_absolute_peak_remainder_mpa": 0.15000123745106464,
+        "held_region_max_rmse_mpa": 5.250625457193072,
+        "held_profile_rmse_mpa": 5.557649843778601,
+        "held_peak_order_errors": 49,
+        "held_peak_order_pairs": 915,
+        "median_omitted_geometry_count": 1.0
+      },
+      {
+        "load_envelope": 1,
+        "verification_outputs": 8,
+        "profile_modes": 3,
+        "profile_observations": 17,
+        "profile_latent_outputs": 12,
+        "median_absolute_peak_remainder_mpa": 0.15786975785633217,
+        "held_region_max_rmse_mpa": 5.5268779240789545,
+        "held_profile_rmse_mpa": 5.850103176570207,
+        "held_peak_order_errors": 49,
+        "held_peak_order_pairs": 915,
+        "median_omitted_geometry_count": 1.0
+      },
+      {
+        "load_envelope": 2,
+        "verification_outputs": 8,
+        "profile_modes": 3,
+        "profile_observations": 17,
+        "profile_latent_outputs": 12,
+        "median_absolute_peak_remainder_mpa": 0.19733931212996936,
+        "held_region_max_rmse_mpa": 6.912881161236921,
+        "held_profile_rmse_mpa": 7.333124806911896,
+        "held_peak_order_errors": 52,
+        "held_peak_order_pairs": 923,
+        "median_omitted_geometry_count": 1.0
+      }
+    ]
+  },
+  "unique_T_states": 15
+}

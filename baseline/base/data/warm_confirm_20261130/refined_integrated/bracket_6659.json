@@ -1,0 +1,1058 @@
+{
+  "case": "bracket",
+  "seed": 6659,
+  "coarse_archive_anchors": 24,
+  "unique_T_states": 26,
+  "tasks": [
+    {
+      "name": "light_mass_0.95",
+      "methods": {
+        "plain_kriging_target": {
+          "normalized": [
+            -0.9474277570843697,
+            -0.5037371292710304,
+            -1.0,
+            0.13382063247263432
+          ],
+          "frozen": [
+            -0.9474277570843697,
+            -0.5037371292710304,
+            -1.0,
+            0.13382063247263432
+          ],
+          "start_R": 199.97514822518588,
+          "start_T": 205.12914900413486,
+          "F": 175.0536745391298,
+          "R": 184.7492289839962,
+          "T": 186.23979462170783,
+          "frozen_T": 186.23979462170783,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 13.534897400008049,
+          "C_F_iga_seconds": 5.1167167000239715,
+          "R_finalist_seconds": 5.242534099990735,
+          "R_shared_start_seconds": 5.277317000000039
+        },
+        "plain_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.39596389967901635,
+            -0.592528630895447,
+            0.9925034377922302
+          ],
+          "frozen": [
+            -1.0,
+            -0.39596389967901635,
+            -0.592528630895447,
+            0.9925034377922302
+          ],
+          "start_R": 199.97514822518588,
+          "start_T": 205.12914900413486,
+          "F": 162.45567990588526,
+          "R": 172.7174780048249,
+          "T": 171.86157138144756,
+          "frozen_T": 171.86157138144756,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.758531500003301,
+          "C_F_iga_seconds": 5.084519299998647,
+          "R_finalist_seconds": 5.296648699993966,
+          "R_shared_start_seconds": 5.277317000000039
+        },
+        "conditioned_kriging_target": {
+          "normalized": [
+            -0.9168259819368788,
+            -0.3219307659112106,
+            1.0,
+            1.0
+          ],
+          "frozen": [
+            -0.9168259819368788,
+            -0.3219307659112106,
+            1.0,
+            1.0
+          ],
+          "start_R": 199.97514822518588,
+          "start_T": 205.12914900413486,
+          "F": 155.4319813258495,
+          "R": 164.72838046907316,
+          "T": 166.48620607994621,
+          "frozen_T": 166.48620607994621,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 14.758889800024917,
+          "C_F_iga_seconds": 5.119507699972019,
+          "R_finalist_seconds": 5.339495699998224,
+          "R_shared_start_seconds": 5.386162399983732
+        },
+        "conditioned_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.3692686317327723,
+            -0.7599999999828412,
+            0.9355055583742944
+          ],
+          "frozen": [
+            -1.0,
+            -0.3692686317327723,
+            -0.7599999999828412,
+            0.9355055583742944
+          ],
+          "start_R": 199.97514822518588,
+          "start_T": 205.12914900413486,
+          "F": 161.48874246726908,
+          "R": 169.89696734337767,
+          "T": 169.27613021121147,
+          "frozen_T": 169.27613021121147,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 7.153213599987794,
+          "C_F_iga_seconds": 5.195038900070358,
+          "R_finalist_seconds": 5.439637800009223,
+          "R_shared_start_seconds": 5.386162399983732
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "normalized": [
+            -0.9999999999951626,
+            -0.36418662599503066,
+            -0.7600000030307784,
+            1.0
+          ],
+          "frozen": [
+            -0.9999999999951626,
+            -0.36418662599503066,
+            -0.7600000030307784,
+            1.0
+          ],
+          "start_R": 199.97514822518588,
+          "start_T": 205.12914900413486,
+          "F": 160.83656892775778,
+          "R": 169.66863134529027,
+          "T": 168.5497096413622,
+          "frozen_T": 168.5497096413622,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.765093599999091,
+          "C_F_iga_seconds": 5.207363800058374,
+          "R_finalist_seconds": 5.328512299980503,
+          "R_shared_start_seconds": 5.386162399983732
+        }
+      },
+      "trajectory_changes": {
+        "conditioning_regional": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "conditioning_kriging": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "aggregation": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        }
+      },
+      "search_decisions": {
+        "conditioned_neural_regional_promotion_pool": {
+          "continuous_coarse": 5
+        },
+        "plain_neural_regional_promotion_pool": {
+          "continuous_coarse": 0
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "continuous_coarse": 4
+        }
+      }
+    },
+    {
+      "name": "light_mass_1.05",
+      "methods": {
+        "plain_kriging_target": {
+          "normalized": [
+            -0.9999999999999996,
+            -0.03702008502956483,
+            -0.570278472946507,
+            1.0
+          ],
+          "frozen": [
+            -0.9999999999999996,
+            -0.03702008502956483,
+            -0.570278472946507,
+            1.0
+          ],
+          "start_R": 192.33116279919497,
+          "start_T": 197.04810116917582,
+          "F": 151.7557843041669,
+          "R": 152.08759588873974,
+          "T": 152.19310166389442,
+          "frozen_T": 152.19310166389442,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 16.19754069999908,
+          "C_F_iga_seconds": 5.4388775000406895,
+          "R_finalist_seconds": 5.6311996000004,
+          "R_shared_start_seconds": 5.395000599994091
+        },
+        "plain_neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9999999999999988,
+            0.02136376126206529,
+            1.0,
+            0.8124239612370727
+          ],
+          "frozen": [
+            -0.9999999999999988,
+            0.02136376126206529,
+            1.0,
+            0.8124239612370727
+          ],
+          "start_R": 192.33116279919497,
+          "start_T": 197.04810116917582,
+          "F": 150.78985604797072,
+          "R": 151.68467491764414,
+          "T": 151.62334790713416,
+          "frozen_T": 151.62334790713416,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 7.344164500012994,
+          "C_F_iga_seconds": 5.368245199992089,
+          "R_finalist_seconds": 5.616802900010953,
+          "R_shared_start_seconds": 5.395000599994091
+        },
+        "conditioned_kriging_target": {
+          "normalized": [
+            -0.9556916300207376,
+            -0.14933204092085361,
+            -0.5622267331928015,
+            0.3941276501864195
+          ],
+          "frozen": [
+            -0.9556916300207376,
+            -0.14933204092085361,
+            -0.5622267331928015,
+            0.3941276501864195
+          ],
+          "start_R": 192.33116279919497,
+          "start_T": 197.04810116917582,
+          "F": 157.8927287356366,
+          "R": 153.3790612553297,
+          "T": 153.7444023246895,
+          "frozen_T": 153.7444023246895,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 14.488486899994314,
+          "C_F_iga_seconds": 5.301120699965395,
+          "R_finalist_seconds": 5.492940900003305,
+          "R_shared_start_seconds": 5.380684100004146
+        },
+        "conditioned_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.05181472339481116,
+            -0.12073497482948009,
+            0.7419627395328134
+          ],
+          "frozen": [
+            -1.0,
+            -0.05181472339481116,
+            -0.12073497482948009,
+            0.7419627395328134
+          ],
+          "start_R": 192.33116279919497,
+          "start_T": 197.04810116917582,
+          "F": 156.43758847332046,
+          "R": 152.93371370481978,
+          "T": 152.2971259372357,
+          "frozen_T": 152.2971259372357,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 6.973128599987831,
+          "C_F_iga_seconds": 5.30611219999264,
+          "R_finalist_seconds": 5.562668600003235,
+          "R_shared_start_seconds": 5.380684100004146
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.030986238604750527,
+            0.11304245407993438,
+            0.6800336235898593
+          ],
+          "frozen": [
+            -1.0,
+            -0.030986238604750527,
+            0.11304245407993438,
+            0.6800336235898593
+          ],
+          "start_R": 192.33116279919497,
+          "start_T": 197.04810116917582,
+          "F": 151.6285549081006,
+          "R": 152.1487293156214,
+          "T": 152.33956898407382,
+          "frozen_T": 152.33956898407382,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 7.354684499994619,
+          "C_F_iga_seconds": 5.354401399992639,
+          "R_finalist_seconds": 5.625011500000255,
+          "R_shared_start_seconds": 5.380684100004146
+        }
+      },
+      "trajectory_changes": {
+        "conditioning_regional": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "conditioning_kriging": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "aggregation": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "F"
+        }
+      },
+      "search_decisions": {
+        "conditioned_neural_regional_promotion_pool": {
+          "continuous_coarse": 0
+        },
+        "plain_neural_regional_promotion_pool": {
+          "continuous_coarse": 3
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "continuous_coarse": 2
+        }
+      }
+    },
+    {
+      "name": "nominal_mass_0.95",
+      "methods": {
+        "plain_kriging_target": {
+          "normalized": [
+            -0.9474277570843697,
+            -0.5037371292710304,
+            -1.0,
+            0.13382063247263432
+          ],
+          "frozen": [
+            -0.9474277570843697,
+            -0.5037371292710304,
+            -1.0,
+            0.13382063247263432
+          ],
+          "start_R": 210.50015602651146,
+          "start_T": 215.92523702523516,
+          "F": 184.2669900351437,
+          "R": 194.47287261473286,
+          "T": 196.04188907548192,
+          "frozen_T": 196.04188907548192,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 7.78199359998689,
+          "C_F_iga_seconds": 5.06723720006994,
+          "R_finalist_seconds": 5.242534099990735,
+          "R_shared_start_seconds": 5.277317000000039
+        },
+        "plain_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.39596389967901635,
+            -0.592528630895447,
+            0.9925034377922302
+          ],
+          "frozen": [
+            -1.0,
+            -0.39596389967901635,
+            -0.592528630895447,
+            0.9925034377922302
+          ],
+          "start_R": 210.50015602651146,
+          "start_T": 215.92523702523516,
+          "F": 171.0058757670021,
+          "R": 181.8076113724467,
+          "T": 180.906917243629,
+          "frozen_T": 180.906917243629,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.517218100023456,
+          "C_F_iga_seconds": 5.119343200029107,
+          "R_finalist_seconds": 5.296648699993966,
+          "R_shared_start_seconds": 5.277317000000039
+        },
+        "conditioned_kriging_target": {
+          "normalized": [
+            -0.9168259819368831,
+            -0.3219307659145581,
+            1.0,
+            1.0
+          ],
+          "frozen": [
+            -0.9168259819368831,
+            -0.3219307659145581,
+            1.0,
+            1.0
+          ],
+          "start_R": 210.50015602651146,
+          "start_T": 215.92523702523516,
+          "F": 163.61261192599966,
+          "R": 173.39800925601043,
+          "T": 175.24861694276814,
+          "frozen_T": 175.24861694276814,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 8.817196099989815,
+          "C_F_iga_seconds": 5.0506703999999445,
+          "R_finalist_seconds": 5.265190800011624,
+          "R_shared_start_seconds": 5.386162399983732
+        },
+        "conditioned_neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9999999999995512,
+            -0.3692686320283617,
+            -0.7600000001574361,
+            0.9355055548312937
+          ],
+          "frozen": [
+            -0.9999999999995512,
+            -0.3692686320283617,
+            -0.7600000001574361,
+            0.9355055548312937
+          ],
+          "start_R": 210.50015602651146,
+          "start_T": 215.92523702523516,
+          "F": 169.98815000578625,
+          "R": 178.83883696702136,
+          "T": 178.18540032702387,
+          "frozen_T": 178.18540032702387,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.648959100013599,
+          "C_F_iga_seconds": 5.049980500014499,
+          "R_finalist_seconds": 5.25792299999739,
+          "R_shared_start_seconds": 5.386162399983732
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "normalized": [
+            -0.9999999999993227,
+            -0.36418662548725167,
+            -0.7600000003647761,
+            1.0
+          ],
+          "frozen": [
+            -0.9999999999993227,
+            -0.36418662548725167,
+            -0.7600000003647761,
+            1.0
+          ],
+          "start_R": 210.50015602651146,
+          "start_T": 215.92523702523516,
+          "F": 169.30165143099336,
+          "R": 178.59840607623076,
+          "T": 177.4207470414501,
+          "frozen_T": 177.4207470414501,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.661611799994716,
+          "C_F_iga_seconds": 5.130552600021474,
+          "R_finalist_seconds": 5.300051900005201,
+          "R_shared_start_seconds": 5.386162399983732
+        }
+      },
+      "trajectory_changes": {
+        "conditioning_regional": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "conditioning_kriging": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "aggregation": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        }
+      },
+      "search_decisions": {
+        "conditioned_neural_regional_promotion_pool": {
+          "continuous_coarse": 5
+        },
+        "plain_neural_regional_promotion_pool": {
+          "continuous_coarse": 0
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "continuous_coarse": 4
+        }
+      }
+    },
+    {
+      "name": "nominal_mass_1.05",
+      "methods": {
+        "plain_kriging_target": {
+          "normalized": [
+            -1.0,
+            -0.03702095757586488,
+            -0.5702930756773336,
+            1.0
+          ],
+          "frozen": [
+            -1.0,
+            -0.03702095757586488,
+            -0.5702930756773336,
+            1.0
+          ],
+          "start_R": 202.4538555781,
+          "start_T": 207.41905386229035,
+          "F": 159.74297928385744,
+          "R": 160.09221731269767,
+          "T": 160.2032459798401,
+          "frozen_T": 160.2032459798401,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 10.145881599979475,
+          "C_F_iga_seconds": 5.414162800007034,
+          "R_finalist_seconds": 5.602710400009528,
+          "R_shared_start_seconds": 5.395000599994091
+        },
+        "plain_neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9999999999999991,
+            0.021363761279414136,
+            0.9999999999999998,
+            0.8124239612370747
+          ],
+          "frozen": [
+            -0.9999999999999991,
+            0.021363761279414136,
+            0.9999999999999998,
+            0.8124239612370747
+          ],
+          "start_R": 202.4538555781,
+          "start_T": 207.41905386229035,
+          "F": 158.7261642588008,
+          "R": 159.66807889272596,
+          "T": 159.60352408509883,
+          "frozen_T": 159.60352408509883,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 7.660893199994462,
+          "C_F_iga_seconds": 5.406959100015229,
+          "R_finalist_seconds": 5.574865599977784,
+          "R_shared_start_seconds": 5.395000599994091
+        },
+        "conditioned_kriging_target": {
+          "normalized": [
+            -0.9556916300207376,
+            -0.14933204092085361,
+            -0.5622267331928015,
+            0.3941276501864195
+          ],
+          "frozen": [
+            -0.9556916300207376,
+            -0.14933204092085361,
+            -0.5622267331928015,
+            0.3941276501864195
+          ],
+          "start_R": 202.4538555781,
+          "start_T": 207.41905386229035,
+          "F": 166.2028723533017,
+          "R": 161.45164342666286,
+          "T": 161.8362129733574,
+          "frozen_T": 161.8362129733574,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 9.188226300000679,
+          "C_F_iga_seconds": 5.385927300027106,
+          "R_finalist_seconds": 5.492940900003305,
+          "R_shared_start_seconds": 5.380684100004146
+        },
+        "conditioned_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.05181472339481116,
+            -0.12073497482948009,
+            0.7419627395328134
+          ],
+          "frozen": [
+            -1.0,
+            -0.05181472339481116,
+            -0.12073497482948009,
+            0.7419627395328134
+          ],
+          "start_R": 202.4538555781,
+          "start_T": 207.41905386229035,
+          "F": 164.67114576138994,
+          "R": 160.98285653138922,
+          "T": 160.31276414445864,
+          "frozen_T": 160.31276414445864,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 7.209123000007821,
+          "C_F_iga_seconds": 5.447662800026592,
+          "R_finalist_seconds": 5.562668600003235,
+          "R_shared_start_seconds": 5.380684100004146
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.038547499336493506,
+            0.353042454079915,
+            0.6103203853766931
+          ],
+          "frozen": [
+            -1.0,
+            -0.038547499336493506,
+            0.353042454079915,
+            0.6103203853766931
+          ],
+          "start_R": 202.4538555781,
+          "start_T": 207.41905386229035,
+          "F": 159.87641813851593,
+          "R": 160.17183806595568,
+          "T": 160.27474159833127,
+          "frozen_T": 160.27474159833127,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 7.327624300000025,
+          "C_F_iga_seconds": 5.394811500009382,
+          "R_finalist_seconds": 5.615074200002709,
+          "R_shared_start_seconds": 5.380684100004146
+        }
+      },
+      "trajectory_changes": {
+        "conditioning_regional": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "conditioning_kriging": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "aggregation": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "F"
+        }
+      },
+      "search_decisions": {
+        "conditioned_neural_regional_promotion_pool": {
+          "continuous_coarse": 0
+        },
+        "plain_neural_regional_promotion_pool": {
+          "continuous_coarse": 3
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "continuous_coarse": 1
+        }
+      }
+    },
+    {
+      "name": "high_mass_0.95",
+      "methods": {
+        "plain_kriging_target": {
+          "normalized": [
+            -1.0,
+            -0.27096832629700257,
+            0.9486119714383754,
+            1.0
+          ],
+          "frozen": [
+            -1.0,
+            -0.27096832629700257,
+            0.9486119714383754,
+            1.0
+          ],
+          "start_R": 263.1252153385721,
+          "start_T": 269.90661526176393,
+          "F": 202.43783906354923,
+          "R": 208.21730133083736,
+          "T": 209.16336999615024,
+          "frozen_T": 209.16336999615024,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 9.212972399982391,
+          "C_F_iga_seconds": 5.069814400019823,
+          "R_finalist_seconds": 5.308432799996808,
+          "R_shared_start_seconds": 5.277317000000039
+        },
+        "plain_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.39596389967901635,
+            -0.592528630895447,
+            0.9925034377922302
+          ],
+          "frozen": [
+            -1.0,
+            -0.39596389967901635,
+            -0.592528630895447,
+            0.9925034377922302
+          ],
+          "start_R": 263.1252153385721,
+          "start_T": 269.90661526176393,
+          "F": 213.75738356875297,
+          "R": 227.2596123111919,
+          "T": 226.13365103515946,
+          "frozen_T": 226.13365103515946,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.335727199999383,
+          "C_F_iga_seconds": 5.116232300031697,
+          "R_finalist_seconds": 5.296648699993966,
+          "R_shared_start_seconds": 5.277317000000039
+        },
+        "conditioned_kriging_target": {
+          "normalized": [
+            -0.9168259819368809,
+            -0.3219307660054462,
+            1.0,
+            1.0
+          ],
+          "frozen": [
+            -0.9168259819368809,
+            -0.3219307660054462,
+            1.0,
+            1.0
+          ],
+          "start_R": 263.1252153385721,
+          "start_T": 269.90661526176393,
+          "F": 204.63578810926495,
+          "R": 216.7476194099722,
+          "T": 219.06077911502683,
+          "frozen_T": 219.06077911502683,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 9.510249000013573,
+          "C_F_iga_seconds": 5.068991900043329,
+          "R_finalist_seconds": 5.340914400003385,
+          "R_shared_start_seconds": 5.386162399983732
+        },
+        "conditioned_neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9999999999999484,
+            -0.37280106517487194,
+            -0.760000000003526,
+            0.8908931734656798
+          ],
+          "frozen": [
+            -0.9999999999999484,
+            -0.37280106517487194,
+            -0.760000000003526,
+            0.8908931734656798
+          ],
+          "start_R": 263.1252153385721,
+          "start_T": 269.90661526176393,
+          "F": 212.871115963508,
+          "R": 223.39569977921795,
+          "T": 224.84049741796196,
+          "frozen_T": 224.84049741796196,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.615300899982685,
+          "C_F_iga_seconds": 5.043798899976537,
+          "R_finalist_seconds": 5.285184500011383,
+          "R_shared_start_seconds": 5.386162399983732
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "normalized": [
+            -0.9999999999999999,
+            -0.38105413197798904,
+            -0.9999999999999982,
+            0.9999999999999999
+          ],
+          "frozen": [
+            -0.9999999999999999,
+            -0.38105413197798904,
+            -0.9999999999999982,
+            0.9999999999999999
+          ],
+          "start_R": 263.1252153385721,
+          "start_T": 269.90661526176393,
+          "F": 213.2540876345147,
+          "R": 222.16993395371256,
+          "T": 227.647195391768,
+          "frozen_T": 227.647195391768,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 6.553605199995218,
+          "C_F_iga_seconds": 5.104304400068941,
+          "R_finalist_seconds": 5.291954899992561,
+          "R_shared_start_seconds": 5.386162399983732
+        }
+      },
+      "trajectory_changes": {
+        "conditioning_regional": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "conditioning_kriging": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "aggregation": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        }
+      },
+      "search_decisions": {
+        "conditioned_neural_regional_promotion_pool": {
+          "continuous_coarse": 5
+        },
+        "plain_neural_regional_promotion_pool": {
+          "continuous_coarse": 0
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "continuous_coarse": 3
+        }
+      }
+    },
+    {
+      "name": "high_mass_1.05",
+      "methods": {
+        "plain_kriging_target": {
+          "normalized": [
+            -1.0,
+            -0.09259042599784854,
+            -0.8379874106504497,
+            0.591529535055409
+          ],
+          "frozen": [
+            -1.0,
+            -0.09259042599784854,
+            -0.8379874106504497,
+            0.591529535055409
+          ],
+          "start_R": 253.06735304917134,
+          "start_T": 259.2738295179705,
+          "F": 203.86470680516476,
+          "R": 201.83593472582245,
+          "T": 201.51398051627376,
+          "frozen_T": 201.51398051627376,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 9.732059200003278,
+          "C_F_iga_seconds": 5.406019199959701,
+          "R_finalist_seconds": 5.600601699989056,
+          "R_shared_start_seconds": 5.395000599994091
+        },
+        "plain_neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9999999999999875,
+            -0.01439948266732404,
+            0.6946154093742345,
+            0.5812077591650496
+          ],
+          "frozen": [
+            -0.9999999999999875,
+            -0.01439948266732404,
+            0.6946154093742345,
+            0.5812077591650496
+          ],
+          "start_R": 253.06735304917134,
+          "start_T": 259.2738295179705,
+          "F": 206.18338982860962,
+          "R": 200.2698851358971,
+          "T": 200.918678013657,
+          "frozen_T": 200.918678013657,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 7.435814800002845,
+          "C_F_iga_seconds": 5.445990400010487,
+          "R_finalist_seconds": 5.751780799997505,
+          "R_shared_start_seconds": 5.395000599994091
+        },
+        "conditioned_kriging_target": {
+          "normalized": [
+            -0.9999999999999996,
+            -0.08526754349808191,
+            -0.45393164368138633,
+            0.43324547842392247
+          ],
+          "frozen": [
+            -0.9999999999999996,
+            -0.08526754349808191,
+            -0.45393164368138633,
+            0.43324547842392247
+          ],
+          "start_R": 253.06735304917134,
+          "start_T": 259.2738295179705,
+          "F": 206.2259270592195,
+          "R": 201.73638250000346,
+          "T": 200.96199676670975,
+          "frozen_T": 200.96199676670975,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 9.74405179999303,
+          "C_F_iga_seconds": 5.3451634000230115,
+          "R_finalist_seconds": 5.631146300002001,
+          "R_shared_start_seconds": 5.380684100004146
+        },
+        "conditioned_neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.05181472339481116,
+            -0.12073497482948009,
+            0.7419627395328134
+          ],
+          "frozen": [
+            -1.0,
+            -0.05181472339481116,
+            -0.12073497482948009,
+            0.7419627395328134
+          ],
+          "start_R": 253.06735304917134,
+          "start_T": 259.2738295179705,
+          "F": 205.9543874935318,
+          "R": 201.3596203655666,
+          "T": 200.5340776604627,
+          "frozen_T": 200.5340776604627,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 6.7850131999875885,
+          "C_F_iga_seconds": 5.354805900045903,
+          "R_finalist_seconds": 5.562668600003235,
+          "R_shared_start_seconds": 5.380684100004146
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "normalized": [
+            -0.9999999999999999,
+            -0.042957084266001457,
+            0.24080934420229377,
+            0.49876316069715726
+          ],
+          "frozen": [
+            -0.9999999999999999,
+            -0.042957084266001457,
+            0.24080934420229377,
+            0.49876316069715726
+          ],
+          "start_R": 253.06735304917134,
+          "start_T": 259.2738295179705,
+          "F": 201.81707004150005,
+          "R": 200.39016349559742,
+          "T": 200.46398234727903,
+          "frozen_T": 200.46398234727903,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 7.284670299995923,
+          "C_F_iga_seconds": 5.358240800007479,
+          "R_finalist_seconds": 5.675057799991919,
+          "R_shared_start_seconds": 5.380684100004146
+        }
+      },
+      "trajectory_changes": {
+        "conditioning_regional": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "conditioning_kriging": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        },
+        "aggregation": {
+          "coarse_changed": true,
+          "fine_changed": true,
+          "finalist_changed": true,
+          "first_change": "C"
+        }
+      },
+      "search_decisions": {
+        "conditioned_neural_regional_promotion_pool": {
+          "continuous_coarse": 0
+        },
+        "plain_neural_regional_promotion_pool": {
+          "continuous_coarse": 3
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "continuous_coarse": 5
+        }
+      }
+    }
+  ],
+  "target_rank_fit": {
+    "neural_regional_promotion_pool": [
+      {
+        "load_envelope": 0,
+        "verification_outputs": 8,
+        "held_region_max_rmse_mpa": 6.039565741631073,
+        "held_peak_order_errors": 61,
+        "held_peak_order_pairs": 915,
+        "median_omitted_geometry_count": 1.0
+      },
+      {
+        "load_envelope": 1,
+        "verification_outputs": 8,
+        "held_region_max_rmse_mpa": 6.357363243525027,
+        "held_peak_order_errors": 61,
+        "held_peak_order_pairs": 915,
+        "median_omitted_geometry_count": 1.0
+      },
+      {
+        "load_envelope": 2,
+        "verification_outputs": 8,
+        "held_region_max_rmse_mpa": 7.948173662649287,
+        "held_peak_order_errors": 65,
+        "held_peak_order_pairs": 923,
+        "median_omitted_geometry_count": 1.0
+      }
+    ],
+    "neural_aggregate_promotion_pool": [
+      {
+        "load_envelope": 0,
+        "verification_outputs": 1,
+        "held_region_max_rmse_mpa": 8.873542511007546,
+        "held_peak_order_errors": 74,
+        "held_peak_order_pairs": 915,
+        "median_omitted_geometry_count": 1.0
+      },
+      {
+        "load_envelope": 1,
+        "verification_outputs": 1,
+        "held_region_max_rmse_mpa": 9.340207992535593,
+        "held_peak_order_errors": 74,
+        "held_peak_order_pairs": 915,
+        "median_omitted_geometry_count": 1.0
+      },
+      {
+        "load_envelope": 2,
+        "verification_outputs": 1,
+        "held_region_max_rmse_mpa": 11.67080748776292,
+        "held_peak_order_errors": 78,
+        "held_peak_order_pairs": 923,
+        "median_omitted_geometry_count": 1.0
+      }
+    ]
+  }
+}

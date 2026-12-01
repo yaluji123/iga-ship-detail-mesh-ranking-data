@@ -1,0 +1,162 @@
+{
+  "choices_sha256": "3241799877ce9354f55c71e0656ee99849c8ef58d55b5e7a2b93f6b97835e48d",
+  "selecting_new_candidates_per_arm": 4,
+  "common_coarse_per_group": 4,
+  "physical_unique_selected_candidates": 7,
+  "shared_start_peaks_mpa": {
+    "F": 101.55312998355114,
+    "R": 108.17111608158642,
+    "V": 110.3480583744422
+  },
+  "logical_budget_per_group_and_arm": {
+    "C": 4,
+    "F": 1,
+    "R": 1,
+    "independent_V": 1
+  },
+  "physical_field_files_sha256": {
+    "C_1_1.npz": "ee6030300aa820538f73507dea00c0df311f58fe0dba493cb50dfe64cfd12673",
+    "C_1_2.npz": "9f964d5d0d696325f0f932e0a5f4e75537c82ce71d50278abd3af314ef32755c",
+    "C_1_3.npz": "156d6d46308714f882a03d68f5277a91c7069cd9d8542ce7f1341f7fe363b771",
+    "C_1_4.npz": "08115bf11b687b0924fcba8af972799266760369bf4d2ec7be57ed88a52867c3",
+    "C_2_1.npz": "703255d5249b27b4c3bdd8f73c5e8e00ed871d1daed6be4717e6bdbe196037b2",
+    "C_2_2.npz": "a00b76b0679e294ecdf8e2061a3bcb76f6391b3bca169d1f837f1faa5be07878",
+    "C_2_3.npz": "5e458e9494d990c5b400e8e992352c8870c726c9b892a1bb4f2d8fa38e7a9a63",
+    "C_2_4.npz": "41d0a96a73f7f4c9f0594603fa6a6ebd0865f3b2a36f769a9a46bca13c89d110",
+    "C_3_1.npz": "78da3e47d45347a8ca266f539b45733634983ef99bb4fa10f27b14fdb1a77130",
+    "C_3_2.npz": "c78a0295efa17c207afe41625d6e2ab679d12a5b16deff6d17ce7cbfa5de1a79",
+    "C_3_3.npz": "e3c4363d389ba84253f88dca623418a443bf935cd04a80edbfac9394a67a0bc7",
+    "C_3_4.npz": "08635174ecba55e13fb3247718da12880a5dbf8a7ba064b5c57d7292eb8e8be0",
+    "C_4_1.npz": "ba10bc4dc790efa32f5c88500cf46512add4225a6207d9cd75ab55cbc7a9aafb",
+    "C_4_2.npz": "e03c3ec5b533254f5d61d110bc7f2f5d01953ec665996d2d7b4fb064a59de570",
+    "C_4_3.npz": "d33886de6866eb09a2e7f1a2d3781236dbebb63a9161b1686434e619fe95a1d9",
+    "C_4_4.npz": "bd01552699ee9429bc1f545c42e995382ed82aac82d8498707824bb3ace27c87",
+    "C_start.npz": "fb32dc78c5bb75a424f9d10fac65bcc714e610a3d56359d06d365e3369fa21fb",
+    "F_1_1.npz": "64cc5ab7d2a975e3b0c2fad9c011ed55c98f35018e322bf746cbdda263e8285f",
+    "F_1_2.npz": "102eea0b6f27abcfee56257c5469533810eda4806c35cee16917f7592ba4cbd9",
+    "F_2_1.npz": "ca270834570633186edf783e151a15566a1bc46d486d444065bc91c30d02ba50",
+    "F_2_2.npz": "ad3578f70a212de68877e860530529b48254c5aa53d048e492319e0e4f80304a",
+    "F_3_1.npz": "a941bc37fbc69ad3fb35d3192c42867dc4f8b6e2b834308ea696bbc9478b07f4",
+    "F_3_3.npz": "cdc2acace1f039c44b444da62465886cc63036b5040e27c3e7571d4beb4843f1",
+    "F_4_1.npz": "38ce5dbcae88041e30bf94f1a707a23645a179a67475968f05937167cc88a878",
+    "F_start.npz": "de05423a94c42d876334474dfa73e49e1bc5af2571a585f30ef87472593463fb",
+    "R_1_1.npz": "832740e41bef4f7c3c5efb3ba0ee8e55f698d8e4ad441efa6579ef71e87a33db",
+    "R_1_2.npz": "3667aca2298609645e2f9c2e01d092d48aed4535f923db09ac521c06bfd54a4c",
+    "R_2_1.npz": "39899c98b303970e36772e4b55a8161b005356baf704ad5e5ed6d80f9710d778",
+    "R_2_2.npz": "2b31d4769fee2f7650b5de7e5412bbd3273538d5ad77d0300ea50b90fe6214fb",
+    "R_3_1.npz": "ace004bc8d7dcda25b1256a080e1c66591bfa60d2c78cf4e47bec0a031f2530b",
+    "R_3_3.npz": "16dfbc8eb9f9f9e8e036133c5c56bfd3b64466ec0a860ae92ec7714a52239799",
+    "R_4_1.npz": "e4f873ef338ed30621a1f1f807da3599e18a1b9a165434379afe4c726113db61",
+    "R_start.npz": "026cf54884900d7efbd00c69d271183b59f0b1a9ebf62116f09ce28f35487cc4",
+    "V_1_1.npz": "1a328fb0f8c2ad58d1836834ed56d5fef262a0926e350e96b1257b5df41084d6",
+    "V_1_2.npz": "9b47ef59609ea5ae5d886962f6377c3b39911fb1aa560bcf29d9e11b2ce3483d",
+    "V_2_1.npz": "7b352c64dd3ea0ade9b105993b84995006c803ef9dda6b9b497c7e2c32026018",
+    "V_2_2.npz": "33c23cd2f928a01410e4882d1558c0746c7fffd32bfa36b273d1e13bdb5de8d5",
+    "V_3_1.npz": "d74ad82fe0299c792debc7e50267a90cc4005d18782e2290ca600875c5abc62b",
+    "V_3_3.npz": "e3c25bbc347a022023285514c3f50255e76195714706d267e0223c5853bacc00",
+    "V_4_1.npz": "0e4e2f91a5489da71f5bddf758ab53b571ba0a2335e484f288c156515d9ee838",
+    "V_start.npz": "064f72395f2bbf748a248d2bb78c49d7d522b6be2dd2c28bbf0ca829588cab32"
+  },
+  "pool_rows": [
+    {
+      "group": 1,
+      "measured_coarse": {
+        "selected": "1_2",
+        "returned": "1_2",
+        "candidate_peaks_mpa": {
+          "F": 100.31514062020393,
+          "R": 100.48421262995885,
+          "V": 101.33819958498071
+        },
+        "returned_7mm_peak_mpa": 101.33819958498071
+      },
+      "kernel_regional": {
+        "selected": "1_1",
+        "returned": "1_1",
+        "candidate_peaks_mpa": {
+          "F": 102.56548738947853,
+          "R": 98.52393361840595,
+          "V": 98.28304110346619
+        },
+        "returned_7mm_peak_mpa": 98.28304110346619
+      },
+      "kernel_regional_minus_measured_coarse_7mm_mpa": -3.0551584815145247,
+      "candidate_delta_7mm_before_gate_mpa": -3.0551584815145247
+    },
+    {
+      "group": 2,
+      "measured_coarse": {
+        "selected": "2_2",
+        "returned": "2_2",
+        "candidate_peaks_mpa": {
+          "F": 100.14087965062431,
+          "R": 101.62131025923019,
+          "V": 103.35216677698868
+        },
+        "returned_7mm_peak_mpa": 103.35216677698868
+      },
+      "kernel_regional": {
+        "selected": "2_1",
+        "returned": "2_1",
+        "candidate_peaks_mpa": {
+          "F": 100.45060203337364,
+          "R": 98.59651425642677,
+          "V": 98.03321823620385
+        },
+        "returned_7mm_peak_mpa": 98.03321823620385
+      },
+      "kernel_regional_minus_measured_coarse_7mm_mpa": -5.318948540784831,
+      "candidate_delta_7mm_before_gate_mpa": -5.318948540784831
+    },
+    {
+      "group": 3,
+      "measured_coarse": {
+        "selected": "3_3",
+        "returned": "start",
+        "candidate_peaks_mpa": {
+          "F": 105.30062560080356,
+          "R": 112.21507106718471,
+          "V": 112.71915291241677
+        },
+        "returned_7mm_peak_mpa": 110.3480583744422
+      },
+      "kernel_regional": {
+        "selected": "3_1",
+        "returned": "3_1",
+        "candidate_peaks_mpa": {
+          "F": 100.4635143934988,
+          "R": 98.7215740310776,
+          "V": 98.14021602019594
+        },
+        "returned_7mm_peak_mpa": 98.14021602019594
+      },
+      "kernel_regional_minus_measured_coarse_7mm_mpa": -12.207842354246267,
+      "candidate_delta_7mm_before_gate_mpa": -14.578936892220838
+    },
+    {
+      "group": 4,
+      "measured_coarse": {
+        "selected": "4_1",
+        "returned": "4_1",
+        "candidate_peaks_mpa": {
+          "F": 101.9291254429007,
+          "R": 98.02271894340043,
+          "V": 100.40204505838686
+        },
+        "returned_7mm_peak_mpa": 100.40204505838686
+      },
+      "kernel_regional": {
+        "selected": "4_1",
+        "returned": "4_1",
+        "candidate_peaks_mpa": {
+          "F": 101.9291254429007,
+          "R": 98.02271894340043,
+          "V": 100.40204505838686
+        },
+        "returned_7mm_peak_mpa": 100.40204505838686
+      },
+      "kernel_regional_minus_measured_coarse_7mm_mpa": 0.0,
+      "candidate_delta_7mm_before_gate_mpa": 0.0
+    }
+  ]
+}

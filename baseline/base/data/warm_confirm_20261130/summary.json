@@ -1,0 +1,1152 @@
+{
+  "seeds": [
+    6659,
+    6833,
+    7043
+  ],
+  "searches": 180,
+  "C_calls": 1080,
+  "F_calls": 720,
+  "R_finalist_calls": 180,
+  "cases": {
+    "bracket": {
+      "verification_spacing_mm": 9.0,
+      "independent_spacing_mm": 8.0,
+      "contrasts": {
+        "conditioned_neural_regional_promotion_pool_vs_plain_kriging_target": {
+          "R": {
+            "n": 18,
+            "wins": 9,
+            "losses": 9,
+            "ties": 0,
+            "win_at_least_1_mpa": 5,
+            "loss_at_least_1_mpa": 3,
+            "median_mpa": -0.027884939649069906,
+            "mean_mpa": -1.2806624806017892,
+            "range_mpa": [
+              -15.6340356477115,
+              15.178398448380591
+            ],
+            "seed_medians_mpa": {
+              "6659": 0.18490172791209147,
+              "6833": -0.2382303604179299,
+              "7043": 0.3833016850660016
+            }
+          },
+          "T": {
+            "n": 18,
+            "wins": 9,
+            "losses": 9,
+            "ties": 0,
+            "win_at_least_1_mpa": 6,
+            "loss_at_least_1_mpa": 4,
+            "median_mpa": 0.004497511135539867,
+            "mean_mpa": -1.8344688081743499,
+            "range_mpa": [
+              -17.856488748458048,
+              15.677127421811718
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.4379392912348834,
+              "6833": -0.14589718565582643,
+              "7043": 0.3192668195289201
+            }
+          },
+          "distinct_shape_pairs": 17,
+          "distinct_shape_pair_median_mpa": 0.10402427334128106,
+          "order_reversals": 4,
+          "verification_to_independent_difference_mpa": {
+            "n": 18,
+            "wins": 11,
+            "losses": 7,
+            "ties": 0,
+            "win_at_least_1_mpa": 4,
+            "loss_at_least_1_mpa": 1,
+            "median_mpa": -0.31195328970595426,
+            "mean_mpa": -0.5538063275725607,
+            "range_mpa": [
+              -3.0705653241914206,
+              1.0236098351103067
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.7616072984058775,
+              "6833": 0.06571685101057767,
+              "7043": 0.0351568941484004
+            }
+          }
+        },
+        "conditioned_neural_regional_promotion_pool_vs_conditioned_kriging_target": {
+          "R": {
+            "n": 18,
+            "wins": 9,
+            "losses": 9,
+            "ties": 0,
+            "win_at_least_1_mpa": 5,
+            "loss_at_least_1_mpa": 4,
+            "median_mpa": -0.07425816534011176,
+            "mean_mpa": -0.3475271860260831,
+            "range_mpa": [
+              -9.85533809300955,
+              6.648080369245747
+            ],
+            "seed_medians_mpa": {
+              "6659": 2.395912369933825,
+              "6833": 0.43016271346165524,
+              "7043": -2.3548702438487794
+            }
+          },
+          "T": {
+            "n": 18,
+            "wins": 9,
+            "losses": 9,
+            "ties": 0,
+            "win_at_least_1_mpa": 8,
+            "loss_at_least_1_mpa": 3,
+            "median_mpa": -0.2089475476455931,
+            "mean_mpa": -1.3289493591963593,
+            "range_mpa": [
+              -13.915726098962182,
+              5.779718302935123
+            ],
+            "seed_medians_mpa": {
+              "6659": 1.1810025125091101,
+              "6833": 0.29552590042524685,
+              "7043": -4.545094982771346
+            }
+          },
+          "distinct_shape_pairs": 16,
+          "distinct_shape_pair_median_mpa": -0.2089475476455931,
+          "order_reversals": 4,
+          "verification_to_independent_difference_mpa": {
+            "n": 18,
+            "wins": 10,
+            "losses": 8,
+            "ties": 0,
+            "win_at_least_1_mpa": 7,
+            "loss_at_least_1_mpa": 1,
+            "median_mpa": -0.1282414037918329,
+            "mean_mpa": -0.9814221731702761,
+            "range_mpa": [
+              -5.403844100764758,
+              1.3492694614595848
+            ],
+            "seed_medians_mpa": {
+              "6659": -1.028295385284494,
+              "6833": 0.22064230633556292,
+              "7043": -0.05305413563858963
+            }
+          }
+        },
+        "conditioned_neural_regional_promotion_pool_vs_plain_neural_regional_promotion_pool": {
+          "R": {
+            "n": 18,
+            "wins": 10,
+            "losses": 8,
+            "ties": 0,
+            "win_at_least_1_mpa": 9,
+            "loss_at_least_1_mpa": 3,
+            "median_mpa": -1.8314300629133413,
+            "mean_mpa": -2.6832652097197447,
+            "range_mpa": [
+              -11.636488155076734,
+              1.3147776386632586
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.8653877158888719,
+              "6833": -1.9143698892608967,
+              "7043": -2.6462616567004034
+            }
+          },
+          "T": {
+            "n": 18,
+            "wins": 10,
+            "losses": 8,
+            "ties": 0,
+            "win_at_least_1_mpa": 8,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.4732885713572159,
+            "mean_mpa": -2.6571378481698593,
+            "range_mpa": [
+              -11.946214748988325,
+              0.8538352046440423
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.8388769851958955,
+              "6833": -0.1704358216467483,
+              "7043": -3.6949556661837306
+            }
+          },
+          "distinct_shape_pairs": 16,
+          "distinct_shape_pair_median_mpa": -0.4732885713572159,
+          "order_reversals": 2,
+          "verification_to_independent_difference_mpa": {
+            "n": 18,
+            "wins": 6,
+            "losses": 12,
+            "ties": 0,
+            "win_at_least_1_mpa": 4,
+            "loss_at_least_1_mpa": 4,
+            "median_mpa": 0.19334393383050497,
+            "mean_mpa": 0.026127361549885424,
+            "range_mpa": [
+              -4.948311855968882,
+              4.401599667221319
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.17009563293147778,
+              "6833": 1.1129685599570536,
+              "7043": -1.4528723287990033
+            }
+          }
+        },
+        "conditioned_neural_regional_promotion_pool_vs_conditioned_neural_aggregate_promotion_pool": {
+          "R": {
+            "n": 18,
+            "wins": 8,
+            "losses": 10,
+            "ties": 0,
+            "win_at_least_1_mpa": 6,
+            "loss_at_least_1_mpa": 2,
+            "median_mpa": 0.14894212837093335,
+            "mean_mpa": -1.0849842710148545,
+            "range_mpa": [
+              -8.000144384641999,
+              1.2485964439180748
+            ],
+            "seed_medians_mpa": {
+              "6659": 0.7980014273159526,
+              "6833": -0.2681239652877423,
+              "7043": -2.5933336585154336
+            }
+          },
+          "T": {
+            "n": 18,
+            "wins": 9,
+            "losses": 9,
+            "ties": 0,
+            "win_at_least_1_mpa": 7,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.002210250355375365,
+            "mean_mpa": -1.3297061201812852,
+            "range_mpa": [
+              -7.165168153981199,
+              0.7978089539836333
+            ],
+            "seed_medians_mpa": {
+              "6659": 0.05405892965552539,
+              "6833": -1.0458201290822444,
+              "7043": -1.6053113268310142
+            }
+          },
+          "distinct_shape_pairs": 17,
+          "distinct_shape_pair_median_mpa": -0.04244304683811606,
+          "order_reversals": 5,
+          "verification_to_independent_difference_mpa": {
+            "n": 18,
+            "wins": 7,
+            "losses": 11,
+            "ties": 0,
+            "win_at_least_1_mpa": 2,
+            "loss_at_least_1_mpa": 3,
+            "median_mpa": 0.19196564262119864,
+            "mean_mpa": -0.2447218491664308,
+            "range_mpa": [
+              -4.032463799311444,
+              1.072453042760202
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.800211677671328,
+              "6833": -0.23878254690784217,
+              "7043": 0.6806530602025731
+            }
+          }
+        },
+        "conditioned_kriging_target_vs_plain_kriging_target": {
+          "R": {
+            "n": 18,
+            "wins": 7,
+            "losses": 11,
+            "ties": 0,
+            "win_at_least_1_mpa": 5,
+            "loss_at_least_1_mpa": 10,
+            "median_mpa": 1.1454463675676294,
+            "mean_mpa": -0.9331352945757061,
+            "range_mpa": [
+              -21.07486335872244,
+              9.880626925796065
+            ],
+            "seed_medians_mpa": {
+              "6659": 0.5959565703854821,
+              "6833": 0.23587093877823406,
+              "7043": 4.660544910253606
+            }
+          },
+          "T": {
+            "n": 18,
+            "wins": 5,
+            "losses": 13,
+            "ties": 0,
+            "win_at_least_1_mpa": 4,
+            "loss_at_least_1_mpa": 7,
+            "median_mpa": 0.7443489983179177,
+            "mean_mpa": -0.5055194489779906,
+            "range_mpa": [
+              -20.79327213271378,
+              13.82069684789198
+            ],
+            "seed_medians_mpa": {
+              "6659": 0.49965845561553124,
+              "6833": 0.09497190710895609,
+              "7043": 2.993520814771003
+            }
+          },
+          "distinct_shape_pairs": 17,
+          "distinct_shape_pair_median_mpa": 0.7947153140701175,
+          "order_reversals": 2,
+          "verification_to_independent_difference_mpa": {
+            "n": 18,
+            "wins": 8,
+            "losses": 10,
+            "ties": 0,
+            "win_at_least_1_mpa": 3,
+            "loss_at_least_1_mpa": 4,
+            "median_mpa": 0.1893033509324482,
+            "mean_mpa": 0.4276158455977155,
+            "range_mpa": [
+              -2.8652394884179273,
+              6.427453935875064
+            ],
+            "seed_medians_mpa": {
+              "6659": 0.2704004263567725,
+              "6833": -0.5140455389271636,
+              "7043": -0.2466378379487395
+            }
+          }
+        }
+      },
+      "methods": {
+        "plain_kriging_target": {
+          "retained_start": 0,
+          "stress_below_independent_start": 18,
+          "median_stress_reduction_mpa": 46.19585779271199,
+          "median_search_seconds": 10.419430349982576,
+          "median_C_F_iga_seconds": 5.2333453499595635,
+          "median_R_finalist_seconds": 5.4999931499914965
+        },
+        "plain_neural_regional_promotion_pool": {
+          "retained_start": 0,
+          "stress_below_independent_start": 18,
+          "median_stress_reduction_mpa": 45.127255904925875,
+          "median_search_seconds": 7.342900150004425,
+          "median_C_F_iga_seconds": 5.2368789500324056,
+          "median_R_finalist_seconds": 5.49097709999478
+        },
+        "conditioned_kriging_target": {
+          "retained_start": 0,
+          "stress_below_independent_start": 18,
+          "median_stress_reduction_mpa": 45.20986808701069,
+          "median_search_seconds": 9.438956950019929,
+          "median_C_F_iga_seconds": 5.230992250013514,
+          "median_R_finalist_seconds": 5.416955149994465
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "retained_start": 0,
+          "stress_below_independent_start": 18,
+          "median_stress_reduction_mpa": 44.78473266519906,
+          "median_search_seconds": 6.844475449994206,
+          "median_C_F_iga_seconds": 5.239997150027193,
+          "median_R_finalist_seconds": 5.427370899997186
+        },
+        "conditioned_neural_regional_promotion_pool": {
+          "retained_start": 0,
+          "stress_below_independent_start": 18,
+          "median_stress_reduction_mpa": 45.83335702037989,
+          "median_search_seconds": 7.124893049985985,
+          "median_C_F_iga_seconds": 5.244474850042025,
+          "median_R_finalist_seconds": 5.478073950012913
+        }
+      },
+      "label_budgets": {
+        "plain": {
+          "sha256": "e970c0c424d44b0fbccd5bdd62a9e437f142e307fadf6448d2798bf95649f0da",
+          "verification_labels": 44,
+          "additional_coarse_fine_seconds": [
+            1.7854750999831595,
+            28.32417170004919
+          ],
+          "verification_seconds": 241.83234289992834
+        },
+        "conditioned": {
+          "sha256": "e970c0c424d44b0fbccd5bdd62a9e437f142e307fadf6448d2798bf95649f0da",
+          "verification_labels": 44,
+          "additional_coarse_fine_seconds": [
+            1.7854750999831595,
+            28.32417170004919
+          ],
+          "verification_seconds": 241.83234289992834
+        }
+      },
+      "trajectory_changes": {
+        "conditioning_regional": {
+          "coarse_changed": 18,
+          "fine_changed": 18,
+          "finalist_changed": 18,
+          "first_change": {
+            "C": 18
+          }
+        },
+        "conditioning_kriging": {
+          "coarse_changed": 18,
+          "fine_changed": 18,
+          "finalist_changed": 18,
+          "first_change": {
+            "C": 18
+          }
+        },
+        "aggregation": {
+          "coarse_changed": 18,
+          "fine_changed": 18,
+          "finalist_changed": 18,
+          "first_change": {
+            "C": 16,
+            "F": 2
+          }
+        }
+      },
+      "unique_independent_states_within_seeds": 88,
+      "target_rank_fit": [
+        {
+          "neural_regional_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 8,
+              "held_region_max_rmse_mpa": 6.039565741631073,
+              "held_peak_order_errors": 61,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 8,
+              "held_region_max_rmse_mpa": 6.357363243525027,
+              "held_peak_order_errors": 61,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 8,
+              "held_region_max_rmse_mpa": 7.948173662649287,
+              "held_peak_order_errors": 65,
+              "held_peak_order_pairs": 923,
+              "median_omitted_geometry_count": 1.0
+            }
+          ],
+          "neural_aggregate_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 8.873542511007546,
+              "held_peak_order_errors": 74,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 9.340207992535593,
+              "held_peak_order_errors": 74,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 11.67080748776292,
+              "held_peak_order_errors": 78,
+              "held_peak_order_pairs": 923,
+              "median_omitted_geometry_count": 1.0
+            }
+          ]
+        },
+        {
+          "neural_regional_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 8,
+              "held_region_max_rmse_mpa": 6.2476510852623175,
+              "held_peak_order_errors": 69,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 8,
+              "held_region_max_rmse_mpa": 6.576271112393477,
+              "held_peak_order_errors": 69,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 8,
+              "held_region_max_rmse_mpa": 8.223708915165826,
+              "held_peak_order_errors": 72,
+              "held_peak_order_pairs": 923,
+              "median_omitted_geometry_count": 1.0
+            }
+          ],
+          "neural_aggregate_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 8.704678406727316,
+              "held_peak_order_errors": 77,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 9.162370155998083,
+              "held_peak_order_errors": 77,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 11.437012455159559,
+              "held_peak_order_errors": 83,
+              "held_peak_order_pairs": 923,
+              "median_omitted_geometry_count": 1.0
+            }
+          ]
+        },
+        {
+          "neural_regional_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 8,
+              "held_region_max_rmse_mpa": 6.688675985180965,
+              "held_peak_order_errors": 65,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 8,
+              "held_region_max_rmse_mpa": 7.040588956846446,
+              "held_peak_order_errors": 65,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 8,
+              "held_region_max_rmse_mpa": 8.823658912702276,
+              "held_peak_order_errors": 68,
+              "held_peak_order_pairs": 923,
+              "median_omitted_geometry_count": 1.0
+            }
+          ],
+          "neural_aggregate_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 9.783182922733939,
+              "held_peak_order_errors": 85,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 10.297878248647116,
+              "held_peak_order_errors": 85,
+              "held_peak_order_pairs": 915,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 12.846609800230084,
+              "held_peak_order_errors": 89,
+              "held_peak_order_pairs": 923,
+              "median_omitted_geometry_count": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "hatch_flex": {
+      "verification_spacing_mm": 12.0,
+      "independent_spacing_mm": 10.0,
+      "contrasts": {
+        "conditioned_neural_regional_promotion_pool_vs_plain_kriging_target": {
+          "R": {
+            "n": 18,
+            "wins": 17,
+            "losses": 1,
+            "ties": 0,
+            "win_at_least_1_mpa": 0,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.5722401540865718,
+            "mean_mpa": -0.518751850990995,
+            "range_mpa": [
+              -0.8714159770113099,
+              0.16876543414525713
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.640790357267008,
+              "6833": -0.484188265268898,
+              "7043": -0.5913526174619648
+            }
+          },
+          "T": {
+            "n": 18,
+            "wins": 17,
+            "losses": 1,
+            "ties": 0,
+            "win_at_least_1_mpa": 0,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.573564037819267,
+            "mean_mpa": -0.5199571751235857,
+            "range_mpa": [
+              -0.8734406931483818,
+              0.169167096023898
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.6422721564713783,
+              "6833": -0.48531596848067693,
+              "7043": -0.5927264100583187
+            }
+          },
+          "distinct_shape_pairs": 18,
+          "distinct_shape_pair_median_mpa": -0.573564037819267,
+          "order_reversals": 0,
+          "verification_to_independent_difference_mpa": {
+            "n": 18,
+            "wins": 17,
+            "losses": 1,
+            "ties": 0,
+            "win_at_least_1_mpa": 0,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.001323883732695208,
+            "mean_mpa": -0.001205324132590767,
+            "range_mpa": [
+              -0.0020247161370718914,
+              0.0004016618786408799
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.0014817992043703043,
+              "6833": -0.0011277032117789076,
+              "7043": -0.001373792596353951
+            }
+          }
+        },
+        "conditioned_neural_regional_promotion_pool_vs_conditioned_kriging_target": {
+          "R": {
+            "n": 18,
+            "wins": 17,
+            "losses": 1,
+            "ties": 0,
+            "win_at_least_1_mpa": 1,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.5573774258841695,
+            "mean_mpa": -0.5695224437948256,
+            "range_mpa": [
+              -1.1944801153842377,
+              0.04538536936274795
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.4885337869028632,
+              "6833": -0.5682973895440142,
+              "7043": -0.8285344146559481
+            }
+          },
+          "T": {
+            "n": 18,
+            "wins": 17,
+            "losses": 1,
+            "ties": 0,
+            "win_at_least_1_mpa": 1,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.5586574369734905,
+            "mean_mpa": -0.5708379820386398,
+            "range_mpa": [
+              -1.197270576678278,
+              0.04549559934076797
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.4896665831305427,
+              "6833": -0.5696157237301804,
+              "7043": -0.8304452805957254
+            }
+          },
+          "distinct_shape_pairs": 18,
+          "distinct_shape_pair_median_mpa": -0.5586574369734905,
+          "order_reversals": 0,
+          "verification_to_independent_difference_mpa": {
+            "n": 18,
+            "wins": 17,
+            "losses": 1,
+            "ties": 0,
+            "win_at_least_1_mpa": 0,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.0012800110893209649,
+            "mean_mpa": -0.0013155382438141158,
+            "range_mpa": [
+              -0.0027904612940403695,
+              0.00011022997802001555
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.0011299327367169099,
+              "6833": -0.0013183341861662257,
+              "7043": -0.0019108659397772954
+            }
+          }
+        },
+        "conditioned_neural_regional_promotion_pool_vs_plain_neural_regional_promotion_pool": {
+          "R": {
+            "n": 18,
+            "wins": 13,
+            "losses": 5,
+            "ties": 0,
+            "win_at_least_1_mpa": 1,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.4489439304242353,
+            "mean_mpa": -0.3526949552395106,
+            "range_mpa": [
+              -1.1736239258207775,
+              0.3290898435953977
+            ],
+            "seed_medians_mpa": {
+              "6659": 0.008201852004518173,
+              "6833": -0.6122630900579082,
+              "7043": -0.5779020065788814
+            }
+          },
+          "T": {
+            "n": 18,
+            "wins": 13,
+            "losses": 5,
+            "ties": 0,
+            "win_at_least_1_mpa": 1,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.4500030112658493,
+            "mean_mpa": -0.35352329077508515,
+            "range_mpa": [
+              -1.1763611750131702,
+              0.3298476504168377
+            ],
+            "seed_medians_mpa": {
+              "6659": 0.008224373720423728,
+              "6833": -0.6136934986882636,
+              "7043": -0.5792592909342318
+            }
+          },
+          "distinct_shape_pairs": 18,
+          "distinct_shape_pair_median_mpa": -0.4500030112658493,
+          "order_reversals": 0,
+          "verification_to_independent_difference_mpa": {
+            "n": 18,
+            "wins": 13,
+            "losses": 5,
+            "ties": 0,
+            "win_at_least_1_mpa": 0,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.0010590808416139907,
+            "mean_mpa": -0.0008283355355745117,
+            "range_mpa": [
+              -0.00273724919239271,
+              0.0007578068214399991
+            ],
+            "seed_medians_mpa": {
+              "6659": 2.252171590555463e-05,
+              "6833": -0.0014359874155047692,
+              "7043": -0.00135728435535043
+            }
+          }
+        },
+        "conditioned_neural_regional_promotion_pool_vs_conditioned_neural_aggregate_promotion_pool": {
+          "R": {
+            "n": 18,
+            "wins": 18,
+            "losses": 0,
+            "ties": 0,
+            "win_at_least_1_mpa": 3,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.6247965228164816,
+            "mean_mpa": -0.6885601648230101,
+            "range_mpa": [
+              -1.3387351621189225,
+              -0.1527856805269039
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.5092706802676616,
+              "6833": -0.549587098795655,
+              "7043": -1.0147541434430423
+            }
+          },
+          "T": {
+            "n": 18,
+            "wins": 18,
+            "losses": 0,
+            "ties": 0,
+            "win_at_least_1_mpa": 3,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.6262402880087166,
+            "mean_mpa": -0.6901513450540604,
+            "range_mpa": [
+              -1.3418271586050423,
+              -0.15313277349986265
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.510442141563658,
+              "6833": -0.5508558711341323,
+              "7043": -1.0171004333967346
+            }
+          },
+          "distinct_shape_pairs": 18,
+          "distinct_shape_pair_median_mpa": -0.6262402880087166,
+          "order_reversals": 0,
+          "verification_to_independent_difference_mpa": {
+            "n": 18,
+            "wins": 18,
+            "losses": 0,
+            "ties": 0,
+            "win_at_least_1_mpa": 0,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": -0.0014437651922349914,
+            "mean_mpa": -0.0015911802310502783,
+            "range_mpa": [
+              -0.003091996486119797,
+              -0.0003470929729587624
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.0011714612959963233,
+              "6833": -0.0012687723384772198,
+              "7043": -0.0023462899536923487
+            }
+          }
+        },
+        "conditioned_kriging_target_vs_plain_kriging_target": {
+          "R": {
+            "n": 18,
+            "wins": 8,
+            "losses": 10,
+            "ties": 0,
+            "win_at_least_1_mpa": 0,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": 0.009124801014095851,
+            "mean_mpa": 0.0507705928038307,
+            "range_mpa": [
+              -0.3390259294214104,
+              0.6275811676715364
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.09344861550027872,
+              "6833": 0.0013901631555910399,
+              "7043": 0.18858696296557298
+            }
+          },
+          "T": {
+            "n": 18,
+            "wins": 8,
+            "losses": 10,
+            "ties": 0,
+            "win_at_least_1_mpa": 0,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": 0.009140357410842626,
+            "mean_mpa": 0.05088080691505405,
+            "range_mpa": [
+              -0.33981422433330977,
+              0.6290592540071884
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.09366999832190004,
+              "6833": 0.0013855160633227115,
+              "7043": 0.1890044572079148
+            }
+          },
+          "distinct_shape_pairs": 18,
+          "distinct_shape_pair_median_mpa": 0.009140357410842626,
+          "order_reversals": 0,
+          "verification_to_independent_difference_mpa": {
+            "n": 18,
+            "wins": 8,
+            "losses": 10,
+            "ties": 0,
+            "win_at_least_1_mpa": 0,
+            "loss_at_least_1_mpa": 0,
+            "median_mpa": 1.5556396746774226e-05,
+            "mean_mpa": 0.00011021411122334889,
+            "range_mpa": [
+              -0.0007882949118993565,
+              0.0014780863356520513
+            ],
+            "seed_medians_mpa": {
+              "6659": -0.00022138282162131873,
+              "6833": -4.647092268328379e-06,
+              "7043": 0.0004174942423418315
+            }
+          }
+        }
+      },
+      "methods": {
+        "plain_kriging_target": {
+          "retained_start": 0,
+          "stress_below_independent_start": 18,
+          "median_stress_reduction_mpa": 5.483268685177492,
+          "median_search_seconds": 14.23809435001749,
+          "median_C_F_iga_seconds": 7.429281249977066,
+          "median_R_finalist_seconds": 12.587656649993733
+        },
+        "plain_neural_regional_promotion_pool": {
+          "retained_start": 0,
+          "stress_below_independent_start": 18,
+          "median_stress_reduction_mpa": 5.601008996621388,
+          "median_search_seconds": 9.725842299987562,
+          "median_C_F_iga_seconds": 7.383694049989572,
+          "median_R_finalist_seconds": 12.564226600006805
+        },
+        "conditioned_kriging_target": {
+          "retained_start": 0,
+          "stress_below_independent_start": 18,
+          "median_stress_reduction_mpa": 5.561111700637724,
+          "median_search_seconds": 13.944688400006271,
+          "median_C_F_iga_seconds": 7.397901999967871,
+          "median_R_finalist_seconds": 12.543060349998996
+        },
+        "conditioned_neural_aggregate_promotion_pool": {
+          "retained_start": 0,
+          "stress_below_independent_start": 18,
+          "median_stress_reduction_mpa": 5.3328321480633605,
+          "median_search_seconds": 9.245818599985796,
+          "median_C_F_iga_seconds": 7.360399999961373,
+          "median_R_finalist_seconds": 12.608112700007041
+        },
+        "conditioned_neural_regional_promotion_pool": {
+          "retained_start": 0,
+          "stress_below_independent_start": 18,
+          "median_stress_reduction_mpa": 5.969795613445953,
+          "median_search_seconds": 9.437748600015766,
+          "median_C_F_iga_seconds": 7.390895249962341,
+          "median_R_finalist_seconds": 12.563556250010151
+        }
+      },
+      "label_budgets": {
+        "plain": {
+          "sha256": "ceeeaa367e8eea68baee377a912839cb834161701208f0032855a2e6c1926d55",
+          "verification_labels": 44,
+          "additional_coarse_fine_seconds": [
+            2.820690999942599,
+            37.276698699977715
+          ],
+          "verification_seconds": 550.6875810998899
+        },
+        "conditioned": {
+          "sha256": "ceeeaa367e8eea68baee377a912839cb834161701208f0032855a2e6c1926d55",
+          "verification_labels": 44,
+          "additional_coarse_fine_seconds": [
+            2.820690999942599,
+            37.276698699977715
+          ],
+          "verification_seconds": 550.6875810998899
+        }
+      },
+      "trajectory_changes": {
+        "conditioning_regional": {
+          "coarse_changed": 18,
+          "fine_changed": 18,
+          "finalist_changed": 18,
+          "first_change": {
+            "C": 18
+          }
+        },
+        "conditioning_kriging": {
+          "coarse_changed": 18,
+          "fine_changed": 18,
+          "finalist_changed": 18,
+          "first_change": {
+            "C": 18
+          }
+        },
+        "aggregation": {
+          "coarse_changed": 18,
+          "fine_changed": 18,
+          "finalist_changed": 18,
+          "first_change": {
+            "C": 18
+          }
+        }
+      },
+      "unique_independent_states_within_seeds": 96,
+      "target_rank_fit": [
+        {
+          "neural_regional_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 5,
+              "held_region_max_rmse_mpa": 2.8774706827919663,
+              "held_peak_order_errors": 42,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 5,
+              "held_region_max_rmse_mpa": 3.0634026804731724,
+              "held_peak_order_errors": 47,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 5,
+              "held_region_max_rmse_mpa": 3.1679869575728916,
+              "held_peak_order_errors": 53,
+              "held_peak_order_pairs": 792,
+              "median_omitted_geometry_count": 1.0
+            }
+          ],
+          "neural_aggregate_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 2.9811053172728506,
+              "held_peak_order_errors": 92,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 3.133582440009362,
+              "held_peak_order_errors": 63,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 3.317083644228546,
+              "held_peak_order_errors": 61,
+              "held_peak_order_pairs": 792,
+              "median_omitted_geometry_count": 1.0
+            }
+          ]
+        },
+        {
+          "neural_regional_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 5,
+              "held_region_max_rmse_mpa": 2.9738081988642113,
+              "held_peak_order_errors": 37,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 5,
+              "held_region_max_rmse_mpa": 3.1639811372246425,
+              "held_peak_order_errors": 42,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 5,
+              "held_region_max_rmse_mpa": 3.255720116627752,
+              "held_peak_order_errors": 45,
+              "held_peak_order_pairs": 792,
+              "median_omitted_geometry_count": 1.0
+            }
+          ],
+          "neural_aggregate_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 3.3847335763375193,
+              "held_peak_order_errors": 82,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 3.5736634314394005,
+              "held_peak_order_errors": 64,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 3.673049096035299,
+              "held_peak_order_errors": 57,
+              "held_peak_order_pairs": 792,
+              "median_omitted_geometry_count": 1.0
+            }
+          ]
+        },
+        {
+          "neural_regional_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 5,
+              "held_region_max_rmse_mpa": 2.749078737042897,
+              "held_peak_order_errors": 52,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 5,
+              "held_region_max_rmse_mpa": 2.9182336769715578,
+              "held_peak_order_errors": 65,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 5,
+              "held_region_max_rmse_mpa": 3.0138811901650393,
+              "held_peak_order_errors": 64,
+              "held_peak_order_pairs": 792,
+              "median_omitted_geometry_count": 1.0
+            }
+          ],
+          "neural_aggregate_promotion_pool": [
+            {
+              "load_envelope": 0,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 3.050600861131608,
+              "held_peak_order_errors": 85,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 1,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 3.155881039997663,
+              "held_peak_order_errors": 59,
+              "held_peak_order_pairs": 800,
+              "median_omitted_geometry_count": 1.0
+            },
+            {
+              "load_envelope": 2,
+              "verification_outputs": 1,
+              "held_region_max_rmse_mpa": 3.2801462654466365,
+              "held_peak_order_errors": 58,
+              "held_peak_order_pairs": 792,
+              "median_omitted_geometry_count": 1.0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

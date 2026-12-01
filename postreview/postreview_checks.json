@@ -1,0 +1,615 @@
+{
+  "sources": {
+    "bracket_pairwise_csv": "03efbc9504d12f86d730695b777c45d9e1a004dc3260844c617839972f644b5d",
+    "equal_mass_frozen_summary": "9941fb177f62bcd17e239321d2052d6ff352bfd52b26baa8badc014563f94793",
+    "replayed_hatch_summary": "81a50943af0ec8e905b6652b1e87da27f4e07f2434b1bc2a8307f3da9023aac6"
+  },
+  "bracket_pairwise": {
+    "72": {
+      "n": 80,
+      "native": 26,
+      "common": 26,
+      "both": 23
+    },
+    "18": {
+      "n": 80,
+      "native": 9,
+      "common": 6,
+      "both": 4
+    },
+    "8": {
+      "n": 80,
+      "native": 1,
+      "common": 6,
+      "both": 1
+    }
+  },
+  "bracket_top_choice": {
+    "72": {
+      "native": {
+        "agree": 3,
+        "n": 8,
+        "maximum_excess_MPa": 18.933186147300916,
+        "cases": [
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "4",
+            "reference_best": "2",
+            "excess_at_7_MPa": 2.7526964679970405
+          },
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "4",
+            "reference_best": "2",
+            "excess_at_7_MPa": 18.933186147300916
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "4",
+            "reference_best": "2",
+            "excess_at_7_MPa": 1.2001685485394233
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "1",
+            "reference_best": "1",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "1",
+            "excess_at_7_MPa": 4.582540438842599
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "4",
+            "reference_best": "1",
+            "excess_at_7_MPa": 15.998848910347391
+          }
+        ]
+      },
+      "common": {
+        "agree": 4,
+        "n": 8,
+        "maximum_excess_MPa": 24.66159666691229,
+        "cases": [
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "4",
+            "reference_best": "2",
+            "excess_at_7_MPa": 1.8709842093208948
+          },
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "4",
+            "reference_best": "2",
+            "excess_at_7_MPa": 11.664845167917605
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "4",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.7922221327672361
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "1",
+            "reference_best": "1",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "1",
+            "excess_at_7_MPa": 24.66159666691229
+          }
+        ]
+      }
+    },
+    "18": {
+      "native": {
+        "agree": 6,
+        "n": 8,
+        "maximum_excess_MPa": 4.582540438842599,
+        "cases": [
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "4",
+            "reference_best": "2",
+            "excess_at_7_MPa": 2.7526964679970405
+          },
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "1",
+            "reference_best": "1",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "1",
+            "excess_at_7_MPa": 4.582540438842599
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "1",
+            "reference_best": "1",
+            "excess_at_7_MPa": 0.0
+          }
+        ]
+      },
+      "common": {
+        "agree": 7,
+        "n": 8,
+        "maximum_excess_MPa": 1.8709842093208948,
+        "cases": [
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "4",
+            "reference_best": "2",
+            "excess_at_7_MPa": 1.8709842093208948
+          },
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "1",
+            "reference_best": "1",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "1",
+            "reference_best": "1",
+            "excess_at_7_MPa": 0.0
+          }
+        ]
+      }
+    },
+    "8": {
+      "native": {
+        "agree": 8,
+        "n": 8,
+        "maximum_excess_MPa": 0.0,
+        "cases": [
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "1",
+            "reference_best": "1",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "1",
+            "reference_best": "1",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "1",
+            "reference_best": "1",
+            "excess_at_7_MPa": 0.0
+          }
+        ]
+      },
+      "common": {
+        "agree": 7,
+        "n": 8,
+        "maximum_excess_MPa": 1.929754547945052,
+        "cases": [
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "1",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "2",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "2",
+            "reference_best": "2",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "3",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "1",
+            "reference_best": "1",
+            "excess_at_7_MPa": 0.0
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              0.5
+            ],
+            "chosen": "5",
+            "reference_best": "2",
+            "excess_at_7_MPa": 1.929754547945052
+          },
+          {
+            "pool": "4",
+            "loads": [
+              1.0,
+              1.0
+            ],
+            "chosen": "1",
+            "reference_best": "1",
+            "excess_at_7_MPa": 0.0
+          }
+        ]
+      }
+    }
+  },
+  "hatch_fixed_offsets": [
+    {
+      "label": "near",
+      "delta_MPa": {
+        "iga_10": -0.1232314759371036,
+        "iga_8": -0.12342071382929021,
+        "iga_6": -0.12360460868887913,
+        "abaqus_9": -0.15647660741868208,
+        "abaqus_6": 0.2806931734085083
+      }
+    },
+    {
+      "label": "typical",
+      "delta_MPa": {
+        "iga_10": -0.6208820351612019,
+        "iga_8": -0.6220096038967426,
+        "iga_6": -0.6230700807118126,
+        "abaqus_9": -0.10376344393014847,
+        "abaqus_6": -0.15280015282806403
+      }
+    },
+    {
+      "label": "large",
+      "delta_MPa": {
+        "iga_10": -1.9890851948381396,
+        "iga_8": -1.9926189114538602,
+        "iga_6": -1.9959520296014261,
+        "abaqus_9": -1.9412040710449219,
+        "abaqus_6": -1.9741058349609375
+      }
+    },
+    {
+      "label": "light",
+      "delta_MPa": {
+        "iga_10": -0.6082383538035856,
+        "iga_8": -0.6093549419983333,
+        "iga_6": -0.6104024858310595,
+        "abaqus_9": -0.5860626697540283,
+        "abaqus_6": -1.0055601596832275
+      }
+    }
+  ],
+  "hatch_finest_absolute_gap_MPa": [
+    2.6308937620712243,
+    3.504680952034505
+  ],
+  "equal_mass_screen": {
+    "8.0": {
+      "existing_high_envelope": 0.0,
+      "reference_fixed": 0.0,
+      "exploratory_device_half": 4.261144608934146
+    },
+    "7.0": {
+      "existing_high_envelope": 0.0,
+      "reference_fixed": 0.0,
+      "exploratory_device_half": 6.011247661114439
+    }
+  }
+}

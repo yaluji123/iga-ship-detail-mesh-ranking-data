@@ -1,0 +1,52 @@
+{
+  "phase": "new_seeds",
+  "seed_order": [
+    9349,
+    9479,
+    9733
+  ],
+  "method_order": [
+    "neural_regional_promotion_pool",
+    "regional_kernel_shared_coarse",
+    "regional_kernel"
+  ],
+  "tasks": {
+    "hatch_flex": "all six preregistered constraints and load envelopes",
+    "bracket": "all six preregistered constraints and load envelopes"
+  },
+  "independent_grids_mm": {
+    "hatch_flex": [
+      10.0
+    ],
+    "bracket": [
+      8.0,
+      7.0
+    ]
+  },
+  "solve_order": "CFCCFCFCCF",
+  "independent_points_per_span": 33,
+  "data_sha256": {
+    "hatch_flex": {
+      "archive": "706575b2bdd8c1b9d59402880d9ff50fb3da08c4e2011be2235206507995ee46",
+      "paired": "48ad8db43342474b6ff10e872a39afad739718798638341a489130ac112544f8",
+      "target_archive": "ceeeaa367e8eea68baee377a912839cb834161701208f0032855a2e6c1926d55",
+      "exclude_target_archive": "b800296e4b135c609d97c19d23e9a6589d4b904d6569eeb6a3be26ae7cf4f73c",
+      "regional_labels": "37d1b795405319ad560c4e904a59cfb986d7bc7fa73d6e4aa40638335ecda2af"
+    },
+    "bracket": {
+      "archive": "c0a3f7068922dc4f3e7d2eaffbb454908ded8acd73784e662adce99e06078d8c",
+      "paired": "971ffdda7499fc5de895436566e7beb8c40a7acacd6e369c291441d32fd57df3",
+      "target_archive": "e970c0c424d44b0fbccd5bdd62a9e437f142e307fadf6448d2798bf95649f0da",
+      "exclude_target_archive": "eb1b9cd364291b31c9fc5c43e49c91971026d162485137ef84066ca5fa88452d",
+      "regional_labels": "113ae98ac95926aa3915531c75084a2ac449aa9dcbbabe6578d3e5f4624ce104"
+    }
+  },
+  "source_sha256": {
+    "regional_kernel_campaign.py": "85feb3721d444e692724aa67f311bc2d703e46abd12d2d12c1386741db31b321",
+    "neural_shape.py": "9684824703294acafde05d43c31b94ae4d09fe1a17aac5336feb3cb85374b075",
+    "regional_verification.py": "a774d93143f10aec271f1d52c49c460765b5e23ab68e7173685e664e64554a79",
+    "kernel_regional.py": "e68db29e25ae0f972690ce7d3ddcac24e89b6295cf1600ee34c23b50cef9c058",
+    "kernel_coarse.py": "2c89718027fd54d395311c3d329b20fbb633ad20d4ebf8f77a05e4ee40444a5c"
+  },
+  "evaluation": "Returned independent native peak in MPa, after freezing all decisions within each case and seed. Pair within each task. Aggregate by seed groups."
+}

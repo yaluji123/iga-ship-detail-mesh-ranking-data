@@ -1,0 +1,180 @@
+{
+  "seed": 8581,
+  "task": "high_mass_0.95",
+  "n_shared_probes_per_contour": 532,
+  "fem_global_spacing_mm": 14.0,
+  "fem_toe_spacing_mm": [
+    4.0,
+    2.0
+  ],
+  "methods": {
+    "profile": {
+      "x": [
+        -1.0,
+        -0.37434312090035526,
+        -0.2363363055105322,
+        0.9526016176492905
+      ],
+      "IGA_native_8mm": 225.67291597197203,
+      "IGA_native_7mm": 224.80393440027495,
+      "FEM_toe_4_mm": {
+        "peak_mpa": 227.23531382347338,
+        "n": 57750,
+        "elements": 30476,
+        "relative_load_resultant_difference": 4.3445067713072014e-14,
+        "reaction_check": {
+          "HYDROSTATIC": {
+            "forces_n": [
+              -29931.965673061088,
+              -8283.48955415655
+            ],
+            "relative_error": 8.056320382968791e-08
+          },
+          "EQUIPMENT": {
+            "forces_n": [
+              0.0001479904167354107,
+              61312.49874158669
+            ],
+            "relative_error": 2.0666024252570894e-08
+          }
+        }
+      },
+      "FEM_toe_2_mm": {
+        "peak_mpa": 227.96392794925345,
+        "n": 76493,
+        "elements": 40031,
+        "relative_load_resultant_difference": 4.3445067713072014e-14,
+        "reaction_check": {
+          "HYDROSTATIC": {
+            "forces_n": [
+              -29931.966492867097,
+              -8283.495284227654
+            ],
+            "relative_error": 1.0969254560172939e-07
+          },
+          "EQUIPMENT": {
+            "forces_n": [
+              -0.00018887512851506472,
+              61312.500891494215
+            ],
+            "relative_error": 1.486291035117513e-08
+          }
+        }
+      },
+      "IGA_common_8_mm": 225.62046589271486,
+      "IGA_common_7_mm": 224.79385703312462
+    },
+    "regional": {
+      "x": [
+        -1.0,
+        -0.37434312090035526,
+        -0.2363363055105322,
+        0.9526016176492905
+      ],
+      "IGA_native_8mm": 225.67291597197203,
+      "IGA_native_7mm": 224.80393440027495,
+      "FEM_toe_4_mm": {
+        "peak_mpa": 227.23531382347338,
+        "n": 57750,
+        "elements": 30476,
+        "relative_load_resultant_difference": 4.3445067713072014e-14,
+        "reaction_check": {
+          "HYDROSTATIC": {
+            "forces_n": [
+              -29931.965673061088,
+              -8283.48955415655
+            ],
+            "relative_error": 8.056320382968791e-08
+          },
+          "EQUIPMENT": {
+            "forces_n": [
+              0.0001479904167354107,
+              61312.49874158669
+            ],
+            "relative_error": 2.0666024252570894e-08
+          }
+        }
+      },
+      "FEM_toe_2_mm": {
+        "peak_mpa": 227.96392794925345,
+        "n": 76493,
+        "elements": 40031,
+        "relative_load_resultant_difference": 4.3445067713072014e-14,
+        "reaction_check": {
+          "HYDROSTATIC": {
+            "forces_n": [
+              -29931.966492867097,
+              -8283.495284227654
+            ],
+            "relative_error": 1.0969254560172939e-07
+          },
+          "EQUIPMENT": {
+            "forces_n": [
+              -0.00018887512851506472,
+              61312.500891494215
+            ],
+            "relative_error": 1.486291035117513e-08
+          }
+        }
+      },
+      "IGA_common_8_mm": 225.62046589271486,
+      "IGA_common_7_mm": 224.79385703312462
+    },
+    "kriging": {
+      "x": [
+        -1.0,
+        -0.43630456551909447,
+        -0.5929834879934788,
+        0.128682192414999
+      ],
+      "IGA_native_8mm": 234.10202718381854,
+      "IGA_native_7mm": 237.0102218318268,
+      "FEM_toe_4_mm": {
+        "peak_mpa": 237.37147986248075,
+        "n": 57874,
+        "elements": 30534,
+        "relative_load_resultant_difference": 1.4190780238997845e-13,
+        "reaction_check": {
+          "HYDROSTATIC": {
+            "forces_n": [
+              -29931.965675447136,
+              -8283.491924644448
+            ],
+            "relative_error": 8.587299597482721e-09
+          },
+          "EQUIPMENT": {
+            "forces_n": [
+              0.00036050891503691673,
+              61312.499802467064
+            ],
+            "relative_error": 6.7046545650664135e-09
+          }
+        }
+      },
+      "FEM_toe_2_mm": {
+        "peak_mpa": 237.20142019456677,
+        "n": 76825,
+        "elements": 40191,
+        "relative_load_resultant_difference": 1.4190780238997845e-13,
+        "reaction_check": {
+          "HYDROSTATIC": {
+            "forces_n": [
+              -29931.96506940946,
+              -8283.492806156166
+            ],
+            "relative_error": 2.7221007287408134e-08
+          },
+          "EQUIPMENT": {
+            "forces_n": [
+              -0.00047048728447407484,
+              61312.49842867337
+            ],
+            "relative_error": 2.6752326016313433e-08
+          }
+        }
+      },
+      "IGA_common_8_mm": 234.05956028694135,
+      "IGA_common_7_mm": 236.99775292475712
+    }
+  }
+}

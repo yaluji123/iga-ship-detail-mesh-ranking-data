@@ -1,0 +1,206 @@
+{
+  "archive_sha256": "706575b2bdd8c1b9d59402880d9ff50fb3da08c4e2011be2235206507995ee46",
+  "source_csv_sha256": {
+    "hatch_flex_9349": "23f1e5e229a477c09c3418ed2e7d7bb9c5cf857f050989b295509f3d5445bd07",
+    "hatch_flex_9479": "d9709866489c46a4fbe61d349d7a69c0f38029388e1a690350191f58974cf0ec",
+    "hatch_flex_9733": "fafc5f8d544647f04b5d8d3479a14b7cd9919e2e72c77db2790813e7fd0383da"
+  },
+  "selection": "On the archived 10 mm IGA pairs: smallest absolute stress gap; largest gain without loss of opening; nearest to pooled median among remaining seeds without loss of opening; light-load pair nearest the median without loss of opening.",
+  "probe_definition": "On each frozen contour, use the 659 reference gauges, additional regular stations (2001 on the arc and 1801 on each straight edge), and material-side offsets of 0.05, 0.15 and 0.50 mm at both thickness steps. Remove duplicated coordinates. The same coordinates and material-side assignments are used at all IGA and FEM resolutions.",
+  "comparison": "neural minus full regional kernel on each frozen load envelope",
+  "iga_nominal_mm": [
+    10,
+    8,
+    6
+  ],
+  "abaqus_global_nominal_mm": [
+    9,
+    6
+  ],
+  "abaqus_local_nominal_mm": [
+    3.0,
+    2.0
+  ],
+  "pairs": [
+    {
+      "label": "near",
+      "seed": 9733,
+      "task": "high_clearance",
+      "prior_delta_10_mpa": -0.12333190313677278,
+      "delta_area_mm2": -394.0809904577909,
+      "shapes": [
+        {
+          "name": "near_n",
+          "method": "n",
+          "x": [
+            -0.4484195044353471,
+            -0.8220522572964831,
+            0.36044287345721215,
+            0.8488200991856042,
+            0.6848113507689036,
+            0.4440097986690665,
+            -0.8243084654878889
+          ],
+          "opening_mm2": 708932.366403871,
+          "prior_native_10_mpa": 209.49460641428558,
+          "station_count": 6271,
+          "regular_count": 659,
+          "probe_sha256": "3d743d7287e4c39c6ffd8344f8e8b7b501c6c3ff537be832ca8703a0f6f6e2ce"
+        },
+        {
+          "name": "near_k",
+          "method": "k",
+          "x": [
+            -0.24670064121444046,
+            -1.0,
+            0.5991441576851477,
+            -0.1660834888696319,
+            0.9904018272962224,
+            0.6453177109694926,
+            -0.912727686444594
+          ],
+          "opening_mm2": 709326.4473943288,
+          "prior_native_10_mpa": 209.61793831742236,
+          "station_count": 6271,
+          "regular_count": 659,
+          "probe_sha256": "689e6e77834b527e99fef99da36e69d441059806cec96ada5a2bde24f907c360"
+        }
+      ]
+    },
+    {
+      "label": "typical",
+      "seed": 9349,
+      "task": "high_clearance",
+      "prior_delta_10_mpa": -0.6215532173108897,
+      "delta_area_mm2": 788.2737031251891,
+      "shapes": [
+        {
+          "name": "typical_n",
+          "method": "n",
+          "x": [
+            -0.4264237186514223,
+            -0.97846302032503,
+            0.15525950534082944,
+            0.7880794522619,
+            0.13979895091243075,
+            0.2820527260247617,
+            -1.0
+          ],
+          "opening_mm2": 709553.3169669501,
+          "prior_native_10_mpa": 209.2627842990295,
+          "station_count": 6271,
+          "regular_count": 659,
+          "probe_sha256": "5e7cb03024ac7e759226bf8dd5b9b4548815c35da41c5d231890e6609430d59c"
+        },
+        {
+          "name": "typical_k",
+          "method": "k",
+          "x": [
+            -0.33573279860531235,
+            -1.0,
+            -0.004831428801121313,
+            0.31058987833624135,
+            0.38517303131976977,
+            0.4038955105932962,
+            -0.31136230249514824
+          ],
+          "opening_mm2": 708765.0432638249,
+          "prior_native_10_mpa": 209.8843375163404,
+          "station_count": 6271,
+          "regular_count": 659,
+          "probe_sha256": "efaa202a6a6eb3bfa96bbd323d42daedd1be8a513374c3ec3b8d6039bbbb5609"
+        }
+      ]
+    },
+    {
+      "label": "large",
+      "seed": 9479,
+      "task": "nominal_larger_aperture",
+      "prior_delta_10_mpa": -1.9911718126969618,
+      "delta_area_mm2": 1421.5508095995756,
+      "shapes": [
+        {
+          "name": "large_n",
+          "method": "n",
+          "x": [
+            -0.4366486866966475,
+            -1.0,
+            -0.17336783726708296,
+            0.7328682753650795,
+            0.14920349374413489,
+            0.11691420712560788,
+            -0.8287029867172239
+          ],
+          "opening_mm2": 709158.2211827047,
+          "prior_native_10_mpa": 204.51361997042758,
+          "station_count": 6271,
+          "regular_count": 659,
+          "probe_sha256": "8ed67b0c2fd84c0837e171814dd025a4fd648585bba99c9d9a7760606db62979"
+        },
+        {
+          "name": "large_k",
+          "method": "k",
+          "x": [
+            0.23830476596994055,
+            -0.9829094047367384,
+            0.9224899548599645,
+            0.23860387239253092,
+            0.9999840625855253,
+            0.7662139602702874,
+            -0.9999999999999999
+          ],
+          "opening_mm2": 707736.6703731051,
+          "prior_native_10_mpa": 206.50479178312455,
+          "station_count": 6271,
+          "regular_count": 659,
+          "probe_sha256": "25efa9e47292dc2a387f2868552ec12d444ac9f3028a99788caef278bba4b155"
+        }
+      ]
+    },
+    {
+      "label": "light",
+      "seed": 9479,
+      "task": "light_larger_aperture",
+      "prior_delta_10_mpa": -0.6089080927269492,
+      "delta_area_mm2": 1035.4283579608891,
+      "shapes": [
+        {
+          "name": "light_n",
+          "method": "n",
+          "x": [
+            -0.42557850433098715,
+            -1.0,
+            -0.07787288171608871,
+            0.9358856085645297,
+            0.3892034937441349,
+            0.2325596987470022,
+            -0.9998314152252302
+          ],
+          "opening_mm2": 709117.6533601009,
+          "prior_native_10_mpa": 196.20200236877696,
+          "station_count": 6271,
+          "regular_count": 659,
+          "probe_sha256": "5f42dd878e59b69878881e8214c0be7d50f22b1470cd47a611e6504687f2f5b5"
+        },
+        {
+          "name": "light_k",
+          "method": "k",
+          "x": [
+            -0.36763730934980915,
+            -0.9000148983694538,
+            -0.3879028894706958,
+            0.3687872310905926,
+            0.21959328905053288,
+            -0.21132588320204723,
+            -0.60570753000266
+          ],
+          "opening_mm2": 708082.22500214,
+          "prior_native_10_mpa": 196.8109104615039,
+          "station_count": 6271,
+          "regular_count": 659,
+          "probe_sha256": "ff0cc0f899d5b2536a3d53b7825ca4c8beb3bc3293f7dd1d606807eccb38f290"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "source": "SSC-387 Appendix D p. D-2 and SSC-475 BM-1",
+  "mesh_spacing_mm": 25.0,
+  "nodes": 74137,
+  "gmsh_version": "4.15.2",
+  "elements": {
+    "DECK": 21989,
+    "INSERT": 14829,
+    "STIFFENERS": 304,
+    "EDGE_PROBES": 402
+  },
+  "total_axial_force_n": {
+    "PLATE_ONLY": 1600000.0000000005,
+    "PLATE_AND_STIFFENER": 1757500.0000000005
+  },
+  "loaded_stiffener_node": 4,
+  "published_fine": {
+    "deck_peak_mpa": 196.9,
+    "insert_peak_mpa": 206.3,
+    "stiffener_axial_peak_mpa": 140.3,
+    "edge_axial_peak_mpa": 209.0,
+    "max_abs_ux_mm": 1.506,
+    "max_abs_uy_mm": 0.157
+  },
+  "status": "abaqus_complete_with_force_balance",
+  "stress_recovery": "Unweighted scalar von Mises at shared nodes within each section",
+  "steps": {
+    "PLATE_ONLY": {
+      "deck_peak_mpa": 212.7221794128418,
+      "insert_peak_mpa": 196.4484405517578,
+      "stiffener_axial_peak_mpa": 127.43223571777344,
+      "edge_axial_peak_mpa": 196.49806213378906,
+      "max_abs_ux_mm": 1.4318922758102417,
+      "max_abs_uy_mm": 0.13995617628097534,
+      "deck_peak_node": 4,
+      "insert_peak_node": 84,
+      "deck_peak_xy_mm": [
+        2600.0,
+        1200.0
+      ],
+      "insert_peak_xy_mm": [
+        993.4910278320312,
+        585.0604248046875
+      ],
+      "approximate_published_deck_node_xy_mm": [
+        600.0,
+        779.1666870117188
+      ],
+      "approximate_published_deck_node_stress_mpa": 176.66229248046875,
+      "relative_axial_force_error": 9.155270527116952e-10,
+      "relative_to_published": {
+        "deck_peak_mpa": 0.08035642159899335,
+        "insert_peak_mpa": -0.04775356009812021,
+        "stiffener_axial_peak_mpa": -0.09171606758536402,
+        "edge_axial_peak_mpa": -0.05981788452732506,
+        "max_abs_ux_mm": -0.04920831619505864,
+        "max_abs_uy_mm": -0.10855938674537999
+      }
+    },
+    "PLATE_AND_STIFFENER": {
+      "deck_peak_mpa": 217.0057601928711,
+      "insert_peak_mpa": 208.70761108398438,
+      "stiffener_axial_peak_mpa": 140.3055419921875,
+      "edge_axial_peak_mpa": 208.78176879882812,
+      "max_abs_ux_mm": 1.505827784538269,
+      "max_abs_uy_mm": 0.1567452847957611,
+      "deck_peak_node": 36990,
+      "insert_peak_node": 84,
+      "deck_peak_xy_mm": [
+        596.35791015625,
+        897.8994750976562
+      ],
+      "insert_peak_xy_mm": [
+        993.4910278320312,
+        585.0604248046875
+      ],
+      "approximate_published_deck_node_xy_mm": [
+        600.0,
+        779.1666870117188
+      ],
+      "approximate_published_deck_node_stress_mpa": 192.42845153808594,
+      "relative_axial_force_error": 2.639357843151472e-09,
+      "relative_to_published": {
+        "deck_peak_mpa": 0.1021115296743072,
+        "insert_peak_mpa": 0.011670436664975102,
+        "stiffener_axial_peak_mpa": 3.950101345323329e-05,
+        "edge_axial_peak_mpa": -0.001044168426659689,
+        "max_abs_ux_mm": -0.00011435289623569878,
+        "max_abs_uy_mm": -0.0016223898359165113
+      }
+    }
+  }
+}

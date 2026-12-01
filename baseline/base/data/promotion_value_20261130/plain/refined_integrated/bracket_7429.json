@@ -1,0 +1,225 @@
+{
+  "case": "bracket",
+  "seed": 7429,
+  "target_spacing_mm": 9.0,
+  "test_spacing_mm": 8.0,
+  "R_states": 8,
+  "T_states": 8,
+  "target_rank_fit": {
+    "kriging_target": [
+      {
+        "fine_decision_loss_mpa": 1.1060974476812162,
+        "decision_loss_mpa": 0.6379792256363013,
+        "training_pairs": 703,
+        "correction_fraction": 1.0,
+        "length": 1.7,
+        "nugget": 0.015
+      },
+      {
+        "fine_decision_loss_mpa": 1.1643280556000013,
+        "decision_loss_mpa": 0.6715715902572026,
+        "training_pairs": 703,
+        "correction_fraction": 1.0,
+        "length": 1.7,
+        "nugget": 0.015
+      },
+      {
+        "fine_decision_loss_mpa": 1.4587689210550248,
+        "decision_loss_mpa": 0.8744583087268764,
+        "training_pairs": 703,
+        "correction_fraction": 1.0,
+        "length": 1.0,
+        "nugget": 0.015
+      }
+    ]
+  },
+  "target_rank_fit_seconds": 0.03150949999690056,
+  "tasks": [
+    {
+      "name": "light_mass_0.95",
+      "methods": {
+        "kriging_target": {
+          "normalized": [
+            -1.0,
+            -0.3308739238762253,
+            0.37882121361534593,
+            0.6007522185830219
+          ],
+          "frozen": [
+            -1.0,
+            -0.3308739238762253,
+            0.37882121361534593,
+            0.6007522185830219
+          ],
+          "start_R": 199.97514822518588,
+          "start_T": 205.12914900413486,
+          "F": 155.89803572754943,
+          "R": 166.36399251665253,
+          "T": 165.6106137874497,
+          "frozen_T": 165.6106137874497,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 16.20292349997908,
+          "C_F_iga_seconds": 5.105195499927504,
+          "R_finalist_seconds": 5.332267499994487,
+          "R_shared_start_seconds": 5.262070900003891
+        }
+      }
+    },
+    {
+      "name": "light_mass_1.05",
+      "methods": {
+        "kriging_target": {
+          "normalized": [
+            -1.0,
+            -0.07074839705898052,
+            -0.24901013123989096,
+            0.46634153133940676
+          ],
+          "frozen": [
+            -1.0,
+            -0.07074839705898052,
+            -0.24901013123989096,
+            0.46634153133940676
+          ],
+          "start_R": 192.33116279919497,
+          "start_T": 197.04810116917582,
+          "F": 157.98100502948554,
+          "R": 152.5157110913513,
+          "T": 153.0223289413913,
+          "frozen_T": 153.0223289413913,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 17.220092399977148,
+          "C_F_iga_seconds": 5.435451400000602,
+          "R_finalist_seconds": 5.617662500008009,
+          "R_shared_start_seconds": 5.400821799994446
+        }
+      }
+    },
+    {
+      "name": "nominal_mass_0.95",
+      "methods": {
+        "kriging_target": {
+          "normalized": [
+            -0.9999999999997654,
+            -0.32784390476259,
+            0.40979085070694715,
+            0.6186028218815057
+          ],
+          "frozen": [
+            -0.9999999999997654,
+            -0.32784390476259,
+            0.40979085070694715,
+            0.6186028218815057
+          ],
+          "start_R": 210.50015602651146,
+          "start_T": 215.92523702523516,
+          "F": 163.95068835065948,
+          "R": 174.90236606340582,
+          "T": 174.80495055633492,
+          "frozen_T": 174.80495055633492,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 11.393698600004427,
+          "C_F_iga_seconds": 5.14016150002135,
+          "R_finalist_seconds": 5.322744399978546,
+          "R_shared_start_seconds": 5.262070900003891
+        }
+      }
+    },
+    {
+      "name": "nominal_mass_1.05",
+      "methods": {
+        "kriging_target": {
+          "normalized": [
+            -0.9999999999999997,
+            -0.07074560264252049,
+            -0.24901013123989046,
+            0.4663695373093125
+          ],
+          "frozen": [
+            -0.9999999999999997,
+            -0.07074560264252049,
+            -0.24901013123989046,
+            0.4663695373093125
+          ],
+          "start_R": 202.4538555781,
+          "start_T": 207.41905386229035,
+          "F": 166.2958323620344,
+          "R": 160.54276640606406,
+          "T": 161.0760826971431,
+          "frozen_T": 161.0760826971431,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 11.473166199983098,
+          "C_F_iga_seconds": 5.395191499963403,
+          "R_finalist_seconds": 5.692636799998581,
+          "R_shared_start_seconds": 5.400821799994446
+        }
+      }
+    },
+    {
+      "name": "high_mass_0.95",
+      "methods": {
+        "kriging_target": {
+          "normalized": [
+            -0.9999999999999993,
+            -0.331502828249524,
+            0.3458726022100972,
+            0.6125609853863709
+          ],
+          "frozen": [
+            -0.9999999999999993,
+            -0.331502828249524,
+            0.3458726022100972,
+            0.6125609853863709
+          ],
+          "start_R": 263.1252153385721,
+          "start_T": 269.90661526176393,
+          "F": 205.16179861465147,
+          "R": 218.90887817256484,
+          "T": 217.80899062543787,
+          "frozen_T": 217.80899062543787,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 8.76245859998744,
+          "C_F_iga_seconds": 5.150008299970068,
+          "R_finalist_seconds": 5.323913200001698,
+          "R_shared_start_seconds": 5.262070900003891
+        }
+      }
+    },
+    {
+      "name": "high_mass_1.05",
+      "methods": {
+        "kriging_target": {
+          "normalized": [
+            -1.0,
+            0.037339667472583465,
+            0.934671919588102,
+            1.0
+          ],
+          "frozen": [
+            -1.0,
+            0.037339667472583465,
+            0.934671919588102,
+            1.0
+          ],
+          "start_R": 253.06735304917134,
+          "start_T": 259.2738295179705,
+          "F": 200.97967979217805,
+          "R": 199.77557722480722,
+          "T": 199.86669912253353,
+          "frozen_T": 199.86669912253353,
+          "accepted": true,
+          "finalist_differs_from_fine_best": false,
+          "search_seconds": 10.065081599983387,
+          "C_F_iga_seconds": 5.492928000021493,
+          "R_finalist_seconds": 5.6324393000104465,
+          "R_shared_start_seconds": 5.400821799994446
+        }
+      }
+    }
+  ]
+}

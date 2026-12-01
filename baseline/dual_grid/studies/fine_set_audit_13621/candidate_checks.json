@@ -1,0 +1,226 @@
+[
+  {
+    "task": "fixed_1_1_mass_0.95",
+    "method": "neural_dual_joint_proposal",
+    "F_sequence": 0,
+    "x": [
+      -0.4521377203299888,
+      -0.6941246137553949,
+      0.040000000000000036,
+      -0.020000000000000018
+    ],
+    "released": false,
+    "7mm_peak_MPa": 220.6961978736954,
+    "provenance": "post-search independent field"
+  },
+  {
+    "task": "fixed_1_1_mass_0.95",
+    "method": "neural_dual_joint_proposal",
+    "F_sequence": 1,
+    "x": [
+      -1.0,
+      -0.26873928159609617,
+      1.0,
+      1.0
+    ],
+    "released": false,
+    "7mm_peak_MPa": 170.74916763242203,
+    "provenance": "frozen independent delivery"
+  },
+  {
+    "task": "fixed_1_1_mass_0.95",
+    "method": "neural_dual_joint_proposal",
+    "F_sequence": 2,
+    "x": [
+      -1.0,
+      -0.26911116768960075,
+      1.0,
+      0.9955316500957125
+    ],
+    "released": true,
+    "7mm_peak_MPa": 170.8822814065871,
+    "provenance": "frozen independent delivery"
+  },
+  {
+    "task": "fixed_1_1_mass_0.95",
+    "method": "neural_dual_joint_proposal",
+    "F_sequence": 3,
+    "x": [
+      -1.0,
+      -0.2775809558244605,
+      1.0,
+      0.8942269813969552
+    ],
+    "released": false,
+    "7mm_peak_MPa": 171.9040140666627,
+    "provenance": "post-search independent field"
+  },
+  {
+    "task": "fixed_1_1_mass_0.95",
+    "method": "neural_dual_signed",
+    "F_sequence": 0,
+    "x": [
+      -0.4521377203299888,
+      -0.6941246137553949,
+      0.040000000000000036,
+      -0.020000000000000018
+    ],
+    "released": false,
+    "7mm_peak_MPa": 220.6961978736954,
+    "provenance": "post-search independent field"
+  },
+  {
+    "task": "fixed_1_1_mass_0.95",
+    "method": "neural_dual_signed",
+    "F_sequence": 1,
+    "x": [
+      -1.0,
+      -0.3089135337986795,
+      0.16030474609806222,
+      0.9999999999995481
+    ],
+    "released": false,
+    "7mm_peak_MPa": 174.5088086087386,
+    "provenance": "post-search independent field"
+  },
+  {
+    "task": "fixed_1_1_mass_0.95",
+    "method": "neural_dual_signed",
+    "F_sequence": 2,
+    "x": [
+      -1.0,
+      -0.30894144803288004,
+      0.15977853896184557,
+      0.9999999999995626
+    ],
+    "released": true,
+    "7mm_peak_MPa": 174.50423479913908,
+    "provenance": "frozen independent delivery"
+  },
+  {
+    "task": "fixed_1_1_mass_0.95",
+    "method": "neural_dual_signed",
+    "F_sequence": 3,
+    "x": [
+      -1.0,
+      -0.30881597876732436,
+      0.16214429978824274,
+      1.0
+    ],
+    "released": false,
+    "7mm_peak_MPa": 174.52455158119304,
+    "provenance": "post-search independent field"
+  },
+  {
+    "task": "fixed_1_0.5_mass_0.95",
+    "method": "neural_dual_joint_proposal",
+    "F_sequence": 0,
+    "x": [
+      -0.4521377203299888,
+      -0.6941246137553949,
+      0.040000000000000036,
+      -0.020000000000000018
+    ],
+    "released": false,
+    "7mm_peak_MPa": 110.3480583744422,
+    "provenance": "post-search independent field"
+  },
+  {
+    "task": "fixed_1_0.5_mass_0.95",
+    "method": "neural_dual_joint_proposal",
+    "F_sequence": 1,
+    "x": [
+      -0.6446490113328014,
+      -0.459557547699183,
+      1.0,
+      0.8465073410725945
+    ],
+    "released": true,
+    "7mm_peak_MPa": 96.94321825341545,
+    "provenance": "frozen independent delivery"
+  },
+  {
+    "task": "fixed_1_0.5_mass_0.95",
+    "method": "neural_dual_joint_proposal",
+    "F_sequence": 2,
+    "x": [
+      -0.620650136686645,
+      -0.4607858108950804,
+      0.9999999999999989,
+      1.0
+    ],
+    "released": false,
+    "7mm_peak_MPa": 97.14134785409424,
+    "provenance": "post-search independent field"
+  },
+  {
+    "task": "fixed_1_0.5_mass_0.95",
+    "method": "neural_dual_joint_proposal",
+    "F_sequence": 3,
+    "x": [
+      -0.6016259317548451,
+      -0.4709534368032382,
+      0.99999999999999,
+      0.9999999999999989
+    ],
+    "released": false,
+    "7mm_peak_MPa": 97.28356156670029,
+    "provenance": "post-search independent field"
+  },
+  {
+    "task": "fixed_1_0.5_mass_0.95",
+    "method": "neural_dual_signed",
+    "F_sequence": 0,
+    "x": [
+      -0.4521377203299888,
+      -0.6941246137553949,
+      0.040000000000000036,
+      -0.020000000000000018
+    ],
+    "released": false,
+    "7mm_peak_MPa": 110.3480583744422,
+    "provenance": "post-search independent field"
+  },
+  {
+    "task": "fixed_1_0.5_mass_0.95",
+    "method": "neural_dual_signed",
+    "F_sequence": 1,
+    "x": [
+      -0.6224625230735508,
+      -0.47737573239809084,
+      1.0,
+      0.7652242092805452
+    ],
+    "released": true,
+    "7mm_peak_MPa": 97.38369602005547,
+    "provenance": "frozen independent delivery"
+  },
+  {
+    "task": "fixed_1_0.5_mass_0.95",
+    "method": "neural_dual_signed",
+    "F_sequence": 2,
+    "x": [
+      -0.6018451995089958,
+      -0.4822366344741599,
+      1.0,
+      0.8458757195188007
+    ],
+    "released": false,
+    "7mm_peak_MPa": 97.28327098533279,
+    "provenance": "post-search independent field"
+  },
+  {
+    "task": "fixed_1_0.5_mass_0.95",
+    "method": "neural_dual_signed",
+    "F_sequence": 3,
+    "x": [
+      -0.5968070277026224,
+      -0.4735375100820315,
+      1.0,
+      0.9999999999999989
+    ],
+    "released": false,
+    "7mm_peak_MPa": 97.12045126684855,
+    "provenance": "post-search independent field"
+  }
+]

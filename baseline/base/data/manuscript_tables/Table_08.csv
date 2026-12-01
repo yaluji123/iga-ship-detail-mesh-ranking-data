@@ -1,0 +1,7 @@
+Detail and check grid,Contrast,Lower,Higher,Tie,Median difference (MPa)
+Hatch corner 10 mm,Profile vs regional peaks,6,12,0,+0.14
+Hatch corner 10 mm,Profile vs Kriging,15,3,0,−0.26
+Hatch corner 10 mm,Regional peaks vs Kriging,18,0,0,−0.46
+Transition bracket 7 mm,Profile vs regional peaks,8,8,2,0.00
+Transition bracket 7 mm,Profile vs Kriging,15,3,0,−1.74
+Transition bracket 7 mm,Regional peaks vs Kriging,15,3,0,−1.02

@@ -1,0 +1,14 @@
+{
+  "scope": "Post-search 7 mm scoring of the four already paid-for fine shapes in each recorded arm.",
+  "decision_sha256": "a4466fa0ce1a1ef8f82d804c343896240077a78ed277f34aa0020ddb5bfb3964",
+  "independent_sha256": "dc14542de0668eafa5ab8c83b764f0a96a5216c8b74a8a08640649ecd508aa7d",
+  "coarse_archive_sha256": "c0a3f7068922dc4f3e7d2eaffbb454908ded8acd73784e662adce99e06078d8c",
+  "seed": 13621,
+  "method_order": [
+    "neural_dual_joint_proposal",
+    "neural_dual_signed"
+  ],
+  "grid_mm": 7.0,
+  "panels_or_spans": 33,
+  "decision_access": "Additional results are used only after all search and relevant verification results are frozen."
+}

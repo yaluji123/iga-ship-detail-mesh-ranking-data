@@ -1,0 +1,202 @@
+{
+  "prediction_sha256": "4fb1adaa2f98fbe9bc814254846bee9042f65f23cd8eabe665456fa053b20719",
+  "excluded_candidate_rows": [
+    20,
+    21,
+    23,
+    24,
+    29,
+    30,
+    33,
+    34,
+    35,
+    37,
+    39,
+    40,
+    42,
+    43
+  ],
+  "retained_candidate_rows": [
+    22,
+    25,
+    26,
+    27,
+    28,
+    31,
+    32,
+    36,
+    38,
+    41
+  ],
+  "scope": "Post hoc sensitivity subset excluding previously verified endpoints from the six identified source campaigns; the underlying archive was used historically.",
+  "rows": [
+    {
+      "load": [
+        1.0,
+        1.0
+      ],
+      "limit": 0.95,
+      "method": "direct_coarse",
+      "n_candidates": 6,
+      "selected_row_zero_based": 28,
+      "oracle_row_zero_based": 28,
+      "regret_mpa": 0.0,
+      "wrong_resolved_pairs": 6,
+      "resolved_pairs": 15
+    },
+    {
+      "load": [
+        1.0,
+        1.0
+      ],
+      "limit": 0.95,
+      "method": "direct_fine",
+      "n_candidates": 6,
+      "selected_row_zero_based": 28,
+      "oracle_row_zero_based": 28,
+      "regret_mpa": 0.0,
+      "wrong_resolved_pairs": 1,
+      "resolved_pairs": 15
+    },
+    {
+      "load": [
+        1.0,
+        1.0
+      ],
+      "limit": 0.95,
+      "method": "fine_plus_field_residual",
+      "n_candidates": 6,
+      "selected_row_zero_based": 28,
+      "oracle_row_zero_based": 28,
+      "regret_mpa": 0.0,
+      "wrong_resolved_pairs": 1,
+      "resolved_pairs": 15
+    },
+    {
+      "load": [
+        1.0,
+        1.0
+      ],
+      "limit": 1.05,
+      "method": "direct_coarse",
+      "n_candidates": 10,
+      "selected_row_zero_based": 28,
+      "oracle_row_zero_based": 41,
+      "regret_mpa": 3.1257451077905216,
+      "wrong_resolved_pairs": 21,
+      "resolved_pairs": 41
+    },
+    {
+      "load": [
+        1.0,
+        1.0
+      ],
+      "limit": 1.05,
+      "method": "direct_fine",
+      "n_candidates": 10,
+      "selected_row_zero_based": 31,
+      "oracle_row_zero_based": 41,
+      "regret_mpa": 0.23598050268975612,
+      "wrong_resolved_pairs": 2,
+      "resolved_pairs": 41
+    },
+    {
+      "load": [
+        1.0,
+        1.0
+      ],
+      "limit": 1.05,
+      "method": "fine_plus_field_residual",
+      "n_candidates": 10,
+      "selected_row_zero_based": 31,
+      "oracle_row_zero_based": 41,
+      "regret_mpa": 0.23598050268975612,
+      "wrong_resolved_pairs": 1,
+      "resolved_pairs": 41
+    },
+    {
+      "load": [
+        1.0,
+        0.5
+      ],
+      "limit": 0.95,
+      "method": "direct_coarse",
+      "n_candidates": 6,
+      "selected_row_zero_based": 32,
+      "oracle_row_zero_based": 32,
+      "regret_mpa": 0.0,
+      "wrong_resolved_pairs": 0,
+      "resolved_pairs": 6
+    },
+    {
+      "load": [
+        1.0,
+        0.5
+      ],
+      "limit": 0.95,
+      "method": "direct_fine",
+      "n_candidates": 6,
+      "selected_row_zero_based": 32,
+      "oracle_row_zero_based": 32,
+      "regret_mpa": 0.0,
+      "wrong_resolved_pairs": 2,
+      "resolved_pairs": 6
+    },
+    {
+      "load": [
+        1.0,
+        0.5
+      ],
+      "limit": 0.95,
+      "method": "fine_plus_field_residual",
+      "n_candidates": 6,
+      "selected_row_zero_based": 32,
+      "oracle_row_zero_based": 32,
+      "regret_mpa": 0.0,
+      "wrong_resolved_pairs": 1,
+      "resolved_pairs": 6
+    },
+    {
+      "load": [
+        1.0,
+        0.5
+      ],
+      "limit": 1.05,
+      "method": "direct_coarse",
+      "n_candidates": 10,
+      "selected_row_zero_based": 32,
+      "oracle_row_zero_based": 27,
+      "regret_mpa": 2.730610549979815,
+      "wrong_resolved_pairs": 13,
+      "resolved_pairs": 30
+    },
+    {
+      "load": [
+        1.0,
+        0.5
+      ],
+      "limit": 1.05,
+      "method": "direct_fine",
+      "n_candidates": 10,
+      "selected_row_zero_based": 25,
+      "oracle_row_zero_based": 27,
+      "regret_mpa": 1.6480860377781994,
+      "wrong_resolved_pairs": 9,
+      "resolved_pairs": 30
+    },
+    {
+      "load": [
+        1.0,
+        0.5
+      ],
+      "limit": 1.05,
+      "method": "fine_plus_field_residual",
+      "n_candidates": 10,
+      "selected_row_zero_based": 27,
+      "oracle_row_zero_based": 27,
+      "regret_mpa": 0.0,
+      "wrong_resolved_pairs": 5,
+      "resolved_pairs": 30
+    }
+  ]
+}

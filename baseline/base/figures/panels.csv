@@ -1,0 +1,23 @@
+panel,editable_subcaption,figure_caption,coordinate_data
+Figure_01a,(a) Signed multifidelity stress model,Figure 1 Neural stress prediction and sequential selection of shape analyses.,source/Figure_01a.csv
+Figure_01b,(b) Neural selection of contours and analyses,Figure 1 Neural stress prediction and sequential selection of shape analyses.,source/Figure_01b.csv
+Figure_02a,"(a) Quarter model, insert and stiffeners",Figure 2 SSC BM-1 hatch corner model and nominal stress verification.,source/Figure_02a.csv
+Figure_02b,(b) Peak edge stress under refinement,Figure 2 SSC BM-1 hatch corner model and nominal stress verification.,source/Figure_02b.csv
+Figure_03a,(a) Reconstructed side and brackets,Figure 3 Side transition bracket section and upper toe stress probes.,source/Figure_03a.csv
+Figure_03b,(b) Upper side and platform toe locations,Figure 3 Side transition bracket section and upper toe stress probes.,source/Figure_03b.csv
+Figure_04a,(a) Stress at the three platform toe probes,Figure 4 Grid dependence of a fixed bracket pair. Stresses in (a) use unit load coefficients. Differences in (b) use each shape’s nominal load envelope.,source/Figure_04a.csv
+Figure_04b,(b) Change in peak relative to the start,Figure 4 Grid dependence of a fixed bracket pair. Stresses in (a) use unit load coefficients. Differences in (b) use each shape’s nominal load envelope.,source/Figure_04b.csv
+Figure_05a,(a) Nominal envelope,Figure 5 Stress at corresponding hatch edge segments on the two sides of the insert boundary. Open markers show the original gauge 1.5 mm from the interface.,source/Figure_05a.csv
+Figure_05b,(b) High envelope with the larger clearance,Figure 5 Stress at corresponding hatch edge segments on the two sides of the insert boundary. Open markers show the original gauge 1.5 mm from the interface.,source/Figure_05b.csv
+Figure_06a,(a) Earlier coarse trial,Figure 6 Upper toe stresses on the four meshes for two late bracket trials in the high load envelope.,source/Figure_06a.csv
+Figure_06b,(b) Later coarse trial,Figure 6 Upper toe stresses on the four meshes for two late bracket trials in the high load envelope.,source/Figure_06b.csv
+Figure_07a,(a) Hatch corner at 10 mm,Figure 7 Independent peak stress differences between the regional optimizer and both Kriging controls. The conventional target control is compared in the first two repetitions. Negative values favor the regional optimizer. The horizontal scales differ.,source/Figure_07a.csv
+Figure_07b,(b) Side transition bracket at 8 mm,Figure 7 Independent peak stress differences between the regional optimizer and both Kriging controls. The conventional target control is compared in the first two repetitions. Negative values favor the regional optimizer. The horizontal scales differ.,source/Figure_07b.csv
+Figure_08a,(a) Hatch free edge at the larger opening limit,Figure 8 Returned contours under the high load envelope and the stricter geometry limit for seed 7247.,source/Figure_08a.csv
+Figure_08b,(b) Upper bracket fillet at the 95% mass limit,Figure 8 Returned contours under the high load envelope and the stricter geometry limit for seed 7247.,source/Figure_08b.csv
+Figure_09a,(a) Regional optimizer relative to conditioned Kriging,Figure 9 Paired differences for the fixed bracket returns on the 8 and 7 mm meshes. The diagonal gives equal differences on the two meshes. The axis scales differ between panels.,source/Figure_09a.csv
+Figure_09b,(b) Lookahead relative to the regional optimizer,Figure 9 Paired differences for the fixed bracket returns on the 8 and 7 mm meshes. The diagonal gives equal differences on the two meshes. The axis scales differ between panels.,source/Figure_09b.csv
+Figure_10a,(a) Regional optimizer contour,Figure 10 Upper platform toe stress on the same physical probes at both mesh spacings for the high envelope and 95% bracket mass limit.,source/Figure_10a.csv
+Figure_10b,(b) Conditioned Kriging contour,Figure 10 Upper platform toe stress on the same physical probes at both mesh spacings for the high envelope and 95% bracket mass limit.,source/Figure_10b.csv
+Figure_11a,(a) Horizontal opening edge of the hatch corner,Figure 11 Three-mode representation of an archived verification profile at the high load envelope. The native regional peak is also shown.,source/Figure_11a.csv
+Figure_11b,(b) Upper platform toe of the bracket,Figure 11 Three-mode representation of an archived verification profile at the high load envelope. The native regional peak is also shown.,source/Figure_11b.csv

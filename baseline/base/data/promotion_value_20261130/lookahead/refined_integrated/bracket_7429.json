@@ -1,0 +1,198 @@
+{
+  "case": "bracket",
+  "seed": 7429,
+  "target_spacing_mm": 9.0,
+  "test_spacing_mm": 8.0,
+  "R_states": 7,
+  "T_states": 7,
+  "target_rank_fit": {},
+  "target_rank_fit_seconds": 0.06563950001145713,
+  "tasks": [
+    {
+      "name": "light_mass_0.95",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.30554173054741424,
+            0.49361145168542875,
+            0.8357156445384024
+          ],
+          "frozen": [
+            -1.0,
+            -0.30554173054741424,
+            0.49361145168542875,
+            0.8357156445384024
+          ],
+          "start_R": 199.97514822518588,
+          "start_T": 205.12914900413486,
+          "F": 156.2133049353859,
+          "R": 162.0572090075339,
+          "T": 162.9150709763571,
+          "frozen_T": 162.9150709763571,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 11.949181500007398,
+          "C_F_iga_seconds": 5.04128060003859,
+          "R_finalist_seconds": 5.342287799983751,
+          "R_shared_start_seconds": 5.262883899995359
+        }
+      }
+    },
+    {
+      "name": "light_mass_1.05",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9752172064036131,
+            -0.06153270602226257,
+            0.713989868760109,
+            0.22879987010657798
+          ],
+          "frozen": [
+            -0.9752172064036131,
+            -0.06153270602226257,
+            0.713989868760109,
+            0.22879987010657798
+          ],
+          "start_R": 192.33116279919497,
+          "start_T": 197.04810116917582,
+          "F": 158.11348670332524,
+          "R": 152.63090312371907,
+          "T": 152.49887231773604,
+          "frozen_T": 152.49887231773604,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 12.841545000002952,
+          "C_F_iga_seconds": 5.3300493999850005,
+          "R_finalist_seconds": 5.561987900000531,
+          "R_shared_start_seconds": 5.387675200006925
+        }
+      }
+    },
+    {
+      "name": "nominal_mass_0.95",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9999999999999997,
+            -0.30554173057974804,
+            0.49361145168542897,
+            0.8357156445384019
+          ],
+          "frozen": [
+            -0.9999999999999997,
+            -0.30554173057974804,
+            0.49361145168542897,
+            0.8357156445384019
+          ],
+          "start_R": 210.50015602651146,
+          "start_T": 215.92523702523516,
+          "F": 164.43505782089645,
+          "R": 170.5865297629733,
+          "T": 171.48954843287592,
+          "frozen_T": 171.48954843287592,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 6.599943200009875,
+          "C_F_iga_seconds": 5.071159299986903,
+          "R_finalist_seconds": 5.339374400005909,
+          "R_shared_start_seconds": 5.262883899995359
+        }
+      }
+    },
+    {
+      "name": "nominal_mass_1.05",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9752172064036131,
+            -0.06153270602226257,
+            0.713989868760109,
+            0.7842498701065779
+          ],
+          "frozen": [
+            -0.9752172064036131,
+            -0.06153270602226257,
+            0.713989868760109,
+            0.7842498701065779
+          ],
+          "start_R": 202.4538555781,
+          "start_T": 207.41905386229035,
+          "F": 165.86320653761487,
+          "R": 160.47491921661532,
+          "T": 160.3883285888344,
+          "frozen_T": 160.3883285888344,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 7.090075100015383,
+          "C_F_iga_seconds": 5.365620899974601,
+          "R_finalist_seconds": 5.474746599997161,
+          "R_shared_start_seconds": 5.387675200006925
+        }
+      }
+    },
+    {
+      "name": "high_mass_0.95",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -1.0,
+            -0.3055417305668174,
+            0.49361145168542864,
+            0.835715644538402
+          ],
+          "frozen": [
+            -1.0,
+            -0.3055417305668174,
+            0.49361145168542864,
+            0.835715644538402
+          ],
+          "start_R": 263.1252153385721,
+          "start_T": 269.90661526176393,
+          "F": 205.65655872452695,
+          "R": 213.23316448775583,
+          "T": 214.3619385698546,
+          "frozen_T": 214.3619385698546,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 6.533674799982691,
+          "C_F_iga_seconds": 5.057641700026579,
+          "R_finalist_seconds": 5.30770279999706,
+          "R_shared_start_seconds": 5.262883899995359
+        }
+      }
+    },
+    {
+      "name": "high_mass_1.05",
+      "methods": {
+        "neural_regional_promotion_pool": {
+          "normalized": [
+            -0.9752172064036131,
+            -0.06153270602226257,
+            0.713989868760109,
+            0.7842498701065779
+          ],
+          "frozen": [
+            -0.9752172064036131,
+            -0.06153270602226257,
+            0.713989868760109,
+            0.7842498701065779
+          ],
+          "start_R": 253.06735304917134,
+          "start_T": 259.2738295179705,
+          "F": 207.44711725277844,
+          "R": 200.7238385726425,
+          "T": 200.62606768278866,
+          "frozen_T": 200.62606768278866,
+          "accepted": true,
+          "finalist_differs_from_fine_best": true,
+          "search_seconds": 7.019036799989408,
+          "C_F_iga_seconds": 5.3283420000225306,
+          "R_finalist_seconds": 5.474746599997161,
+          "R_shared_start_seconds": 5.387675200006925
+        }
+      }
+    }
+  ]
+}

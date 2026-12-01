@@ -1,0 +1,257 @@
+{
+  "nominal": {
+    "normalized": [
+      -0.2,
+      0.5,
+      -0.07162899340806951
+    ],
+    "parameters": [
+      300.0,
+      300.0,
+      0.7071067811865475
+    ],
+    "quarter_opening_mm2": 700685.8347057704,
+    "opening_ratio": 1.0,
+    "nurbs": {
+      "degree": 2,
+      "knots": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "control_points_mm": [
+        [
+          900.0,
+          600.0
+        ],
+        [
+          1200.0,
+          600.0
+        ],
+        [
+          1200.0,
+          300.0
+        ]
+      ],
+      "weights": [
+        1.0,
+        0.7071067811865475,
+        1.0
+      ]
+    }
+  },
+  "nominal_circle_radius_abs_error_mm": 1.1368683772161603e-13,
+  "nominal_opening_area_abs_error_mm2": 0.0,
+  "published": {
+    "plate_and_stiffener_edge_peak_mpa": 209.0,
+    "max_ux_mm": 1.506
+  },
+  "previous_abaqus_25mm": {
+    "plate_and_stiffener_edge_peak_mpa": 208.78176879882812,
+    "max_ux_mm": 1.505827784538269
+  },
+  "mesh_levels": [
+    {
+      "spacing_mm": 100.0,
+      "free_dofs": 1538,
+      "plate_only_edge_peak_mpa": 200.20653971696154,
+      "plate_and_stiffener_edge_peak_mpa": 212.23686732333107,
+      "loaded_edge_max_ux_mm": 1.5057846085050488,
+      "relative_equilibrium_residual": 5.810412444857567e-14,
+      "relative_axial_force_error": 3.2305251806974414e-14,
+      "seconds": 0.036484600001131184
+    },
+    {
+      "spacing_mm": 64.0,
+      "free_dofs": 3186,
+      "plate_only_edge_peak_mpa": 197.9883489239813,
+      "plate_and_stiffener_edge_peak_mpa": 210.1388239963834,
+      "loaded_edge_max_ux_mm": 1.5058180448627363,
+      "relative_equilibrium_residual": 1.3244682313211858e-13,
+      "relative_axial_force_error": 1.0607024979969814e-10,
+      "seconds": 0.10649740000371821
+    },
+    {
+      "spacing_mm": 40.0,
+      "free_dofs": 6450,
+      "plate_only_edge_peak_mpa": 196.2521414004949,
+      "plate_and_stiffener_edge_peak_mpa": 208.44812091238387,
+      "loaded_edge_max_ux_mm": 1.5058237024016137,
+      "relative_equilibrium_residual": 3.8799630297895254e-13,
+      "relative_axial_force_error": 2.0025652788934254e-11,
+      "seconds": 0.35815680000087013
+    },
+    {
+      "spacing_mm": 25.0,
+      "free_dofs": 13972,
+      "plate_only_edge_peak_mpa": 196.43819952504546,
+      "plate_and_stiffener_edge_peak_mpa": 208.67843725548963,
+      "loaded_edge_max_ux_mm": 1.50582561444435,
+      "relative_equilibrium_residual": 1.3006442675280794e-12,
+      "relative_axial_force_error": 2.382919774390757e-11,
+      "seconds": 1.4087684000041918
+    },
+    {
+      "spacing_mm": 16.0,
+      "free_dofs": 31992,
+      "plate_only_edge_peak_mpa": 196.47257679768646,
+      "plate_and_stiffener_edge_peak_mpa": 208.74238652138158,
+      "loaded_edge_max_ux_mm": 1.5058262264992615,
+      "relative_equilibrium_residual": 3.533264054273753e-12,
+      "relative_axial_force_error": 4.9449881771579396e-11,
+      "seconds": 5.493772900001204
+    }
+  ],
+  "central_difference_verification_of_jacobians": [
+    {
+      "geometry": {
+        "normalized": [
+          -0.2,
+          0.5,
+          -0.07162899340806951
+        ],
+        "parameters": [
+          300.0,
+          300.0,
+          0.7071067811865475
+        ],
+        "quarter_opening_mm2": 700685.8347057704,
+        "opening_ratio": 1.0,
+        "nurbs": {
+          "degree": 2,
+          "knots": [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "control_points_mm": [
+            [
+              900.0,
+              600.0
+            ],
+            [
+              1200.0,
+              600.0
+            ],
+            [
+              1200.0,
+              300.0
+            ]
+          ],
+          "weights": [
+            1.0,
+            0.7071067811865475,
+            1.0
+          ]
+        }
+      },
+      "spacing_mm": 64.0,
+      "relative_l2_error": 4.483803229324749e-07,
+      "max_abs_error_mpa_per_normalized_parameter": 0.0001918319771618826
+    },
+    {
+      "geometry": {
+        "normalized": [
+          0.61,
+          -0.4,
+          0.32
+        ],
+        "parameters": [
+          391.125,
+          228.0,
+          0.7776
+        ],
+        "quarter_opening_mm2": 702057.7932150934,
+        "opening_ratio": 1.0019580223280797,
+        "nurbs": {
+          "degree": 2,
+          "knots": [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "control_points_mm": [
+            [
+              808.875,
+              600.0
+            ],
+            [
+              1200.0,
+              600.0
+            ],
+            [
+              1200.0,
+              372.0
+            ]
+          ],
+          "weights": [
+            1.0,
+            0.7776,
+            1.0
+          ]
+        }
+      },
+      "spacing_mm": 64.0,
+      "relative_l2_error": 1.4974924414850694e-08,
+      "max_abs_error_mpa_per_normalized_parameter": 2.2785853630580277e-06
+    },
+    {
+      "geometry": {
+        "normalized": [
+          0.21,
+          0.8,
+          -0.47
+        ],
+        "parameters": [
+          346.125,
+          324.0,
+          0.6354
+        ],
+        "quarter_opening_mm2": 694232.0535245927,
+        "opening_ratio": 0.9907893368732255,
+        "nurbs": {
+          "degree": 2,
+          "knots": [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "control_points_mm": [
+            [
+              853.875,
+              600.0
+            ],
+            [
+              1200.0,
+              600.0
+            ],
+            [
+              1200.0,
+              276.0
+            ]
+          ],
+          "weights": [
+            1.0,
+            0.6354,
+            1.0
+          ]
+        }
+      },
+      "spacing_mm": 64.0,
+      "relative_l2_error": 4.9609707149886485e-08,
+      "max_abs_error_mpa_per_normalized_parameter": 1.0385686806557715e-05
+    }
+  ]
+}

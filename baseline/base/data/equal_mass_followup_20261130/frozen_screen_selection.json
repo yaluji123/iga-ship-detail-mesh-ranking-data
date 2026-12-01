@@ -1,0 +1,9 @@
+{
+  "candidate_pool_sha256": "9bdd5277cc5b029c0c6fdc8dc64b9db182964eb22062a3e4065e5a976bf665db",
+  "screen_file_sha256": "bee6f305dcb77915b14c42b7682ed04f8df804854e2bc507dd0eb3b365bb36a1",
+  "chosen": {
+    "existing_high_envelope": 3,
+    "reference_fixed": 3,
+    "exploratory_device_half": 0
+  }
+}

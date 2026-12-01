@@ -1,0 +1,84 @@
+{
+  "original_start": {
+    "light_mass_0.95": {
+      "peak_mpa": 205.28748314319498,
+      "load": [
+        0.95,
+        0.95
+      ],
+      "peak_xy_mm": [
+        846.069296228569,
+        3032.0
+      ],
+      "probe_index": 333,
+      "toe_spacing_mm": 4.0
+    },
+    "nominal_mass_0.95": {
+      "peak_mpa": 216.09208751915264,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "peak_xy_mm": [
+        846.069296228569,
+        3032.0
+      ],
+      "probe_index": 333,
+      "toe_spacing_mm": 4.0
+    },
+    "high_mass_0.95": {
+      "peak_mpa": 270.11614287883583,
+      "load": [
+        1.3,
+        1.25
+      ],
+      "peak_xy_mm": [
+        846.069296228569,
+        3032.0
+      ],
+      "probe_index": 333,
+      "toe_spacing_mm": 4.0
+    }
+  },
+  "rejected_shape": {
+    "light_mass_0.95": {
+      "peak_mpa": 202.47504702245448,
+      "load": [
+        0.95,
+        0.95
+      ],
+      "peak_xy_mm": [
+        853.0439354730173,
+        3032.0
+      ],
+      "probe_index": 333,
+      "toe_spacing_mm": 4.0
+    },
+    "nominal_mass_0.95": {
+      "peak_mpa": 213.13162844468891,
+      "load": [
+        1.0,
+        1.0
+      ],
+      "peak_xy_mm": [
+        853.0439354730173,
+        3032.0
+      ],
+      "probe_index": 333,
+      "toe_spacing_mm": 4.0
+    },
+    "high_mass_0.95": {
+      "peak_mpa": 266.41489927408037,
+      "load": [
+        1.3,
+        1.25
+      ],
+      "peak_xy_mm": [
+        853.0439354730173,
+        3032.0
+      ],
+      "probe_index": 333,
+      "toe_spacing_mm": 4.0
+    }
+  }
+}

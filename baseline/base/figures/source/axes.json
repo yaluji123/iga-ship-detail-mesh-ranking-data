@@ -1,0 +1,376 @@
+{
+  "Figure_01a": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "",
+        "ylabel": "",
+        "xlim": [
+          0.0,
+          1.0
+        ],
+        "ylim": [
+          0.0,
+          1.0
+        ]
+      }
+    ]
+  },
+  "Figure_02a": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Longitudinal coordinate (mm)",
+        "ylabel": "Transverse coordinate (mm)",
+        "xlim": [
+          -35.0,
+          2780.0
+        ],
+        "ylim": [
+          -30.0,
+          1635.0
+        ]
+      }
+    ]
+  },
+  "Figure_02b": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Nominal knot spacing (mm)",
+        "ylabel": "Peak edge stress (MPa)",
+        "xlim": [
+          11.8,
+          104.2
+        ],
+        "ylim": [
+          208.2586835918365,
+          212.42630464387844
+        ]
+      }
+    ]
+  },
+  "Figure_03a": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Transverse coordinate (mm)",
+        "ylabel": "Elevation above base (mm)",
+        "xlim": [
+          -350.0,
+          3510.0
+        ],
+        "ylim": [
+          -75.0,
+          3520.0
+        ]
+      }
+    ]
+  },
+  "Figure_03b": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Transverse coordinate (mm)",
+        "ylabel": "Elevation above base (mm)",
+        "xlim": [
+          210.0,
+          1035.0
+        ],
+        "ylim": [
+          2260.0,
+          3220.0
+        ]
+      }
+    ]
+  },
+  "Figure_04a": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Distance beyond platform toe (mm)",
+        "ylabel": "von Mises stress (MPa)",
+        "xlim": [
+          9.6,
+          62.4
+        ],
+        "ylim": [
+          153.50072256065485,
+          202.23721335110125
+        ]
+      }
+    ]
+  },
+  "Figure_04b": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Mesh spacing (mm)",
+        "ylabel": "Candidate minus start (MPa)",
+        "xlim": [
+          -0.5409999999999999,
+          4.5409999999999995
+        ],
+        "ylim": [
+          -5.45,
+          1.9
+        ]
+      }
+    ]
+  },
+  "Figure_06a": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "IGA mesh spacing (mm)",
+        "ylabel": "Regional peak stress (MPa)",
+        "xlim": [
+          -0.15000000000000002,
+          3.15
+        ],
+        "ylim": [
+          161.83634523687024,
+          218.28014367615748
+        ]
+      }
+    ]
+  },
+  "Figure_06b": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "IGA mesh spacing (mm)",
+        "ylabel": "Regional peak stress (MPa)",
+        "xlim": [
+          -0.15000000000000002,
+          3.15
+        ],
+        "ylim": [
+          161.83634523687024,
+          218.28014367615748
+        ]
+      }
+    ]
+  },
+  "Figure_01b": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "",
+        "ylabel": "",
+        "xlim": [
+          0.0,
+          1.0
+        ],
+        "ylim": [
+          0.0,
+          1.0
+        ]
+      }
+    ]
+  },
+  "Figure_08a": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Longitudinal coordinate (mm)",
+        "ylabel": "Transverse coordinate (mm)",
+        "xlim": [
+          895.4390189875562,
+          1214.5029038577354
+        ],
+        "ylim": [
+          301.2156680702494,
+          614.2278253299881
+        ]
+      }
+    ]
+  },
+  "Figure_08b": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Transverse coordinate (mm)",
+        "ylabel": "Vertical coordinate (mm)",
+        "xlim": [
+          324.3156329609901,
+          962.7328912824021
+        ],
+        "ylim": [
+          2308.0323383447712,
+          3053.903221983582
+        ]
+      }
+    ]
+  },
+  "Figure_09b": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "8 mm difference (MPa)",
+        "ylabel": "7 mm difference (MPa)",
+        "xlim": [
+          -3.6255781077093028,
+          3.6255781077093028
+        ],
+        "ylim": [
+          -3.6255781077093028,
+          3.6255781077093028
+        ]
+      }
+    ]
+  },
+  "Figure_07a": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Regional optimizer minus comparator (MPa)",
+        "ylabel": "",
+        "xlim": [
+          -1.4756865821431624,
+          0.6761542253695089
+        ],
+        "ylim": [
+          1.55,
+          -0.4
+        ]
+      }
+    ]
+  },
+  "Figure_07b": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Regional optimizer minus comparator (MPa)",
+        "ylabel": "",
+        "xlim": [
+          -27.146559058653498,
+          18.478677004645892
+        ],
+        "ylim": [
+          1.55,
+          -0.4
+        ]
+      }
+    ]
+  },
+  "Figure_09a": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "8 mm difference (MPa)",
+        "ylabel": "7 mm difference (MPa)",
+        "xlim": [
+          -26.77951042340126,
+          26.77951042340126
+        ],
+        "ylim": [
+          -26.77951042340126,
+          26.77951042340126
+        ]
+      }
+    ]
+  },
+  "Figure_10a": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Distance from upper platform toe (mm)",
+        "ylabel": "von Mises stress (MPa)",
+        "xlim": [
+          11.0,
+          61.0
+        ],
+        "ylim": [
+          153.62763389356886,
+          225.97560214926233
+        ]
+      }
+    ]
+  },
+  "Figure_10b": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Distance from upper platform toe (mm)",
+        "ylabel": "von Mises stress (MPa)",
+        "xlim": [
+          11.0,
+          61.0
+        ],
+        "ylim": [
+          153.62763389356886,
+          225.97560214926233
+        ]
+      }
+    ]
+  },
+  "Figure_11a": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Horizontal edge parameter",
+        "ylabel": "Envelope stress (MPa)",
+        "xlim": [
+          -0.045454545454545456,
+          1.0454545454545454
+        ],
+        "ylim": [
+          99.60529703926045,
+          214.01296726817517
+        ]
+      }
+    ]
+  },
+  "Figure_11b": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Distance from upper platform toe (mm)",
+        "ylabel": "Envelope stress (MPa)",
+        "xlim": [
+          9.6,
+          62.4
+        ],
+        "ylim": [
+          151.2207658194569,
+          211.12247253888302
+        ]
+      }
+    ]
+  },
+  "Figure_05a": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Physical position x (mm)",
+        "ylabel": "Edge stress envelope (MPa)",
+        "xlim": [
+          591.0,
+          609.0
+        ],
+        "ylim": [
+          111.35813876666649,
+          208.96766111096994
+        ]
+      }
+    ]
+  },
+  "Figure_05b": {
+    "stored_identical_pixels": true,
+    "axes": [
+      {
+        "xlabel": "Physical position x (mm)",
+        "ylabel": "Edge stress envelope (MPa)",
+        "xlim": [
+          591.0,
+          609.0
+        ],
+        "ylim": [
+          114.02664949634809,
+          213.9159242768331
+        ]
+      }
+    ]
+  }
+}

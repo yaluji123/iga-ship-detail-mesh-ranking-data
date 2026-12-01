@@ -1,0 +1,100 @@
+{
+  "reference_training_archives": "separated",
+  "methods": {
+    "separated_neural_regional_promotion_pool": {
+      "median_distance_to_separated_archive_mm": 6.21521091426312,
+      "median_drift_T_minus_R_mpa": -0.029719767025213173,
+      "range_drift_T_minus_R_mpa": [
+        -0.6821209953448601,
+        4.34489287057778
+      ],
+      "pearson_descriptive": -0.30628028426258364
+    },
+    "separated_neural_aggregate_promotion_pool": {
+      "median_distance_to_separated_archive_mm": 5.848050256686093,
+      "median_drift_T_minus_R_mpa": -0.2795744414749777,
+      "range_drift_T_minus_R_mpa": [
+        -1.27022740442726,
+        5.76425888227871
+      ],
+      "pearson_descriptive": 0.25938379998668454
+    },
+    "separated_kriging_target": {
+      "median_distance_to_separated_archive_mm": 6.6565273519706665,
+      "median_drift_T_minus_R_mpa": 0.06567649488820848,
+      "range_drift_T_minus_R_mpa": [
+        -0.8020138309888694,
+        4.529457417839069
+      ],
+      "pearson_descriptive": -0.535286391389921
+    },
+    "original_neural_promotion_pool": {
+      "median_distance_to_separated_archive_mm": 6.513225270714121,
+      "median_drift_T_minus_R_mpa": -0.2984304653053158,
+      "range_drift_T_minus_R_mpa": [
+        -1.1774557130698042,
+        5.355244431446806
+      ],
+      "pearson_descriptive": -0.6965509049436215
+    }
+  },
+  "contrasts_regional_relative_drift": {
+    "separated_neural_aggregate_promotion_pool": {
+      "n": 18,
+      "wins": 5,
+      "losses": 13,
+      "ties": 0,
+      "win_at_least_1_mpa": 2,
+      "loss_at_least_1_mpa": 7,
+      "median_mpa": 0.37565551295826083,
+      "mean_mpa": 0.6884827475354235,
+      "range_mpa": [
+        -3.6587040639594477,
+        3.740413323297844
+      ],
+      "seed_medians_mpa": {
+        "6073": 1.1093260468251174,
+        "6229": 0.4680510122391297,
+        "6451": -0.20632518996055182
+      }
+    },
+    "separated_kriging_target": {
+      "n": 18,
+      "wins": 9,
+      "losses": 9,
+      "ties": 0,
+      "win_at_least_1_mpa": 1,
+      "loss_at_least_1_mpa": 3,
+      "median_mpa": 0.06753895993439585,
+      "mean_mpa": 0.2256404293593148,
+      "range_mpa": [
+        -2.4239025995198062,
+        3.3617949737955257
+      ],
+      "seed_medians_mpa": {
+        "6073": 0.7344444299604049,
+        "6229": -0.24305234587697555,
+        "6451": -0.19701362528513755
+      }
+    },
+    "original_neural_promotion_pool": {
+      "n": 18,
+      "wins": 8,
+      "losses": 10,
+      "ties": 0,
+      "win_at_least_1_mpa": 4,
+      "loss_at_least_1_mpa": 3,
+      "median_mpa": 0.005585431990070333,
+      "mean_mpa": -0.08233567467163994,
+      "range_mpa": [
+        -4.534567070690201,
+        3.70380311130549
+      ],
+      "seed_medians_mpa": {
+        "6073": 1.8360938601476988,
+        "6229": -1.7661281257565236,
+        "6451": -0.2636430016518574
+      }
+    }
+  }
+}

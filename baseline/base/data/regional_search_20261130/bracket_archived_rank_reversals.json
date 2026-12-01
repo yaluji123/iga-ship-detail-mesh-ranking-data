@@ -1,0 +1,59 @@
+{
+  "status": "fixed separated training shapes only",
+  "summary": [
+    {
+      "task": "light_mass_0.95",
+      "geometries": 20,
+      "resolved_pairs": 179,
+      "reversed_pairs": 2,
+      "local_pairs": 35,
+      "local_reversed": 2,
+      "best_R_selection_regret_at_T_MPa": 0.0
+    },
+    {
+      "task": "light_mass_1.05",
+      "geometries": 38,
+      "resolved_pairs": 672,
+      "reversed_pairs": 4,
+      "local_pairs": 129,
+      "local_reversed": 4,
+      "best_R_selection_regret_at_T_MPa": 0.0
+    },
+    {
+      "task": "nominal_mass_0.95",
+      "geometries": 20,
+      "resolved_pairs": 179,
+      "reversed_pairs": 2,
+      "local_pairs": 35,
+      "local_reversed": 2,
+      "best_R_selection_regret_at_T_MPa": 0.0
+    },
+    {
+      "task": "nominal_mass_1.05",
+      "geometries": 38,
+      "resolved_pairs": 672,
+      "reversed_pairs": 4,
+      "local_pairs": 124,
+      "local_reversed": 4,
+      "best_R_selection_regret_at_T_MPa": 0.0
+    },
+    {
+      "task": "high_mass_0.95",
+      "geometries": 20,
+      "resolved_pairs": 180,
+      "reversed_pairs": 3,
+      "local_pairs": 34,
+      "local_reversed": 3,
+      "best_R_selection_regret_at_T_MPa": 0.0
+    },
+    {
+      "task": "high_mass_1.05",
+      "geometries": 38,
+      "resolved_pairs": 677,
+      "reversed_pairs": 5,
+      "local_pairs": 110,
+      "local_reversed": 5,
+      "best_R_selection_regret_at_T_MPa": 0.0
+    }
+  ]
+}

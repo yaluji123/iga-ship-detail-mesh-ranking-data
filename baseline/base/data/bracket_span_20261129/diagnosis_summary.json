@@ -1,0 +1,162 @@
+{
+  "paired_cases": 6,
+  "frozen_pairs": [
+    {
+      "seed": 811,
+      "task": "nominal_mass_0.95",
+      "differences_mpa": {
+        "14_fixed": -8.882301574415635,
+        "9_fixed": -9.154476687514006,
+        "14_span_33": -12.419790871214815,
+        "9_span_33": -9.409160730838806,
+        "14_shifted_span_33": -5.673478256073253
+      },
+      "recovery_increment_mpa": {
+        "14": {
+          "neural": 0.846292467840982,
+          "kriging": 4.383781764640162
+        },
+        "9": {
+          "neural": 8.910142398135577,
+          "kriging": 9.164826441460377
+        },
+        "14_shifted": {
+          "neural": 9.82648324618691,
+          "kriging": 1.0044927042252993
+        }
+      }
+    },
+    {
+      "seed": 811,
+      "task": "nominal_mass_1.05",
+      "differences_mpa": {
+        "14_fixed": 0.02371824603997652,
+        "9_fixed": -0.6028840145774268,
+        "14_span_33": -0.021297251074173573,
+        "9_span_33": -1.176676695204037,
+        "14_shifted_span_33": -4.759985594987285
+      },
+      "recovery_increment_mpa": {
+        "14": {
+          "neural": 0.4668302551969816,
+          "kriging": 0.5118457523111317
+        },
+        "9": {
+          "neural": 0.7740709789865434,
+          "kriging": 1.3478636596131537
+        },
+        "14_shifted": {
+          "neural": 0.7465718504381869,
+          "kriging": 5.739601733270803
+        }
+      }
+    },
+    {
+      "seed": 919,
+      "task": "nominal_mass_0.95",
+      "differences_mpa": {
+        "14_fixed": -0.7829066813721681,
+        "9_fixed": -0.25927370166880337,
+        "14_span_33": -1.1913867128998845,
+        "9_span_33": -0.8830054046925966,
+        "14_shifted_span_33": 0.032176718715135166
+      },
+      "recovery_increment_mpa": {
+        "14": {
+          "neural": 4.380968827369003,
+          "kriging": 4.789448858896719
+        },
+        "9": {
+          "neural": 9.166095779675004,
+          "kriging": 9.789827482698797
+        },
+        "14_shifted": {
+          "neural": 2.821684058803328,
+          "kriging": 2.229450769163293
+        }
+      }
+    },
+    {
+      "seed": 919,
+      "task": "nominal_mass_1.05",
+      "differences_mpa": {
+        "14_fixed": 0.21779173832709375,
+        "9_fixed": -0.25449176734107937,
+        "14_span_33": 0.15995947588660897,
+        "9_span_33": -0.1408164764384594,
+        "14_shifted_span_33": 1.3664017315127808
+      },
+      "recovery_increment_mpa": {
+        "14": {
+          "neural": 0.3636676089915625,
+          "kriging": 0.42149987143204726
+        },
+        "9": {
+          "neural": 0.6717135829599385,
+          "kriging": 0.5580382920573186
+        },
+        "14_shifted": {
+          "neural": 7.38515325519748,
+          "kriging": 6.222474809378667
+        }
+      }
+    },
+    {
+      "seed": 1021,
+      "task": "nominal_mass_0.95",
+      "differences_mpa": {
+        "14_fixed": 8.542915277923157,
+        "9_fixed": 4.731330252752798,
+        "14_span_33": 9.628225020684653,
+        "9_span_33": 7.754672931152612,
+        "14_shifted_span_33": 4.085547932754196
+      },
+      "recovery_increment_mpa": {
+        "14": {
+          "neural": 2.5067529171017213,
+          "kriging": 1.4214431743402258
+        },
+        "9": {
+          "neural": 8.14447496376917,
+          "kriging": 5.121132285369356
+        },
+        "14_shifted": {
+          "neural": 0.8137344802091491,
+          "kriging": 2.0755900704430132
+        }
+      }
+    },
+    {
+      "seed": 1021,
+      "task": "nominal_mass_1.05",
+      "differences_mpa": {
+        "14_fixed": 0.0729086071286531,
+        "9_fixed": -0.18932768460172156,
+        "14_span_33": 0.11070252701247796,
+        "9_span_33": 0.5854668350830821,
+        "14_shifted_span_33": -1.8552792752263372
+      },
+      "recovery_increment_mpa": {
+        "14": {
+          "neural": 0.46142562019412026,
+          "kriging": 0.4236317003102954
+        },
+        "9": {
+          "neural": 1.3653721278300566,
+          "kriging": 0.590577608145253
+        },
+        "14_shifted": {
+          "neural": 2.112968813443274,
+          "kriging": 6.284521617021738
+        }
+      }
+    }
+  ],
+  "fixed_14_to_9_reversals": 3,
+  "span_14_to_9_reversals": 1,
+  "fixed_to_span_reversals_at_14": 1,
+  "fixed_to_span_reversals_at_9": 1,
+  "span_shift_reversals_at_14": 2,
+  "largest_sampling_refinement_change_mpa": 0.0292934622781047,
+  "largest_additional_recovered_peak_mpa": 9.82648324618691
+}

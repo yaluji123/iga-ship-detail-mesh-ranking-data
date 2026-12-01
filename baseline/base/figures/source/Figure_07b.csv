@@ -1,0 +1,113 @@
+axis,artist,series,label,coordinates,point,x,y
+0,line,0,_child0,x_data_y_fraction,0,0.0,0.0
+0,line,0,_child0,x_data_y_fraction,1,0.0,1.0
+0,scatter,0,First repetition,data,0,2.789924131265252,-0.231
+0,scatter,0,First repetition,data,1,-1.4472763874537975,-0.227
+0,scatter,0,First repetition,data,2,2.936783384255733,-0.223
+0,scatter,0,First repetition,data,3,-1.5234488288987507,-0.219
+0,scatter,0,First repetition,data,4,5.779718302935123,-0.215
+0,scatter,0,First repetition,data,5,-0.4279191062470318,-0.211
+0,scatter,0,First repetition,data,6,0.5810277898946481,-0.193
+0,scatter,0,First repetition,data,7,0.7122126118541701,-0.189
+0,scatter,0,First repetition,data,8,0.6112654494581307,-0.185
+0,scatter,0,First repetition,data,9,0.010024010955845597,-0.181
+0,scatter,0,First repetition,data,10,-2.4003046557310483,-0.177
+0,scatter,0,First repetition,data,11,-1.0968667816794664,-0.173
+0,scatter,0,First repetition,data,12,-3.9145916685345696,-0.155
+0,scatter,0,First repetition,data,13,0.6066085393785272,-0.151
+0,scatter,0,First repetition,data,14,-8.270305068935699,-0.147
+0,scatter,0,First repetition,data,15,0.22338420791876956,-0.143
+0,scatter,0,First repetition,data,16,-5.175598297008122,-0.13899999999999998
+0,scatter,0,First repetition,data,17,-13.915726098962182,-0.13499999999999998
+0,scatter,1,Second repetition,data,0,-1.1619424836289909,-0.109
+0,scatter,1,Second repetition,data,1,-0.6597011822100853,-0.10500000000000001
+0,scatter,1,Second repetition,data,2,-1.223569542947473,-0.101
+0,scatter,1,Second repetition,data,3,-0.6938110592150224,-0.097
+0,scatter,1,Second repetition,data,4,3.416113063552018,-0.093
+0,scatter,1,Second repetition,data,5,-0.2390562858647911,-0.08900000000000001
+0,scatter,1,Second repetition,data,6,-22.376918927504732,-0.071
+0,scatter,1,Second repetition,data,7,0.23141342111716767,-0.067
+0,scatter,1,Second repetition,data,8,-23.554541563740116,-0.063
+0,scatter,1,Second repetition,data,9,0.1943203641667708,-0.059
+0,scatter,1,Second repetition,data,10,-0.37898786791137695,-0.055
+0,scatter,1,Second repetition,data,11,0.05453395862105026,-0.051
+0,scatter,1,Second repetition,data,12,-2.6899150924410833,-0.033
+0,scatter,1,Second repetition,data,13,-0.5756320375097914,-0.028999999999999998
+0,scatter,1,Second repetition,data,14,-2.831537365976658,-0.025
+0,scatter,1,Second repetition,data,15,-0.6059890970185506,-0.020999999999999998
+0,scatter,1,Second repetition,data,16,-14.9135847651078,-0.017
+0,scatter,1,Second repetition,data,17,-9.613838050704004,-0.013
+0,scatter,2,Third repetition,data,0,-22.890258820685574,0.013
+0,scatter,2,Third repetition,data,1,-0.05674348253128869,0.017
+0,scatter,2,Third repetition,data,2,-24.345009475819325,0.020999999999999998
+0,scatter,2,Third repetition,data,3,-0.05973002029347185,0.025
+0,scatter,2,Third repetition,data,4,0.028777026721598986,0.028999999999999998
+0,scatter,2,Third repetition,data,5,-2.3712751544435093,0.033
+0,scatter,2,Third repetition,data,6,-13.935913355425896,0.051
+0,scatter,2,Third repetition,data,7,0.5091405812538028,0.055
+0,scatter,2,Third repetition,data,8,-14.668824581412082,0.059
+0,scatter,2,Third repetition,data,9,0.6966505411317314,0.063
+0,scatter,2,Third repetition,data,10,-0.0030146435410074446,0.067
+0,scatter,2,Third repetition,data,11,0.0385994510093326,0.071
+0,scatter,2,Third repetition,data,12,-9.455127367644138,0.08900000000000001
+0,scatter,2,Third repetition,data,13,-5.341369414540964,0.093
+0,scatter,2,Third repetition,data,14,-9.952815224007509,0.097
+0,scatter,2,Third repetition,data,15,-5.625256771957197,0.101
+0,scatter,2,Third repetition,data,16,-9.896961806223544,0.10500000000000001
+0,scatter,2,Third repetition,data,17,-0.6867473948815359,0.109
+0,scatter,3,Fourth repetition,data,0,2.973545694821212,0.13499999999999998
+0,scatter,3,Fourth repetition,data,1,-1.6688919986218025,0.13899999999999998
+0,scatter,3,Fourth repetition,data,2,-1.5527504297255348,0.143
+0,scatter,3,Fourth repetition,data,3,-1.7567284185460323,0.147
+0,scatter,3,Fourth repetition,data,4,-8.429111211846504,0.151
+0,scatter,3,Fourth repetition,data,5,-2.1738067646720367,0.155
+0,scatter,3,Fourth repetition,data,6,3.306470733859612,0.173
+0,scatter,3,Fourth repetition,data,7,-6.78873698621382,0.177
+0,scatter,3,Fourth repetition,data,8,3.480486655648292,0.181
+0,scatter,3,Fourth repetition,data,9,-7.942633988358182,0.185
+0,scatter,3,Fourth repetition,data,10,4.350611663123971,0.189
+0,scatter,3,Fourth repetition,data,11,-0.6525417172370567,0.193
+0,scatter,3,Fourth repetition,data,12,-2.545201340972085,0.211
+0,scatter,3,Fourth repetition,data,13,-0.6946234986812669,0.215
+0,scatter,3,Fourth repetition,data,14,-6.266233598697227,0.219
+0,scatter,3,Fourth repetition,data,15,-0.17097711594001908,0.223
+0,scatter,3,Fourth repetition,data,16,-18.399558567331383,0.227
+0,scatter,3,Fourth repetition,data,17,-1.1236894866949285,0.231
+0,scatter,4,Paired median,data,0,-1.1102781341871975,0.29
+0,scatter,5,_child6,data,0,-16.963664410496364,0.7689999999999999
+0,scatter,5,_child6,data,1,0.10402427334128106,0.7729999999999999
+0,scatter,5,_child6,data,2,-17.856488748458048,0.7769999999999999
+0,scatter,5,_child6,data,3,0.10951816461854946,0.7809999999999999
+0,scatter,5,_child6,data,4,15.677127421811718,0.7849999999999999
+0,scatter,5,_child6,data,5,-0.9799028558110479,0.7889999999999999
+0,scatter,5,_child6,data,6,-7.2815042610045,0.8069999999999999
+0,scatter,5,_child6,data,7,0.8010907092258321,0.8109999999999999
+0,scatter,5,_child6,data,8,-7.665181194773282,0.815
+0,scatter,5,_child6,data,9,0.1110897278020957,0.819
+0,scatter,5,_child6,data,10,5.592387772704541,0.823
+0,scatter,5,_child6,data,11,-0.40288409911374856,0.827
+0,scatter,5,_child6,data,12,1.2635077725041697,0.845
+0,scatter,5,_child6,data,13,0.7335628901280415,0.849
+0,scatter,5,_child6,data,14,-2.8195358720313664,0.853
+0,scatter,5,_child6,data,15,1.032326396422036,0.857
+0,scatter,5,_child6,data,16,-4.3808829829380045,0.861
+0,scatter,5,_child6,data,17,-0.09502925107020133,0.865
+0,scatter,6,_child7,data,0,-0.6718125547705256,0.891
+0,scatter,6,_child7,data,1,0.1741263292734061,0.895
+0,scatter,6,_child7,data,2,-0.7090865142690461,0.899
+0,scatter,6,_child7,data,3,0.18390211076760465,0.903
+0,scatter,6,_child7,data,4,-0.7642546173192954,0.907
+0,scatter,6,_child7,data,5,1.3748839878841181,0.911
+0,scatter,6,_child7,data,6,-2.780693160560787,0.929
+0,scatter,6,_child7,data,7,-0.7124712521350887,0.933
+0,scatter,6,_child7,data,8,-3.4050341053732325,0.937
+0,scatter,6,_child7,data,9,-0.7992128063131645,0.9410000000000001
+0,scatter,6,_child7,data,10,-3.7282252294999125,0.9450000000000001
+0,scatter,6,_child7,data,11,0.6606492929577144,0.9490000000000001
+0,scatter,6,_child7,data,12,0.40953975692460176,0.9670000000000001
+0,scatter,6,_child7,data,13,0.14212917347185794,0.9710000000000001
+0,scatter,6,_child7,data,14,-2.4337818659769255,0.9750000000000001
+0,scatter,6,_child7,data,15,0.14960963746986522,0.9790000000000001
+0,scatter,6,_child7,data,16,-4.33480422272396,0.9830000000000001
+0,scatter,6,_child7,data,17,-0.7939397884439359,0.9870000000000001
+0,scatter,7,_child8,data,0,-0.5373483269421371,1.29
